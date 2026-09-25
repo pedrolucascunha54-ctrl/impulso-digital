@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Allow: /assets/
 
-Sitemap: https://impulso-digital-xi.vercel.app/sitemap.xml
+Sitemap: https://impulso-digital-iota.vercel.app/sitemap.xml
