@@ -2,12 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://impulso-digital-iota.vercel.app/</loc>
+    <loc>https://www.impulsodigitalads.website/</loc>
     <lastmod>2026-09-25</lastmod>
-    <image:image><image:loc>https://impulso-digital-iota.vercel.app/assets/og.jpg</image:loc></image:image>
-    <image:image><image:loc>https://impulso-digital-iota.vercel.app/assets/nfc/vitrine-1400.webp</image:loc></image:image>
-    <image:image><image:loc>https://impulso-digital-iota.vercel.app/assets/nfc/kit-1400.webp</image:loc></image:image>
-    <image:image><image:loc>https://impulso-digital-iota.vercel.app/assets/nfc/google-real.webp</image:loc></image:image>
-    <image:image><image:loc>https://impulso-digital-iota.vercel.app/assets/img/fundador.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/vitrine-completa-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/vitrine-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/kit-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/google-real.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/img/fundador.webp</image:loc></image:image>
   </url>
 </urlset>
