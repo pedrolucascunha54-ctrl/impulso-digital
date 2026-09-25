@@ -1,0 +1,20 @@
+# Impulso Digital
+
+> Agência de marketing, tecnologia e automação com base em Lavras - MG. Atende empresas de todo o Brasil de forma remota.
+
+## Soluções
+- Criação digital: e-commerce, landing pages, sites institucionais, catálogos digitais e bio sites
+- Marketing: Google Ads, Meta Ads, gestão de tráfego pago, estratégia digital e Perfil da Empresa no Google
+- Automação: automação de WhatsApp e de atendimento, funis de vendas, captação de leads, follow-up e organização comercial
+- Tecnologia NFC: plaquinhas NFC para avaliações no Google, NFC para Instagram, bio site e cardápio digital, cartão digital NFC
+
+## Páginas
+- [Início](https://impulso-digital-xi.vercel.app/)
+- [Soluções](https://impulso-digital-xi.vercel.app/#solucoes)
+- [Projetos](https://impulso-digital-xi.vercel.app/#projetos)
+- [Tecnologia NFC](https://impulso-digital-xi.vercel.app/#nfc)
+- [Sobre](https://impulso-digital-xi.vercel.app/#sobre)
+
+## Contato
+- WhatsApp: +55 35 99201-2430 (https://wa.me/5535992012430)
+- Instagram: https://www.instagram.com/impulso_digitall/
