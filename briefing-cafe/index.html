@@ -142,9 +142,9 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 <section class="hero wrap">
   <p class="kicker">Implantação da sua loja virtual</p>
   <h1>Vamos colocar seus cafés à venda</h1>
-  <p class="lead">Com estas informações eu monto a sua loja na Nuvemshop: produtos, frete, pagamento e textos. Leva uns 10 minutos. O que você ainda não tiver pode ficar em branco, e a gente acerta depois.</p>
+  <p class="lead">Com estas informações eu monto a sua loja na Nuvemshop. Leva uns 5 minutos. O que você ainda não tiver pode ficar em branco, e a gente acerta depois.</p>
   <ol class="steps">
-    <li><b>01</b>Preencha os dados da empresa e de cada café</li>
+    <li><b>01</b>Preencha os dados da empresa e os seus cafés</li>
     <li><b>02</b>Toque em “Enviar pelo WhatsApp”</li>
     <li><b>03</b>Mande as fotos dos cafés como documento</li>
   </ol>
@@ -174,90 +174,30 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   <!-- 2 CAFES -->
   <fieldset data-sec="Cafés">
     <legend><div class="sec-head"><span class="sec-num">02</span><h2>Seus cafés</h2></div></legend>
-    <p class="sec-desc">Um cartão por café. Em <b>Embalagens</b>, coloque cada tamanho que você vende com o preço à vista.</p>
+    <p class="sec-desc">Só o nome e o valor de cada café. As descrições eu preparo e te mando para aprovar.</p>
     <div id="cafes"></div>
     <button type="button" class="add big" id="addCafe">+ Adicionar outro café</button>
   </fieldset>
 
   <!-- 3 ENVIO -->
   <fieldset data-sec="Envio">
-    <legend><div class="sec-head"><span class="sec-num">03</span><h2>Envio e frete</h2></div></legend>
-    <p class="sec-desc">A Nuvemshop calcula o frete a partir do CEP de origem e do peso e das medidas de cada embalagem. Sem isso o frete não aparece para o cliente.</p>
+    <legend><div class="sec-head"><span class="sec-num">03</span><h2>De onde o café sai</h2></div></legend>
+    <p class="sec-desc">Usado para calcular o frete na loja.</p>
     <div class="grid">
       <label class="f"><span class="req">CEP de onde o café sai</span><input type="text" name="cep" inputmode="numeric" data-mask="cep" placeholder="00000-000" required></label>
       <label class="f"><span class="req">Cidade / UF</span><input type="text" name="cidade" placeholder="Lavras / MG" required></label>
-      <label class="f full"><span>Endereço completo de envio</span><input type="text" name="endereco" autocomplete="street-address"></label>
     </div>
 
-    <p class="sub">Peso e medidas do pacote pronto para envio</p>
-    <p class="sec-desc" style="margin-bottom:12px">Uma linha por tamanho (ex.: 250 g, 500 g, 1 kg). Meça a caixa ou o envelope que vai para o correio, já com o café dentro.</p>
-    <div class="rows" id="dims"></div>
-    <button type="button" class="add" id="addDim">+ Adicionar tamanho</button>
-
-    <div class="grid" style="margin-top:22px">
-      <div class="full">
-        <p class="q">Formas de entrega</p>
-        <div class="choices">
-          <label class="chip"><input type="checkbox" name="entrega" value="Correios / transportadora"><span>Correios / transportadora</span></label>
-          <label class="chip"><input type="checkbox" name="entrega" value="Retirada no local"><span>Retirada no local</span></label>
-          <label class="chip"><input type="checkbox" name="entrega" value="Entrega própria na cidade"><span>Entrega própria na cidade</span></label>
-        </div>
-      </div>
-      <label class="f"><span>Frete grátis acima de</span><span class="hint">Valor em R$. Em branco = sem frete grátis.</span><input type="text" name="fretegratis" inputmode="decimal" placeholder="R$ 0,00"></label>
-      <label class="f"><span>Prazo para postar</span><span class="hint">Dias úteis depois do pagamento</span><input type="text" name="prazopost" placeholder="Ex.: 2 dias úteis"></label>
-    </div>
-  </fieldset>
-
-  <!-- 4 PAGAMENTO -->
-  <fieldset data-sec="Pagamento">
-    <legend><div class="sec-head"><span class="sec-num">04</span><h2>Pagamento</h2></div></legend>
-    <p class="sec-desc">Por segurança, <b>não coloque senhas aqui</b>. Os dados bancários eu peço por mensagem na hora de ativar o meio de pagamento.</p>
-    <div class="grid">
-      <div class="full">
-        <p class="q">Já usa algum destes?</p>
-        <div class="choices">
-          <label class="chip"><input type="checkbox" name="gateway" value="Nuvem Pago"><span>Nuvem Pago</span></label>
-          <label class="chip"><input type="checkbox" name="gateway" value="Mercado Pago"><span>Mercado Pago</span></label>
-          <label class="chip"><input type="checkbox" name="gateway" value="PagBank"><span>PagBank</span></label>
-          <label class="chip"><input type="checkbox" name="gateway" value="Nenhum ainda"><span>Nenhum ainda</span></label>
-        </div>
-      </div>
-      <label class="f"><span>Parcelar em até</span>
-        <select name="parcelas"><option value="">Escolha</option><option>Sem parcelamento</option><option>3x</option><option>6x</option><option>10x</option><option>12x</option></select>
-      </label>
-      <label class="f"><span>Parcelas sem juros até</span>
-        <select name="semjuros"><option value="">Escolha</option><option>Nenhuma (cliente paga os juros)</option><option>2x</option><option>3x</option><option>6x</option><option>12x</option></select>
-      </label>
-      <label class="f"><span>Desconto no Pix</span><span class="hint">Ex.: 5%. Em branco = sem desconto.</span><input type="text" name="pix" inputmode="decimal"></label>
-      <label class="f"><span>Pedido mínimo</span><span class="hint">Em branco = sem mínimo</span><input type="text" name="minimo" inputmode="decimal" placeholder="R$ 0,00"></label>
-    </div>
-  </fieldset>
-
-  <!-- 5 MARCA E POLITICAS -->
-  <fieldset data-sec="Marca e políticas">
-    <legend><div class="sec-head"><span class="sec-num">05</span><h2>Marca e políticas</h2></div></legend>
-    <div class="grid">
-      <label class="f full"><span>Cores da marca</span><span class="hint">Se souber o código (ex.: #3B2416) ótimo. Se não, descreva: “marrom café e creme”.</span><input type="text" name="cores"></label>
-      <div class="full">
-        <p class="q">Política de troca e devolução</p>
-        <div class="choices" data-radio>
-          <label class="chip"><input type="radio" name="politica" value="Usar o modelo padrão (7 dias, conforme o Código do Consumidor)"><span>Usar o modelo padrão (7 dias, CDC)</span></label>
-          <label class="chip"><input type="radio" name="politica" value="Tenho regras próprias"><span>Tenho regras próprias</span></label>
-        </div>
-      </div>
-      <label class="f full hidden" id="politicaTxt"><span>Descreva as suas regras</span><textarea name="politicatexto" rows="3"></textarea></label>
-      <label class="f full"><span>Algo mais que eu deva saber?</span><span class="hint">Referências de lojas que você gosta, promoções de lançamento, kits, assinatura…</span><textarea name="obs" rows="3"></textarea></label>
-    </div>
   </fieldset>
 
   <!-- 6 FOTOS -->
   <fieldset>
-    <legend><div class="sec-head"><span class="sec-num">06</span><h2>Fotos e logo</h2></div></legend>
+    <legend><div class="sec-head"><span class="sec-num">04</span><h2>Fotos e logo</h2></div></legend>
     <p class="sec-desc">Depois de enviar o formulário, mande as fotos direto no meu WhatsApp. O importante é mandar <b>como documento</b>, porque assim o WhatsApp não reduz a qualidade.</p>
     <ol class="howto">
-      <li>No chat, toque no clipe 📎 (ou no “+” no iPhone)</li>
-      <li>Escolha <b>Documento</b> e depois “Escolher da galeria” / “Fotos”</li>
-      <li>Antes de cada grupo de fotos, escreva o nome do café</li>
+      <li><span>No chat, toque no clipe 📎 (ou no “+” no iPhone)</span></li>
+      <li><span>Escolha <b>Documento</b> e depois “Escolher da galeria” / “Fotos”</span></li>
+      <li><span>Antes de cada grupo de fotos, escreva o nome do café</span></li>
     </ol>
     <div class="callout"><b>Dicas para as fotos:</b> fundo liso e claro, luz de janela (sem flash), embalagem de frente e de lado. Se tiver, mande também fotos do grão e da xícara. A <b>logo</b> em PNG ou PDF, na melhor qualidade que tiver.</div>
   </fieldset>
@@ -279,82 +219,20 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   <div class="card cafe">
     <div class="card-head"><span class="card-title">Café <span class="n"></span></span><button type="button" class="rm">Remover</button></div>
     <div class="grid">
-      <label class="f full"><span class="req">Nome do café</span><input type="text" data-k="nome" placeholder="Ex.: Bourbon Amarelo Natural" required></label>
+      <label class="f"><span class="req">Nome do café</span><input type="text" data-k="nome" placeholder="Ex.: Bourbon Amarelo" required></label>
+      <label class="f"><span class="req">Valor</span><span class="hint">Mais de um tamanho? Escreva todos: 250 g R$ 40 / 500 g R$ 75</span><input type="text" data-k="valor" placeholder="R$ 0,00" required></label>
     </div>
-
-    <p class="sub">Embalagens e preços</p>
-    <div class="rows pks"></div>
-    <button type="button" class="add addPk">+ Adicionar embalagem</button>
-    <div class="grid" style="margin-top:14px">
-      <label class="f"><span>Estoque aproximado</span><span class="hint">Pacotes disponíveis. Em branco = não controlar.</span><input type="text" data-k="estoque" inputmode="numeric"></label>
-    </div>
-
-    <p class="sub">Sobre o café</p>
-    <p class="sec-desc" style="margin-bottom:14px">Preencha o que souber. Isso vira a descrição do produto.</p>
-    <div class="grid">
-      <label class="f"><span>Fazenda / produtor</span><input type="text" data-k="fazenda"></label>
-      <label class="f"><span>Região</span><input type="text" data-k="regiao" placeholder="Ex.: Sul de Minas"></label>
-      <label class="f"><span>Altitude</span><input type="text" data-k="altitude" placeholder="Ex.: 1.100 m"></label>
-      <label class="f"><span>Variedade</span><input type="text" data-k="variedade" placeholder="Ex.: Catuaí, Bourbon"></label>
-      <label class="f"><span>Processo</span>
-        <select data-k="processo"><option value="">Escolha</option><option>Natural</option><option>Cereja descascado</option><option>Lavado</option><option>Honey</option><option>Fermentado</option><option>Não sei</option></select>
-      </label>
-      <label class="f"><span>Torra</span>
-        <select data-k="torra"><option value="">Escolha</option><option>Clara</option><option>Média-clara</option><option>Média</option><option>Média-escura</option><option>Escura</option></select>
-      </label>
-      <label class="f full"><span>Notas sensoriais</span><input type="text" data-k="notas" placeholder="Ex.: chocolate, caramelo, frutas amarelas"></label>
-      <label class="f"><span>Pontuação SCA</span><span class="hint">Se tiver</span><input type="text" data-k="sca" inputmode="decimal" placeholder="Ex.: 86"></label>
-      <label class="f"><span>Métodos indicados</span><input type="text" data-k="metodos" placeholder="Ex.: coado, prensa, espresso"></label>
-      <div class="full">
-        <p class="q">Descrição do produto</p>
-        <div class="choices">
-          <label class="chip"><input type="radio" data-k="desc" value="Quero que a Impulso crie a partir das informações acima" checked><span>Quero que vocês criem</span></label>
-          <label class="chip"><input type="radio" data-k="desc" value="Já tenho a descrição"><span>Já tenho a descrição</span></label>
-        </div>
-      </div>
-      <label class="f full hidden desctxt"><span>Cole a descrição aqui</span><textarea data-k="descricao" rows="4"></textarea></label>
-    </div>
-  </div>
-</template>
-
-<template id="tPk">
-  <div class="row pk">
-    <label class="f"><span>Tamanho</span><input type="text" data-p="tam" placeholder="250 g"></label>
-    <label class="f"><span>Preço à vista</span><input type="text" data-p="preco" inputmode="decimal" placeholder="R$ 0,00"></label>
-    <div class="moagem">
-      <p class="q" style="font-size:12.5px;margin-bottom:6px">Opções</p>
-      <div class="choices">
-        <label class="chip"><input type="checkbox" data-p="grao" value="Em grão"><span>Em grão</span></label>
-        <label class="chip"><input type="checkbox" data-p="moido" value="Moído"><span>Moído</span></label>
-      </div>
-    </div>
-    <button type="button" class="x" aria-label="Remover embalagem">×</button>
-  </div>
-</template>
-
-<template id="tDim">
-  <div class="row dim">
-    <label class="f tam"><span>Tamanho</span><input type="text" data-d="tam" placeholder="250 g"></label>
-    <label class="f"><span>Peso total (g)</span><input type="text" data-d="peso" inputmode="numeric" placeholder="300"></label>
-    <label class="f"><span>Altura (cm)</span><input type="text" data-d="alt" inputmode="decimal"></label>
-    <label class="f"><span>Largura (cm)</span><input type="text" data-d="larg" inputmode="decimal"></label>
-    <label class="f"><span>Compr. (cm)</span><input type="text" data-d="comp" inputmode="decimal"></label>
-    <button type="button" class="x" aria-label="Remover tamanho">×</button>
   </div>
 </template>
 
 <script>
 (function(){
   var WA = '5535992012430';
-  var KEY = 'impulso-briefing-cafe-v1';
+  var KEY = 'impulso-briefing-cafe-v2';
   var form = document.getElementById('f');
   var cafes = document.getElementById('cafes');
-  var dims = document.getElementById('dims');
   var msg = document.getElementById('msg');
   var tCafe = document.getElementById('tCafe');
-  var tPk = document.getElementById('tPk');
-  var tDim = document.getElementById('tDim');
-  var uid = 0;
 
   function $(s, el){ return (el||document).querySelector(s); }
   function $$(s, el){ return Array.prototype.slice.call((el||document).querySelectorAll(s)); }
@@ -377,51 +255,16 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     e.target.classList.remove('invalid');
     save();
   });
-  form.addEventListener('change', function(e){
-    if (e.target.name === 'politica') togglePolitica();
-    if (e.target.getAttribute('data-k') === 'desc') toggleDesc(e.target.closest('.cafe'));
-    save();
-  });
 
-  function togglePolitica(){
-    var c = $('input[name=politica]:checked');
-    $('#politicaTxt').classList.toggle('hidden', !(c && c.value === 'Tenho regras próprias'));
-  }
-  function toggleDesc(card){
-    var c = $('input[data-k=desc]:checked', card);
-    $('.desctxt', card).classList.toggle('hidden', !(c && c.value === 'Já tenho a descrição'));
-  }
-
-  /* ---------- dynamic rows ---------- */
-  function addPk(card, data){
-    var row = tPk.content.firstElementChild.cloneNode(true);
-    if (data) $$('[data-p]', row).forEach(function(i){
-      var k = i.getAttribute('data-p');
-      if (i.type === 'checkbox') i.checked = !!data[k]; else i.value = data[k] || '';
-    });
-    $('.x', row).onclick = function(){ row.remove(); save(); };
-    $('.pks', card).appendChild(row);
-  }
+  /* ---------- cafés ---------- */
   function addCafe(data){
     var card = tCafe.content.firstElementChild.cloneNode(true);
-    var g = 'desc' + (++uid);
-    $$('input[data-k=desc]', card).forEach(function(r){ r.name = g; });
-    if (data){
-      $$('[data-k]', card).forEach(function(i){
-        var k = i.getAttribute('data-k');
-        if (i.type === 'radio') i.checked = data[k] ? data[k] === i.value : i.defaultChecked;
-        else i.value = data[k] || '';
-      });
-    }
-    var pks = data && data.pks && data.pks.length ? data.pks : [null];
-    pks.forEach(function(p){ addPk(card, p); });
-    $('.addPk', card).onclick = function(){ addPk(card); save(); };
+    if (data) $$('[data-k]', card).forEach(function(i){ i.value = data[i.getAttribute('data-k')] || ''; });
     $('.rm', card).onclick = function(){
       if ($$('.cafe').length === 1) return;
       if (confirm('Remover este café?')) { card.remove(); renumber(); save(); }
     };
     cafes.appendChild(card);
-    toggleDesc(card);
     renumber();
     return card;
   }
@@ -429,44 +272,20 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     var all = $$('.cafe');
     all.forEach(function(c, i){ $('.n', c).textContent = i + 1; $('.rm', c).classList.toggle('hidden', all.length === 1); });
   }
-  function addDim(data){
-    var row = tDim.content.firstElementChild.cloneNode(true);
-    if (data) $$('[data-d]', row).forEach(function(i){ i.value = data[i.getAttribute('data-d')] || ''; });
-    $('.x', row).onclick = function(){ row.remove(); save(); };
-    dims.appendChild(row);
-  }
   document.getElementById('addCafe').onclick = function(){
     var c = addCafe(); save();
     c.scrollIntoView({behavior:'smooth', block:'start'});
     setTimeout(function(){ $('input[data-k=nome]', c).focus({preventScroll:true}); }, 350);
   };
-  document.getElementById('addDim').onclick = function(){ addDim(); save(); };
 
   /* ---------- state ---------- */
   function collect(){
-    var s = { f:{}, cafes:[], dims:[] };
-    $$('[name]', form).forEach(function(i){
-      if (i.closest('.cafe')) return;
-      if (i.type === 'checkbox'){ if (!s.f[i.name]) s.f[i.name] = []; if (i.checked) s.f[i.name].push(i.value); }
-      else if (i.type === 'radio'){ if (i.checked) s.f[i.name] = i.value; }
-      else s.f[i.name] = i.value.trim();
-    });
+    var s = { f:{}, cafes:[] };
+    $$('[name]', form).forEach(function(i){ s.f[i.name] = i.value.trim(); });
     $$('.cafe').forEach(function(card){
-      var c = { pks:[] };
-      $$('[data-k]', card).forEach(function(i){
-        var k = i.getAttribute('data-k');
-        if (i.type === 'radio'){ if (i.checked) c[k] = i.value; }
-        else c[k] = i.value.trim();
-      });
-      $$('.pk', card).forEach(function(row){
-        var p = {};
-        $$('[data-p]', row).forEach(function(i){ var k = i.getAttribute('data-p'); p[k] = i.type === 'checkbox' ? i.checked : i.value.trim(); });
-        c.pks.push(p);
-      });
+      var c = {};
+      $$('[data-k]', card).forEach(function(i){ c[i.getAttribute('data-k')] = i.value.trim(); });
       s.cafes.push(c);
-    });
-    $$('.dim', dims).forEach(function(row){
-      var d = {}; $$('[data-d]', row).forEach(function(i){ d[i.getAttribute('data-d')] = i.value.trim(); }); s.dims.push(d);
     });
     return s;
   }
@@ -478,21 +297,9 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   function restore(){
     var s = null;
     try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
-    if (s && s.f){
-      $$('[name]', form).forEach(function(i){
-        if (i.closest('.cafe')) return;
-        var v = s.f[i.name];
-        if (v == null) return;
-        if (i.type === 'checkbox') i.checked = Array.isArray(v) && v.indexOf(i.value) > -1;
-        else if (i.type === 'radio') i.checked = v === i.value;
-        else i.value = v;
-      });
-    }
+    if (s && s.f) $$('[name]', form).forEach(function(i){ if (s.f[i.name] != null) i.value = s.f[i.name]; });
     var cs = s && s.cafes && s.cafes.length ? s.cafes : [null];
     cs.forEach(function(c){ addCafe(c); });
-    var ds = s && s.dims && s.dims.length ? s.dims : [null];
-    ds.forEach(function(d){ addDim(d); });
-    togglePolitica();
   }
 
   /* ---------- message ---------- */
@@ -509,36 +316,10 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     if (f.historia) o += '• História: ' + f.historia + '\n';
 
     o += '\n*2. CAFÉS (' + s.cafes.length + ')*\n';
-    s.cafes.forEach(function(c, i){
-      o += '\n☕ *' + (i+1) + '. ' + (c.nome || 'Sem nome') + '*\n';
-      c.pks.forEach(function(p){
-        if (!p.tam && !p.preco) return;
-        var op = [p.grao ? 'grão' : '', p.moido ? 'moído' : ''].filter(Boolean).join(' / ');
-        o += '• ' + (p.tam || '?') + ' — ' + (p.preco || 'preço ?') + (op ? ' (' + op + ')' : '') + '\n';
-      });
-      o += line('Estoque', c.estoque) + line('Fazenda/produtor', c.fazenda) + line('Região', c.regiao) + line('Altitude', c.altitude);
-      o += line('Variedade', c.variedade) + line('Processo', c.processo) + line('Torra', c.torra) + line('Notas', c.notas);
-      o += line('SCA', c.sca) + line('Métodos', c.metodos);
-      if (c.desc === 'Já tenho a descrição' && c.descricao) o += '• Descrição: ' + c.descricao + '\n';
-      else o += '• Descrição: criar pela Impulso\n';
-    });
+    s.cafes.forEach(function(c, i){ o += '☕ ' + (i+1) + '. ' + (c.nome || 'Sem nome') + ' — ' + (c.valor || 'valor ?') + '\n'; });
 
     o += '\n*3. ENVIO*\n';
-    o += line('CEP de origem', f.cep) + line('Cidade', f.cidade) + line('Endereço', f.endereco);
-    s.dims.forEach(function(d){
-      if (!d.tam && !d.peso) return;
-      o += '• Pacote ' + (d.tam || '?') + ': ' + (d.peso ? d.peso + ' g' : 'peso ?') + ', ' + [d.alt||'?', d.larg||'?', d.comp||'?'].join(' × ') + ' cm\n';
-    });
-    o += line('Entrega', (f.entrega || []).join(', ')) + line('Frete grátis acima de', f.fretegratis) + line('Prazo de postagem', f.prazopost);
-
-    o += '\n*4. PAGAMENTO*\n';
-    o += line('Já usa', (f.gateway || []).join(', ')) + line('Parcelar até', f.parcelas) + line('Sem juros até', f.semjuros);
-    o += line('Desconto Pix', f.pix) + line('Pedido mínimo', f.minimo);
-
-    o += '\n*5. MARCA E POLÍTICAS*\n';
-    o += line('Cores', f.cores) + line('Troca e devolução', f.politica);
-    if (f.politicatexto && f.politica === 'Tenho regras próprias') o += '• Regras: ' + f.politicatexto + '\n';
-    if (f.obs) o += '• Observações: ' + f.obs + '\n';
+    o += line('CEP de origem', f.cep) + line('Cidade', f.cidade);
 
     o += '\n📸 Em seguida envio as fotos dos cafés e a logo como documento.';
     return o;
@@ -549,11 +330,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     $$('[required]', form).forEach(function(i){ if (!i.value.trim()) bad.push(i); });
     var cnpj = $('[name=cnpj]');
     if (cnpj.value && digits(cnpj.value).length !== 14 && bad.indexOf(cnpj) < 0) bad.push(cnpj);
-    $$('.cafe').forEach(function(card){
-      var rows = $$('.pk', card);
-      var hasPrice = rows.some(function(r){ return $('[data-p=preco]', r).value.trim(); });
-      if (!hasPrice) bad.push($('[data-p=preco]', rows[0] || card) || $('[data-k=nome]', card));
-    });
     bad.forEach(function(i){ i.classList.add('invalid'); });
     return bad;
   }
@@ -563,7 +339,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     msg.className = 'err'; msg.textContent = '';
     var bad = validate();
     if (bad.length){
-      msg.textContent = 'Faltam alguns campos obrigatórios (marcados em vermelho), incluindo pelo menos um preço por café.';
+      msg.textContent = 'Faltam alguns campos obrigatórios (marcados em vermelho).';
       bad[0].scrollIntoView({behavior:'smooth', block:'center'});
       setTimeout(function(){ bad[0].focus({preventScroll:true}); }, 400);
       return;
