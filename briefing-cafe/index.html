@@ -87,7 +87,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0
 
 .rows{display:flex;flex-direction:column;gap:10px}
 .row{display:grid;gap:10px;align-items:end}
-.row.pk{grid-template-columns:1.1fr 1fr 1.4fr auto}
+.row.pk{grid-template-columns:1fr 1fr auto}
 .row.dim{grid-template-columns:1.2fr 1fr 1fr 1fr 1fr auto}
 .row label.f{font-size:12.5px}
 .x{width:38px;height:44px;border:1px solid rgba(20,18,20,.15);border-radius:8px;background:#fff;color:var(--char-faint);font-size:18px;cursor:pointer}
@@ -121,8 +121,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 @media (max-width:620px){
   .grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
-  .row.pk{grid-template-columns:1fr 1fr}
-  .row.pk .moagem{grid-column:1/-1}
   .row.dim{grid-template-columns:1fr 1fr}
   .row.dim .tam{grid-column:1/-1}
   .row .x{grid-column:1/-1;justify-self:end;width:auto;height:34px;padding:0 12px;font-size:13px}
@@ -174,7 +172,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   <!-- 2 CAFES -->
   <fieldset data-sec="Cafés">
     <legend><div class="sec-head"><span class="sec-num">02</span><h2>Seus cafés</h2></div></legend>
-    <p class="sec-desc">Só o nome e o valor de cada café. As descrições eu preparo e te mando para aprovar.</p>
+    <p class="sec-desc">O nome de cada café e os tamanhos que você vende, com o valor de cada um. As descrições eu preparo e te mando para aprovar.</p>
     <div id="cafes"></div>
     <button type="button" class="add big" id="addCafe">+ Adicionar outro café</button>
   </fieldset>
@@ -215,24 +213,35 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 
 <footer>Impulso Digital · Marketing, tecnologia e automação · <a href="/">impulsodigitalads.website</a></footer>
 
+<template id="tPk">
+  <div class="row pk">
+    <label class="f"><span class="req">Tamanho</span><input type="text" data-p="tam" placeholder="Ex.: 250 g" required></label>
+    <label class="f"><span class="req">Valor</span><input type="text" data-p="valor" inputmode="decimal" placeholder="R$ 0,00" required></label>
+    <button type="button" class="x" aria-label="Remover tamanho">×</button>
+  </div>
+</template>
+
 <template id="tCafe">
   <div class="card cafe">
     <div class="card-head"><span class="card-title">Café <span class="n"></span></span><button type="button" class="rm">Remover</button></div>
     <div class="grid">
-      <label class="f"><span class="req">Nome do café</span><input type="text" data-k="nome" placeholder="Ex.: Bourbon Amarelo" required></label>
-      <label class="f"><span class="req">Valor</span><span class="hint">Mais de um tamanho? Escreva todos: 250 g R$ 40 / 500 g R$ 75</span><input type="text" data-k="valor" placeholder="R$ 0,00" required></label>
+      <label class="f full"><span class="req">Nome do café</span><input type="text" data-k="nome" placeholder="Ex.: Bourbon Amarelo" required></label>
     </div>
+    <p class="sub">Tamanhos e valores</p>
+    <div class="rows pks"></div>
+    <button type="button" class="add addPk">+ Adicionar outro tamanho</button>
   </div>
 </template>
 
 <script>
 (function(){
   var WA = '5535992012430';
-  var KEY = 'impulso-briefing-cafe-v2';
+  var KEY = 'impulso-briefing-cafe-v3';
   var form = document.getElementById('f');
   var cafes = document.getElementById('cafes');
   var msg = document.getElementById('msg');
   var tCafe = document.getElementById('tCafe');
+  var tPk = document.getElementById('tPk');
 
   function $(s, el){ return (el||document).querySelector(s); }
   function $$(s, el){ return Array.prototype.slice.call((el||document).querySelectorAll(s)); }
@@ -257,9 +266,23 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   });
 
   /* ---------- cafés ---------- */
+  function addPk(card, data){
+    var row = tPk.content.firstElementChild.cloneNode(true);
+    if (data) $$('[data-p]', row).forEach(function(i){ i.value = data[i.getAttribute('data-p')] || ''; });
+    $('.x', row).onclick = function(){ row.remove(); togglePkRm(card); save(); };
+    $('.pks', card).appendChild(row);
+    togglePkRm(card);
+  }
+  function togglePkRm(card){
+    var rows = $$('.pk', card);
+    rows.forEach(function(r){ $('.x', r).classList.toggle('hidden', rows.length === 1); });
+  }
   function addCafe(data){
     var card = tCafe.content.firstElementChild.cloneNode(true);
     if (data) $$('[data-k]', card).forEach(function(i){ i.value = data[i.getAttribute('data-k')] || ''; });
+    var pks = data && data.pks && data.pks.length ? data.pks : [null];
+    pks.forEach(function(p){ addPk(card, p); });
+    $('.addPk', card).onclick = function(){ addPk(card); save(); var r = $$('.pk', card).pop(); $('input', r).focus(); };
     $('.rm', card).onclick = function(){
       if ($$('.cafe').length === 1) return;
       if (confirm('Remover este café?')) { card.remove(); renumber(); save(); }
@@ -283,8 +306,9 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     var s = { f:{}, cafes:[] };
     $$('[name]', form).forEach(function(i){ s.f[i.name] = i.value.trim(); });
     $$('.cafe').forEach(function(card){
-      var c = {};
+      var c = { pks:[] };
       $$('[data-k]', card).forEach(function(i){ c[i.getAttribute('data-k')] = i.value.trim(); });
+      $$('.pk', card).forEach(function(r){ c.pks.push({ tam: $('[data-p=tam]', r).value.trim(), valor: $('[data-p=valor]', r).value.trim() }); });
       s.cafes.push(c);
     });
     return s;
@@ -316,7 +340,10 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     if (f.historia) o += '• História: ' + f.historia + '\n';
 
     o += '\n*2. CAFÉS (' + s.cafes.length + ')*\n';
-    s.cafes.forEach(function(c, i){ o += '☕ ' + (i+1) + '. ' + (c.nome || 'Sem nome') + ' — ' + (c.valor || 'valor ?') + '\n'; });
+    s.cafes.forEach(function(c, i){
+      o += '\n☕ *' + (i+1) + '. ' + (c.nome || 'Sem nome') + '*\n';
+      (c.pks || []).forEach(function(p){ o += '• ' + (p.tam || '?') + ' — ' + (p.valor || '?') + '\n'; });
+    });
 
     o += '\n*3. ENVIO*\n';
     o += line('CEP de origem', f.cep) + line('Cidade', f.cidade);
