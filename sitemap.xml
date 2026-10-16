@@ -3,12 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.impulsodigitalads.website/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-16</lastmod>
     <image:image><image:loc>https://www.impulsodigitalads.website/assets/og.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/vitrine-completa-1400.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/vitrine-1400.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/kit-1400.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.impulsodigitalads.website/assets/nfc/google-real.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/work/luctor-d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/work/brunelli-d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/work/guardarodas-d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/work/lidiane-d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impulsodigitalads.website/assets/video/depoimento-sandra.webp</image:loc></image:image>
     <image:image><image:loc>https://www.impulsodigitalads.website/assets/img/fundador.webp</image:loc></image:image>
   </url>
 </urlset>
