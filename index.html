@@ -238,9 +238,7 @@
 
   /* tipografia */
   .label{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:10px}
-  .label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--fire)}
-  .label .n{color:var(--fire)}
-  h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:.98}
+    h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:.98}
   em,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
   .h2{font-size:clamp(2.4rem,5.6vw,5rem)}
   .lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--muted);max-width:56ch}
@@ -431,7 +429,7 @@
   /* serviços */
   .svc{border-top:1px solid var(--nline)}
   .svc li{border-bottom:1px solid var(--nline)}
-  .svc a{display:grid;grid-template-columns:70px 1.1fr 1fr 48px;gap:24px;align-items:center;padding:30px 0;position:relative;transition:padding .45s var(--ease)}
+  .svc a{display:grid;grid-template-columns:1.1fr 1fr 48px;gap:24px;align-items:center;padding:30px 0;position:relative;transition:padding .45s var(--ease)}
   .svc a::before{content:"";position:absolute;inset:0;background:var(--fire);transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease);z-index:0;border-radius:4px}
   .svc a > *{position:relative;z-index:1}
   .svc .n{font-family:var(--mono);font-size:13px;color:var(--fire);transition:color .3s}
@@ -578,9 +576,9 @@
   /* responsivo */
   @media (max-width:1100px){
     .nav{gap:20px;font-size:14.5px}
-    .svc a{grid-template-columns:50px 1fr 48px}
-    .svc a > div{grid-column:2}
-    .svc .go{grid-row:1;grid-column:3}
+    .svc a{grid-template-columns:1fr 48px}
+    .svc a > div{grid-column:1}
+    .svc .go{grid-row:1;grid-column:2}
   }
   @media (max-width:980px){
     .nav,.hd .btn{display:none}
@@ -610,7 +608,7 @@
     .ads,.checks,.auto-list,.steps3,.nfc-more,.how{grid-template-columns:1fr}
     .nfc-more div,.how div{padding-left:0 !important;border-left:0 !important;border-bottom:1px solid var(--line-2);padding-bottom:18px}
     .plates{grid-template-columns:repeat(3,1fr);gap:8px}
-    .svc a{grid-template-columns:36px 1fr 40px;gap:14px;padding:24px 0}
+    .svc a{grid-template-columns:1fr 40px;gap:14px;padding:24px 0}
     .svc .go{width:40px;height:40px}
     .stat .v{font-size:clamp(1.6rem,8vw,2.2rem)}
     .kpi b{font-size:1.45rem}
@@ -647,12 +645,12 @@
   </div>
 </header>
 <nav class="mmenu" id="menu-mobile" hidden aria-label="Menu">
-  <a href="#projetos">Trabalhos <small>01</small></a>
-  <a href="#solucoes">Serviços <small>02</small></a>
-  <a href="#resultados">Resultados <small>03</small></a>
-  <a href="#nfc">NFC <small>04</small></a>
-  <a href="#sobre">Sobre <small>05</small></a>
-  <a href="#contato">Contato <small>06</small></a>
+  <a href="#projetos">Trabalhos</a>
+  <a href="#solucoes">Serviços</a>
+  <a href="#resultados">Resultados</a>
+  <a href="#nfc">NFC</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#contato">Contato</a>
   <a class="btn btn-fire" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
 </nav>
 
@@ -693,7 +691,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="label"><span class="n">01</span> Portfólio</span>
+        <span class="label">Portfólio</span>
         <h2 class="h2 rv" id="pf-title">Trabalhos que já estão <em>no ar</em>.</h2>
         <p class="lead rv" style="margin-top:18px">Sites, landing pages, lojas virtuais e bio sites feitos para negócios reais. Passe o mouse para rolar a página, clique para visitar.</p>
       </div>
@@ -738,7 +736,7 @@
       <button class="play" type="button" aria-label="Assistir ao depoimento da Sandra"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><b>Assista · 1min10</b></button>
     </div>
     <div>
-      <span class="label"><span class="n" style="color:#fff">02</span> Resultado real · Gestão de tráfego</span>
+      <span class="label">Resultado real · Gestão de tráfego</span>
       <h2 class="sr" id="res-title">Resultado real de cliente</h2>
       <blockquote class="rv">Nós fizemos um tráfego pago com 300 reais e trouxe um resultado de 8 vendas de 250 reais, em apenas quatro dias.</blockquote>
       <div class="who rv"><b>Sandra Dalva</b><span>Terapeuta e fitoterapeuta · Saúde Verde</span></div>
@@ -759,18 +757,18 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="label"><span class="n">03</span> Serviços</span>
+        <span class="label">Serviços</span>
         <h2 class="h2 rv" id="sol-title">Da vitrine à venda, <em>tudo em um lugar</em>.</h2>
       </div>
       <p class="lead rv" style="max-width:38ch">Criamos a presença digital, levamos as pessoas até ela e automatizamos o caminho até o fechamento.</p>
     </div>
     <ul class="svc">
-      <li class="rv"><a href="#projetos"><span class="n">01</span><h3>Sites &amp; landing pages</h3><div><p>Sites institucionais e páginas de venda rápidos, bonitos e prontos para o Google.</p><div class="tags"><span class="tag">Institucional</span><span class="tag">Landing page</span><span class="tag">SEO técnico</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-      <li class="rv"><a href="#projetos"><span class="n">02</span><h3>E-commerce</h3><div><p>Lojas virtuais com a identidade do seu negócio, pagamento e frete configurados.</p><div class="tags"><span class="tag">Nuvemshop</span><span class="tag">Yampi</span><span class="tag">Catálogo</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-      <li class="rv"><a href="#trafego"><span class="n">03</span><h3>Tráfego pago</h3><div><p>Campanhas no Google Ads e no Meta Ads planejadas a partir do seu objetivo e orçamento.</p><div class="tags"><span class="tag">Google Ads</span><span class="tag">Meta Ads</span><span class="tag">Criativos</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-      <li class="rv"><a href="#automacao"><span class="n">04</span><h3>Automação de WhatsApp</h3><div><p>Fluxos que respondem, qualificam e encaminham cada contato, 24 horas por dia.</p><div class="tags"><span class="tag">Atendimento</span><span class="tag">Funis</span><span class="tag">Follow-up</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-      <li class="rv"><a href="#google"><span class="n">05</span><h3>Perfil da Empresa no Google</h3><div><p>Criação e otimização da sua presença local no Google Maps e na busca.</p><div class="tags"><span class="tag">Google Maps</span><span class="tag">Busca local</span><span class="tag">Avaliações</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
-      <li class="rv"><a href="#nfc"><span class="n">06</span><h3>Tecnologia NFC</h3><div><p>Plaquinhas e cartões por aproximação para avaliações, Instagram, cardápio e bio site.</p><div class="tags"><span class="tag">Avaliações</span><span class="tag">Instagram</span><span class="tag">Cartão digital</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#projetos"><h3>Sites &amp; landing pages</h3><div><p>Sites institucionais e páginas de venda rápidos, bonitos e prontos para o Google.</p><div class="tags"><span class="tag">Institucional</span><span class="tag">Landing page</span><span class="tag">SEO técnico</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#projetos"><h3>E-commerce</h3><div><p>Lojas virtuais com a identidade do seu negócio, pagamento e frete configurados.</p><div class="tags"><span class="tag">Nuvemshop</span><span class="tag">Yampi</span><span class="tag">Catálogo</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#trafego"><h3>Tráfego pago</h3><div><p>Campanhas no Google Ads e no Meta Ads planejadas a partir do seu objetivo e orçamento.</p><div class="tags"><span class="tag">Google Ads</span><span class="tag">Meta Ads</span><span class="tag">Criativos</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#automacao"><h3>Automação de WhatsApp</h3><div><p>Fluxos que respondem, qualificam e encaminham cada contato, 24 horas por dia.</p><div class="tags"><span class="tag">Atendimento</span><span class="tag">Funis</span><span class="tag">Follow-up</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#google"><h3>Perfil da Empresa no Google</h3><div><p>Criação e otimização da sua presença local no Google Maps e na busca.</p><div class="tags"><span class="tag">Google Maps</span><span class="tag">Busca local</span><span class="tag">Avaliações</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li class="rv"><a href="#nfc"><h3>Tecnologia NFC</h3><div><p>Plaquinhas e cartões por aproximação para avaliações, Instagram, cardápio e bio site.</p><div class="tags"><span class="tag">Avaliações</span><span class="tag">Instagram</span><span class="tag">Cartão digital</span></div></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
     </ul>
   </div>
 </section>
@@ -779,7 +777,7 @@
 <section class="sec" id="trafego" aria-labelledby="tr-title">
   <div class="wrap split">
     <div>
-      <span class="label"><span class="n">04</span> Tráfego pago</span>
+      <span class="label">Tráfego pago</span>
       <h2 class="h2 rv l" id="tr-title" style="margin-top:18px">Não basta estar online. É preciso <em>ser encontrado</em>.</h2>
       <div class="ads">
         <div class="rv"><h3><i></i>Google Ads</h3><p>Anúncios para quem já está pesquisando o que você vende, no momento em que está procurando. Rede de pesquisa, campanhas locais e palavras-chave.</p></div>
@@ -807,7 +805,7 @@
 <section class="sec night" id="automacao" aria-labelledby="au-title">
   <div class="wrap split">
     <div>
-      <span class="label"><span class="n">05</span> Automação</span>
+      <span class="label">Automação</span>
       <h2 class="h2 rv l" id="au-title" style="margin-top:18px">Seu WhatsApp vendendo <em>até quando você dorme</em>.</h2>
       <p class="lead rv" style="margin-top:22px">Fluxos que respondem, organizam e encaminham cada contato, para você entrar na conversa só na hora certa.</p>
       <ol class="auto-list">
@@ -839,7 +837,7 @@
   <div class="wrap">
     <div class="split">
       <div>
-        <span class="label"><span class="n">06</span> Presença local</span>
+        <span class="label">Presença local</span>
         <h2 class="h2 rv l" id="g-title" style="margin-top:18px">Seja a primeira coisa que o cliente <em>vê no Google</em>.</h2>
         <p class="lead rv" style="margin-top:22px">Para negócios locais, o Perfil da Empresa costuma ser o primeiro contato com o cliente. Cuidamos dele do começo ao fim.</p>
         <ul class="checks">
@@ -863,7 +861,7 @@
 
     <div class="nfc-hero" id="nfc" aria-labelledby="nfc-title">
       <div>
-        <span class="label"><span class="n">07</span> Tecnologia NFC</span>
+        <span class="label">Tecnologia NFC</span>
         <h2 class="h2 rv l" id="nfc-title" style="margin-top:18px">Aproximou o celular, <em>abriu</em>.</h2>
         <p class="lead rv" style="margin-top:22px">Plaquinhas e cartões com chip NFC levam o cliente direto para a avaliação no Google, o Instagram, o cardápio ou o seu bio site, sem digitar nada e sem aplicativo.</p>
         <div class="ideal rv"><span class="tag c">Ideal para</span><span class="tag">Restaurantes</span><span class="tag">Barbearias</span><span class="tag">Salões</span><span class="tag">Clínicas</span><span class="tag">Academias</span><span class="tag">Pousadas</span><span class="tag">Pet shops</span><span class="tag">Lojas</span></div>
@@ -903,7 +901,7 @@
         <div class="badge"><b>Pedro Lucas</b>Fundador</div>
       </div>
       <div class="txt">
-        <span class="label"><span class="n">08</span> Sobre</span>
+        <span class="label">Sobre</span>
         <h2 class="h2 rv" id="ab-title" style="margin:18px 0 30px">Marketing, tecnologia e automação <em>no mesmo time</em>.</h2>
         <p class="rv">A Impulso Digital é uma agência de marketing para empresas que querem fortalecer sua presença digital e gerar novas oportunidades de venda.</p>
         <p class="rv">Criamos <strong>e-commerces, landing pages e sites profissionais</strong>, fazemos <strong>gestão de tráfego no Google Ads e no Meta Ads</strong>, montamos automações de WhatsApp e funis de vendas, e desenvolvemos <strong>soluções com tecnologia NFC</strong> para negócios locais.</p>
