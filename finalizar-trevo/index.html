@@ -181,33 +181,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     <div class="prod"><b>Drip Coffee<small>Preço da caixa</small></b><input type="text" name="pdrip" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
     <div class="grid gap">
       <label class="f"><span>Quantos sachês vêm na caixa do Drip?</span><input type="number" name="dripqtd" min="1" inputmode="numeric" placeholder="Ex.: 10"></label>
-      <label class="f"><span>Gramas por sachê</span><input type="text" name="dripg" placeholder="Ex.: 10 g"></label>
-    </div>
-  </fieldset>
-
-  <fieldset>
-    <legend><div class="sec-head"><span class="sec-ico">📦</span><h2>Peso e tamanho das embalagens</h2></div></legend>
-    <p class="sec-desc">É com isso que a loja calcula o frete sozinha pro cliente. Meça o pacote já fechado, do jeito que vai pro correio. Se não tiver balança, pode deixar o peso em branco.</p>
-    <div class="dimrow">
-      <span class="nm">Pacote 250 g</span>
-      <label class="f"><span>Peso (g)</span><input type="number" name="d250peso" inputmode="numeric"></label>
-      <label class="f"><span>Altura (cm)</span><input type="number" name="d250a" inputmode="decimal"></label>
-      <label class="f"><span>Largura (cm)</span><input type="number" name="d250l" inputmode="decimal"></label>
-      <label class="f"><span>Fundo (cm)</span><input type="number" name="d250c" inputmode="decimal"></label>
-    </div>
-    <div class="dimrow">
-      <span class="nm">Pacote 500 g</span>
-      <label class="f"><span>Peso (g)</span><input type="number" name="d500peso" inputmode="numeric"></label>
-      <label class="f"><span>Altura (cm)</span><input type="number" name="d500a" inputmode="decimal"></label>
-      <label class="f"><span>Largura (cm)</span><input type="number" name="d500l" inputmode="decimal"></label>
-      <label class="f"><span>Fundo (cm)</span><input type="number" name="d500c" inputmode="decimal"></label>
-    </div>
-    <div class="dimrow">
-      <span class="nm">Caixa Drip</span>
-      <label class="f"><span>Peso (g)</span><input type="number" name="ddpeso" inputmode="numeric"></label>
-      <label class="f"><span>Altura (cm)</span><input type="number" name="dda" inputmode="decimal"></label>
-      <label class="f"><span>Largura (cm)</span><input type="number" name="ddl" inputmode="decimal"></label>
-      <label class="f"><span>Fundo (cm)</span><input type="number" name="ddc" inputmode="decimal"></label>
     </div>
   </fieldset>
 
@@ -215,7 +188,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     <legend><div class="sec-head"><span class="sec-ico">🧾</span><h2>Nota fiscal</h2></div></legend>
     <p class="sec-desc">Pra loja emitir a nota de cada venda sozinha.</p>
     <div class="grid">
-      <label class="f"><span>Inscrição estadual</span><input type="text" name="ie" inputmode="numeric"></label>
       <label class="f"><span>Senha do certificado digital A1</span><span class="hint">Se preferir, me fala por ligação</span><input type="text" name="a1senha" autocomplete="off"></label>
       <div class="callout full"><b>O arquivo do certificado (.pfx)</b> você me manda separado no WhatsApp, como documento. Se não estiver com ele, é só pedir pro seu contador.</div>
     </div>
@@ -223,8 +195,8 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 
   
   <fieldset>
-    <legend><div class="sec-head"><span class="sec-ico">🛒</span><h2>Contato e endereço da loja</h2></div></legend>
-    <p class="sec-desc">O WhatsApp aparece no botão da loja pro cliente tirar dúvidas. O domínio de 1 ano já está incluso.</p>
+    <legend><div class="sec-head"><span class="sec-ico">🛒</span><h2>WhatsApp da loja</h2></div></legend>
+    <p class="sec-desc">Aparece no botão da loja pro cliente tirar dúvidas.</p>
     <div class="grid">
       <div class="full">
         <p class="q">Qual WhatsApp vai no site?</p>
@@ -235,8 +207,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
         </div>
       </div>
       <label class="f hidden" id="waOutroBox"><span>Qual número?</span><input type="tel" name="waoutro" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000"></label>
-      <label class="f full"><span>Endereço do site que você prefere</span><span class="hint">Eu confiro se está livre. Se não estiver, te mando outras opções.</span><input type="text" name="dominio" placeholder="www.cafedotrevo.com.br"></label>
-      <label class="f full"><span>Instagram</span><input type="text" name="instagram" value="@cafedotrevoltda"></label>
     </div>
   </fieldset>
 
@@ -346,10 +316,6 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 
   /* ---------- message ---------- */
   function line(label, v){ return v ? '• ' + label + ': ' + v + '\n' : ''; }
-  function dim(label, p, a, l, c){
-    if (!(p || a || l || c)) return '';
-    return '• ' + label + ': ' + (p ? p + ' g' : 'peso ?') + ', ' + (a || '?') + ' x ' + (l || '?') + ' x ' + (c || '?') + ' cm\n';
-  }
   function block(title, body){ return body ? '\n*' + title + '*\n' + body : ''; }
   function build(f){
     var o = '*CAFÉ DO TREVO: INFORMAÇÕES PRA FINALIZAR A LOJA*\n';
@@ -358,18 +324,13 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     o += block('PREÇOS',
       line('250 g moído', f.p250m) + line('250 g em grãos', f.p250g) +
       line('500 g moído', f.p500m) + line('500 g em grãos', f.p500g) +
-      line('Drip Coffee (caixa)', f.pdrip) + line('Sachês por caixa', f.dripqtd) + line('Gramas por sachê', f.dripg));
-
-    o += block('PESO E MEDIDAS (A x L x F)',
-      dim('Pacote 250 g', f.d250peso, f.d250a, f.d250l, f.d250c) +
-      dim('Pacote 500 g', f.d500peso, f.d500a, f.d500l, f.d500c) +
-      dim('Caixa Drip', f.ddpeso, f.dda, f.ddl, f.ddc));
+      line('Drip Coffee (caixa)', f.pdrip) + line('Sachês por caixa', f.dripqtd));
 
     o += block('NOTA FISCAL',
-      line('Inscrição estadual', f.ie) + line('Senha do certificado', f.a1senha));
+      line('Senha do certificado', f.a1senha));
 
     var wa = f.wa === 'outro' ? f.waoutro : f.wa;
-    o += block('LOJA', line('WhatsApp do site', wa) + line('Domínio', f.dominio) + line('Instagram', f.instagram));
+    o += block('LOJA', line('WhatsApp do site', wa));
 
     o += block('NOVIDADES',
       line('Fermentado fica pronto', f.ferm) + line('Preço do fermentado', f.fermp) +
