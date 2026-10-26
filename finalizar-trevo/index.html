@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Finalizar loja Café do Trevo · Impulso Digital</title>
+<meta name="description" content="Informações que faltam para finalizar a loja do Café do Trevo na Nuvemshop.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2ede4;
+  --sheet:#fbf8f3;
+  --char:#141214;
+  --char-dim:#5c554d;
+  --char-faint:#8a8177;
+  --line:rgba(20,18,20,.12);
+  --red:#ef4423;
+  --red-ink:#c4300f;
+  --void:#0a0a0c;
+  --ink:#f4efe6;
+  --ok:#1f7a4d;
+  --display:'Archivo Black','Arial Black',sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --gutter:clamp(16px,4vw,32px);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--char);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--red-ink)}
+
+.top{background:var(--void);color:var(--ink);padding:14px var(--gutter)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:400 15px/1 var(--display);letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.brand b{color:var(--red)}
+.top small{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#aaa196}
+
+.wrap{max-width:760px;margin:0 auto}
+.hero{padding:44px var(--gutter) 28px}
+.kicker{font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red-ink)}
+h1{font:400 clamp(30px,6vw,46px)/1.05 var(--display);margin:14px 0 16px;letter-spacing:-.01em;text-wrap:balance}
+.lead{color:var(--char-dim);font-size:17px;max-width:60ch}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.steps li{background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:14px;color:var(--char-dim)}
+.steps b{display:block;font:600 12px/1 var(--mono);color:var(--red-ink);margin-bottom:8px;letter-spacing:.06em}
+.save-note{margin-top:16px;font-size:13px;color:var(--char-faint)}
+
+form{padding:0 var(--gutter) 60px}
+fieldset{border:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:26px clamp(18px,4vw,30px) 28px;margin-bottom:18px}
+legend{display:contents}
+.sec-head{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.sec-num{font:600 13px/1 var(--mono);color:var(--red-ink)}
+h2{font:400 22px/1.15 var(--display)}
+.sec-desc{color:var(--char-dim);font-size:14.5px;margin-bottom:22px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.full{grid-column:1/-1}
+label.f{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+label.f span.hint{font-weight:400;color:var(--char-faint);font-size:13px}
+.req::after{content:" *";color:var(--red-ink)}
+input[type=text],input[type=email],input[type=tel],input[type=number],input[type=url],select,textarea{
+  width:100%;font:400 16px/1.4 var(--body);color:var(--char);background:#fff;border:1px solid rgba(20,18,20,.2);border-radius:8px;padding:11px 12px;outline:none;transition:border-color .15s,box-shadow .15s}
+textarea{min-height:92px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(239,68,35,.15)}
+.invalid{border-color:var(--red-ink)!important;box-shadow:0 0 0 3px rgba(196,48,15,.12)!important}
+
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:inline-block;padding:9px 14px;border:1px solid rgba(20,18,20,.2);border-radius:999px;font-size:14px;font-weight:500;background:#fff;transition:all .15s}
+.chip input:checked+span{background:var(--char);color:var(--ink);border-color:var(--char)}
+.chip input:focus-visible+span{box-shadow:0 0 0 3px rgba(239,68,35,.3)}
+.q{font-weight:600;font-size:14px;margin-bottom:8px}
+
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px;background:#fff}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.card-title{font:400 17px/1 var(--display)}
+.rm{background:none;border:0;color:var(--char-faint);font:500 13px var(--body);cursor:pointer;text-decoration:underline}
+.rm:hover{color:var(--red-ink)}
+.sub{font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--char-faint);margin:22px 0 12px;padding-top:18px;border-top:1px dashed var(--line)}
+
+.rows{display:flex;flex-direction:column;gap:10px}
+.row{display:grid;gap:10px;align-items:end}
+.row.pk{grid-template-columns:1fr 1fr auto}
+.row.dim{grid-template-columns:1.2fr 1fr 1fr 1fr 1fr auto}
+.row label.f{font-size:12.5px}
+.x{width:38px;height:44px;border:1px solid rgba(20,18,20,.15);border-radius:8px;background:#fff;color:var(--char-faint);font-size:18px;cursor:pointer}
+.x:hover{color:var(--red-ink);border-color:var(--red-ink)}
+.add{margin-top:10px;background:none;border:1px dashed rgba(20,18,20,.3);border-radius:8px;padding:10px 14px;font:600 14px var(--body);color:var(--char);cursor:pointer;width:100%}
+.add:hover{border-color:var(--red);color:var(--red-ink)}
+.add.big{padding:16px;font-size:15px;background:#fff}
+
+.callout{background:#fff4ef;border:1px solid rgba(239,68,35,.25);border-radius:10px;padding:14px 16px;font-size:14.5px;color:var(--char-dim);margin-top:4px}
+.callout b{color:var(--char)}
+.howto{counter-reset:s;list-style:none;display:grid;gap:10px;margin:14px 0 6px}
+.howto li{counter-increment:s;display:flex;gap:12px;font-size:15px}
+.howto li::before{content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;background:var(--char);color:var(--ink);font:600 13px/26px var(--mono);text-align:center}
+
+.hidden{display:none!important}
+
+.send{background:var(--void);color:var(--ink);border-radius:14px;padding:28px clamp(18px,4vw,30px)}
+.send h2{color:var(--ink)}
+.send p{color:#aaa196;font-size:15px;margin:8px 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:15px 22px;font:700 16px var(--body);cursor:pointer;transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--red);color:#fff;flex:1 1 260px}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.25)}
+.err{color:#ff8a70;font-size:14px;margin-top:12px;min-height:1em}
+.ok{color:#7fd6a7}
+
+footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint);font-size:13px}
+
+@media (max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .row.dim{grid-template-columns:1fr 1fr}
+  .row.dim .tam{grid-column:1/-1}
+  .row .x{grid-column:1/-1;justify-self:end;width:auto;height:34px;padding:0 12px;font-size:13px}
+  .row .x::after{content:" remover"}
+}
+</style>
+<style>
+.prod{display:grid;grid-template-columns:1fr 150px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.prod:last-of-type{border-bottom:0}
+.prod b{font-size:15px}
+.prod small{display:block;color:var(--char-faint);font-size:13px;font-weight:400}
+.sec-ico{font-size:20px;line-height:1}
+.dimrow{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:10px;align-items:end;padding:10px 0;border-bottom:1px dashed var(--line)}
+.dimrow:last-child{border-bottom:0}
+.dimrow .nm{font-weight:600;font-size:14px;padding-bottom:12px}
+.dimrow label.f{font-size:12.5px}
+.check{list-style:none;display:grid;gap:10px;margin-top:6px}
+.check li{display:flex;gap:10px;font-size:15px}
+.check li::before{content:"📷";flex:0 0 auto}
+.gap{margin-top:18px}
+@media (max-width:620px){
+  .prod{grid-template-columns:1fr 120px}
+  .dimrow{grid-template-columns:1fr 1fr}
+  .dimrow .nm{grid-column:1/-1;padding-bottom:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Impulso <b>Digital</b></a>
+    <small>Café do Trevo · Nuvemshop</small>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <p class="kicker">Reta final da sua loja</p>
+  <h1>Falta pouco pro Café do Trevo começar a vender</h1>
+  <p class="lead">Deivison, a loja já está montada e as fotos dos pacotes ficaram ótimas. Os dados da empresa eu já tenho do contrato. Agora só preciso destas informações pra finalizar. O que você ainda não tiver pode ficar em branco.</p>
+  <ol class="steps">
+    <li><b>Passo 1</b>Preencha o que já tiver em mãos</li>
+    <li><b>Passo 2</b>Toque em “Enviar pelo WhatsApp”</li>
+    <li><b>Passo 3</b>Mande as fotos da fazenda como documento</li>
+  </ol>
+  <p class="save-note">Suas respostas ficam salvas neste aparelho. Pode fechar e continuar depois.</p>
+</section>
+
+<form id="f" class="wrap" novalidate autocomplete="on">
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">☕</span><h2>Preço de cada café</h2></div></legend>
+    <p class="sec-desc">O valor que vai aparecer na loja. As descrições eu já preparei com as notas do rótulo (mel, chocolate, caramelo e cítrico, 84,5 pontos).</p>
+    <div class="prod"><b>250 g moído<small>Torra média</small></b><input type="text" name="p250m" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
+    <div class="prod"><b>250 g em grãos<small>Torra média</small></b><input type="text" name="p250g" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
+    <div class="prod"><b>500 g moído<small>Torra média</small></b><input type="text" name="p500m" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
+    <div class="prod"><b>500 g em grãos<small>Torra média</small></b><input type="text" name="p500g" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
+    <div class="prod"><b>Drip Coffee<small>Preço da caixa</small></b><input type="text" name="pdrip" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></div>
+    <div class="grid gap">
+      <label class="f"><span>Quantos sachês vêm na caixa do Drip?</span><input type="number" name="dripqtd" min="1" inputmode="numeric" placeholder="Ex.: 10"></label>
+      <label class="f"><span>Gramas por sachê</span><input type="text" name="dripg" placeholder="Ex.: 10 g"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">📦</span><h2>Peso e tamanho das embalagens</h2></div></legend>
+    <p class="sec-desc">É com isso que a loja calcula o frete sozinha pro cliente. Meça o pacote já fechado, do jeito que vai pro correio. Se não tiver balança, pode deixar o peso em branco.</p>
+    <div class="dimrow">
+      <span class="nm">Pacote 250 g</span>
+      <label class="f"><span>Peso (g)</span><input type="number" name="d250peso" inputmode="numeric"></label>
+      <label class="f"><span>Altura (cm)</span><input type="number" name="d250a" inputmode="decimal"></label>
+      <label class="f"><span>Largura (cm)</span><input type="number" name="d250l" inputmode="decimal"></label>
+      <label class="f"><span>Fundo (cm)</span><input type="number" name="d250c" inputmode="decimal"></label>
+    </div>
+    <div class="dimrow">
+      <span class="nm">Pacote 500 g</span>
+      <label class="f"><span>Peso (g)</span><input type="number" name="d500peso" inputmode="numeric"></label>
+      <label class="f"><span>Altura (cm)</span><input type="number" name="d500a" inputmode="decimal"></label>
+      <label class="f"><span>Largura (cm)</span><input type="number" name="d500l" inputmode="decimal"></label>
+      <label class="f"><span>Fundo (cm)</span><input type="number" name="d500c" inputmode="decimal"></label>
+    </div>
+    <div class="dimrow">
+      <span class="nm">Caixa Drip</span>
+      <label class="f"><span>Peso (g)</span><input type="number" name="ddpeso" inputmode="numeric"></label>
+      <label class="f"><span>Altura (cm)</span><input type="number" name="dda" inputmode="decimal"></label>
+      <label class="f"><span>Largura (cm)</span><input type="number" name="ddl" inputmode="decimal"></label>
+      <label class="f"><span>Fundo (cm)</span><input type="number" name="ddc" inputmode="decimal"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">🧾</span><h2>Nota fiscal</h2></div></legend>
+    <p class="sec-desc">Pra loja emitir a nota de cada venda sozinha. Se for mais fácil, me passe o contato do contador que eu peço direto pra ele.</p>
+    <div class="grid">
+      <label class="f"><span>Inscrição estadual</span><input type="text" name="ie" inputmode="numeric"></label>
+      <div class="full">
+        <p class="q">Certificado digital A1 (arquivo .pfx)</p>
+        <div class="choices">
+          <label class="chip"><input type="radio" name="a1" value="Vou mandar o arquivo no WhatsApp"><span>Vou mandar o arquivo</span></label>
+          <label class="chip"><input type="radio" name="a1" value="Pode pedir direto pro contador"><span>Pede pro contador</span></label>
+          <label class="chip"><input type="radio" name="a1" value="Não sei se tenho"><span>Não sei se tenho</span></label>
+        </div>
+      </div>
+      <label class="f"><span>Senha do certificado</span><span class="hint">Se preferir, me fala por ligação</span><input type="text" name="a1senha" autocomplete="off"></label>
+      <label class="f"><span>Nome do contador ou escritório</span><input type="text" name="contador"></label>
+      <label class="f"><span>WhatsApp do contador</span><input type="tel" name="contadortel" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">🌱</span><h2>A história da fazenda</h2></div></legend>
+    <p class="sec-desc">Vira a página “Quem somos”. Você já me contou que lá era mato, que seu pai comprou a terra e formou o café, e que a torra é com o Vinícius. Só preciso de alguns detalhes. Pode responder curtinho, que eu escrevo o texto e te mando pra aprovar.</p>
+    <div class="grid">
+      <label class="f"><span>Nome do seu pai</span><input type="text" name="pai"></label>
+      <label class="f"><span>Ano em que ele comprou a terra</span><input type="text" name="ano" inputmode="numeric" placeholder="Ex.: 1998"></label>
+      <label class="f"><span>Nome da fazenda</span><input type="text" name="fazenda"></label>
+      <label class="f"><span>Altitude</span><input type="text" name="altitude" placeholder="Ex.: 1.010 m"></label>
+      <label class="f"><span>Quem da família cuida do café hoje?</span><input type="text" name="familia"></label>
+      <label class="f"><span>Colheita</span><input type="text" name="colheita" placeholder="Ex.: manual, seletiva"></label>
+      <label class="f full"><span>O que deixa o Café do Trevo especial, na sua opinião?</span><span class="hint">Cuidado na colheita, secagem, a terra, o clima, a família... o que vier na cabeça</span><textarea name="especial" rows="3"></textarea></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">🛒</span><h2>Contato e endereço da loja</h2></div></legend>
+    <p class="sec-desc">O WhatsApp aparece no botão da loja pro cliente tirar dúvidas. O domínio de 1 ano já está incluso.</p>
+    <div class="grid">
+      <div class="full">
+        <p class="q">Qual WhatsApp vai no site?</p>
+        <div class="choices">
+          <label class="chip"><input type="radio" name="wa" value="(35) 99964-9538"><span>(35) 99964-9538</span></label>
+          <label class="chip"><input type="radio" name="wa" value="(35) 99846-2588"><span>(35) 99846-2588</span></label>
+          <label class="chip"><input type="radio" name="wa" value="outro"><span>Outro</span></label>
+        </div>
+      </div>
+      <label class="f hidden" id="waOutroBox"><span>Qual número?</span><input type="tel" name="waoutro" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000"></label>
+      <label class="f full"><span>Endereço do site que você prefere</span><span class="hint">Eu confiro se está livre. Se não estiver, te mando outras opções.</span><input type="text" name="dominio" placeholder="www.cafedotrevo.com.br"></label>
+      <label class="f full"><span>Instagram</span><input type="text" name="instagram" value="@cafedotrevoltda"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">✨</span><h2>Novidades</h2></div></legend>
+    <p class="sec-desc">Opcional. Não trava a entrega: entram na loja quando estiverem prontos.</p>
+    <div class="grid">
+      <label class="f"><span>Café fermentado: previsão de ficar pronto</span><input type="text" name="ferm" placeholder="Ex.: início de novembro"></label>
+      <label class="f"><span>Preço do fermentado</span><input type="text" name="fermp" inputmode="decimal" data-mask="brl" placeholder="R$ 0,00"></label>
+      <div class="full">
+        <p class="q">Quer vender kit com prensa francesa ou outros acessórios?</p>
+        <div class="choices">
+          <label class="chip"><input type="radio" name="kit" value="Sim"><span>Sim</span></label>
+          <label class="chip"><input type="radio" name="kit" value="Depois"><span>Mais pra frente</span></label>
+          <label class="chip"><input type="radio" name="kit" value="Não"><span>Não</span></label>
+        </div>
+      </div>
+      <label class="f full hidden" id="kitBox"><span>Quais itens e o preço de cada um</span><textarea name="kititens" rows="3" placeholder="Ex.: Prensa francesa 350 ml: R$ 89,90"></textarea></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">📸</span><h2>Fotos que faltam</h2></div></legend>
+    <p class="sec-desc">Depois de enviar o formulário, mande no meu WhatsApp. Sempre <b>como documento</b>, porque assim o WhatsApp não reduz a qualidade.</p>
+    <ul class="check">
+      <li><span>As <b>fotos aéreas da fazenda</b></span></li>
+      <li><span>A lavoura, a colheita ou a secagem, se tiver</span></li>
+      <li><span>A torra e o empacotamento com o Vinícius</span></li>
+      <li><span>Você e a família na fazenda (se quiserem aparecer)</span></li>
+    </ul>
+    <ol class="howto">
+      <li><span>No chat, toque no clipe 📎 (ou no “+” no iPhone)</span></li>
+      <li><span>Escolha <b>Documento</b> e depois “Escolher da galeria” / “Fotos”</span></li>
+      <li><span>Selecione as fotos e envie</span></li>
+    </ol>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><span class="sec-ico">🤝</span><h2>Nossa reunião de entrega</h2></div></legend>
+    <p class="sec-desc">Vou até Luminárias conectar a sua conta do Mercado Pago na loja (precisa do seu login) e te mostrar como acompanhar os pedidos.</p>
+    <div class="grid">
+      <label class="f full"><span>Melhores dias e horários pra você</span><input type="text" name="reuniao" placeholder="Ex.: sábado de manhã ou dia de semana depois das 18h"></label>
+    </div>
+  </fieldset>
+
+  <div class="send">
+    <div class="sec-head"><span class="sec-ico">✓</span><h2>Tudo pronto?</h2></div>
+    <p>Ao tocar no botão abre o WhatsApp com as suas respostas organizadas. É só enviar a mensagem.</p>
+    <div class="btns">
+      <button type="submit" class="btn primary">Enviar pelo WhatsApp</button>
+      <button type="button" class="btn ghost" id="copy">Copiar respostas</button>
+    </div>
+    <p class="err" id="msg" role="status" aria-live="polite"></p>
+  </div>
+</form>
+
+<footer>Impulso Digital · Marketing, tecnologia e automação · <a href="/">impulsodigitalads.website</a></footer>
+
+<script>
+(function(){
+  var WA = '5535992012430';
+  var KEY = 'impulso-finalizar-trevo-v1';
+  var form = document.getElementById('f');
+  var msg = document.getElementById('msg');
+
+  function $(s, el){ return (el||document).querySelector(s); }
+  function $$(s, el){ return Array.prototype.slice.call((el||document).querySelectorAll(s)); }
+
+  /* ---------- masks ---------- */
+  function digits(v){ return v.replace(/\D/g,''); }
+  var masks = {
+    tel: function(v){ v = digits(v).slice(0,11);
+      if (v.length <= 2) return v.length ? '(' + v : v;
+      if (v.length <= 6) return '(' + v.slice(0,2) + ') ' + v.slice(2);
+      if (v.length <= 10) return '(' + v.slice(0,2) + ') ' + v.slice(2,6) + '-' + v.slice(6);
+      return '(' + v.slice(0,2) + ') ' + v.slice(2,7) + '-' + v.slice(7); },
+    brl: function(v){ v = digits(v).replace(/^0+/,'').slice(0,7);
+      if (!v) return '';
+      v = ('00' + v).slice(-Math.max(3, v.length));
+      var i = v.slice(0,-2).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+      return 'R$ ' + i + ',' + v.slice(-2); }
+  };
+
+  /* ---------- show/hide ---------- */
+  function sync(){
+    var wa = $('[name=wa]:checked'), kit = $('[name=kit]:checked');
+    $('#waOutroBox').classList.toggle('hidden', !(wa && wa.value === 'outro'));
+    $('#kitBox').classList.toggle('hidden', !(kit && kit.value === 'Sim'));
+  }
+
+  form.addEventListener('input', function(e){
+    var m = e.target.getAttribute('data-mask');
+    if (m && masks[m]) e.target.value = masks[m](e.target.value);
+    sync(); save();
+  });
+  form.addEventListener('change', function(){ sync(); save(); });
+
+  /* ---------- state ---------- */
+  function collect(){
+    var s = {};
+    $$('[name]', form).forEach(function(i){
+      if ((i.type === 'radio' || i.type === 'checkbox')) { if (i.checked) s[i.name] = i.value; }
+      else s[i.name] = i.value.trim();
+    });
+    return s;
+  }
+  var t;
+  function save(){
+    clearTimeout(t);
+    t = setTimeout(function(){ try { localStorage.setItem(KEY, JSON.stringify(collect())); } catch(e){} }, 250);
+  }
+  function restore(){
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
+    if (s) $$('[name]', form).forEach(function(i){
+      if (s[i.name] == null) return;
+      if (i.type === 'radio') i.checked = (i.value === s[i.name]);
+      else i.value = s[i.name];
+    });
+    sync();
+  }
+
+  /* ---------- message ---------- */
+  function line(label, v){ return v ? '• ' + label + ': ' + v + '\n' : ''; }
+  function dim(label, p, a, l, c){
+    if (!(p || a || l || c)) return '';
+    return '• ' + label + ': ' + (p ? p + ' g' : 'peso ?') + ', ' + (a || '?') + ' x ' + (l || '?') + ' x ' + (c || '?') + ' cm\n';
+  }
+  function block(title, body){ return body ? '\n*' + title + '*\n' + body : ''; }
+  function build(f){
+    var o = '*CAFÉ DO TREVO: INFORMAÇÕES PRA FINALIZAR A LOJA*\n';
+    o += '_Enviado pelo formulário da Impulso Digital_\n';
+
+    o += block('PREÇOS',
+      line('250 g moído', f.p250m) + line('250 g em grãos', f.p250g) +
+      line('500 g moído', f.p500m) + line('500 g em grãos', f.p500g) +
+      line('Drip Coffee (caixa)', f.pdrip) + line('Sachês por caixa', f.dripqtd) + line('Gramas por sachê', f.dripg));
+
+    o += block('PESO E MEDIDAS (A x L x F)',
+      dim('Pacote 250 g', f.d250peso, f.d250a, f.d250l, f.d250c) +
+      dim('Pacote 500 g', f.d500peso, f.d500a, f.d500l, f.d500c) +
+      dim('Caixa Drip', f.ddpeso, f.dda, f.ddl, f.ddc));
+
+    o += block('NOTA FISCAL',
+      line('Inscrição estadual', f.ie) + line('Certificado A1', f.a1) + line('Senha do certificado', f.a1senha) +
+      line('Contador', f.contador) + line('WhatsApp do contador', f.contadortel));
+
+    o += block('HISTÓRIA',
+      line('Pai', f.pai) + line('Ano da compra', f.ano) + line('Fazenda', f.fazenda) + line('Altitude', f.altitude) +
+      line('Quem cuida hoje', f.familia) + line('Colheita', f.colheita) + line('O que deixa especial', f.especial));
+
+    var wa = f.wa === 'outro' ? f.waoutro : f.wa;
+    o += block('LOJA', line('WhatsApp do site', wa) + line('Domínio', f.dominio) + line('Instagram', f.instagram));
+
+    o += block('NOVIDADES',
+      line('Fermentado fica pronto', f.ferm) + line('Preço do fermentado', f.fermp) +
+      line('Kit/acessórios', f.kit) + line('Itens do kit', f.kititens));
+
+    o += block('REUNIÃO DE ENTREGA', line('Melhor dia/horário', f.reuniao));
+
+    o += '\n📸 Em seguida envio as fotos da fazenda como documento.';
+    return o;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = build(collect());
+    msg.className = 'err ok';
+    msg.textContent = 'Abrindo o WhatsApp… Depois de enviar, mande as fotos como documento.';
+    window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+  });
+
+  document.getElementById('copy').onclick = function(){
+    var text = build(collect());
+    var done = function(){ msg.className = 'err ok'; msg.textContent = 'Respostas copiadas. É só colar no WhatsApp.'; };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ msg.textContent = 'Não consegui copiar. Use o botão do WhatsApp.'; }
+      ta.remove();
+    }
+  };
+
+  restore();
+})();
+</script>
+</body>
+</html>
