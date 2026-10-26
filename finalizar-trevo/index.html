@@ -164,7 +164,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   <ol class="steps">
     <li><b>Passo 1</b>Preencha o que já tiver em mãos</li>
     <li><b>Passo 2</b>Toque em “Enviar pelo WhatsApp”</li>
-    <li><b>Passo 3</b>Mande as fotos da fazenda como documento</li>
+    <li><b>Passo 3</b>Mande o arquivo do certificado (.pfx) separado</li>
   </ol>
   <p class="save-note">Suas respostas ficam salvas neste aparelho. Pode fechar e continuar depois.</p>
 </section>
@@ -213,37 +213,15 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 
   <fieldset>
     <legend><div class="sec-head"><span class="sec-ico">🧾</span><h2>Nota fiscal</h2></div></legend>
-    <p class="sec-desc">Pra loja emitir a nota de cada venda sozinha. Se for mais fácil, me passe o contato do contador que eu peço direto pra ele.</p>
+    <p class="sec-desc">Pra loja emitir a nota de cada venda sozinha.</p>
     <div class="grid">
       <label class="f"><span>Inscrição estadual</span><input type="text" name="ie" inputmode="numeric"></label>
-      <div class="full">
-        <p class="q">Certificado digital A1 (arquivo .pfx)</p>
-        <div class="choices">
-          <label class="chip"><input type="radio" name="a1" value="Vou mandar o arquivo no WhatsApp"><span>Vou mandar o arquivo</span></label>
-          <label class="chip"><input type="radio" name="a1" value="Pode pedir direto pro contador"><span>Pede pro contador</span></label>
-          <label class="chip"><input type="radio" name="a1" value="Não sei se tenho"><span>Não sei se tenho</span></label>
-        </div>
-      </div>
-      <label class="f"><span>Senha do certificado</span><span class="hint">Se preferir, me fala por ligação</span><input type="text" name="a1senha" autocomplete="off"></label>
-      <label class="f"><span>Nome do contador ou escritório</span><input type="text" name="contador"></label>
-      <label class="f"><span>WhatsApp do contador</span><input type="tel" name="contadortel" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000"></label>
+      <label class="f"><span>Senha do certificado digital A1</span><span class="hint">Se preferir, me fala por ligação</span><input type="text" name="a1senha" autocomplete="off"></label>
+      <div class="callout full"><b>O arquivo do certificado (.pfx)</b> você me manda separado no WhatsApp, como documento. Se não estiver com ele, é só pedir pro seu contador.</div>
     </div>
   </fieldset>
 
-  <fieldset>
-    <legend><div class="sec-head"><span class="sec-ico">🌱</span><h2>A história da fazenda</h2></div></legend>
-    <p class="sec-desc">Vira a página “Quem somos”. Você já me contou que lá era mato, que seu pai comprou a terra e formou o café, e que a torra é com o Vinícius. Só preciso de alguns detalhes. Pode responder curtinho, que eu escrevo o texto e te mando pra aprovar.</p>
-    <div class="grid">
-      <label class="f"><span>Nome do seu pai</span><input type="text" name="pai"></label>
-      <label class="f"><span>Ano em que ele comprou a terra</span><input type="text" name="ano" inputmode="numeric" placeholder="Ex.: 1998"></label>
-      <label class="f"><span>Nome da fazenda</span><input type="text" name="fazenda"></label>
-      <label class="f"><span>Altitude</span><input type="text" name="altitude" placeholder="Ex.: 1.010 m"></label>
-      <label class="f"><span>Quem da família cuida do café hoje?</span><input type="text" name="familia"></label>
-      <label class="f"><span>Colheita</span><input type="text" name="colheita" placeholder="Ex.: manual, seletiva"></label>
-      <label class="f full"><span>O que deixa o Café do Trevo especial, na sua opinião?</span><span class="hint">Cuidado na colheita, secagem, a terra, o clima, a família... o que vier na cabeça</span><textarea name="especial" rows="3"></textarea></label>
-    </div>
-  </fieldset>
-
+  
   <fieldset>
     <legend><div class="sec-head"><span class="sec-ico">🛒</span><h2>Contato e endereço da loja</h2></div></legend>
     <p class="sec-desc">O WhatsApp aparece no botão da loja pro cliente tirar dúvidas. O domínio de 1 ano já está incluso.</p>
@@ -280,22 +258,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     </div>
   </fieldset>
 
-  <fieldset>
-    <legend><div class="sec-head"><span class="sec-ico">📸</span><h2>Fotos que faltam</h2></div></legend>
-    <p class="sec-desc">Depois de enviar o formulário, mande no meu WhatsApp. Sempre <b>como documento</b>, porque assim o WhatsApp não reduz a qualidade.</p>
-    <ul class="check">
-      <li><span>As <b>fotos aéreas da fazenda</b></span></li>
-      <li><span>A lavoura, a colheita ou a secagem, se tiver</span></li>
-      <li><span>A torra e o empacotamento com o Vinícius</span></li>
-      <li><span>Você e a família na fazenda (se quiserem aparecer)</span></li>
-    </ul>
-    <ol class="howto">
-      <li><span>No chat, toque no clipe 📎 (ou no “+” no iPhone)</span></li>
-      <li><span>Escolha <b>Documento</b> e depois “Escolher da galeria” / “Fotos”</span></li>
-      <li><span>Selecione as fotos e envie</span></li>
-    </ol>
-  </fieldset>
-
+  
   <fieldset>
     <legend><div class="sec-head"><span class="sec-ico">🤝</span><h2>Nossa reunião de entrega</h2></div></legend>
     <p class="sec-desc">Vou até Luminárias conectar a sua conta do Mercado Pago na loja (precisa do seu login) e te mostrar como acompanhar os pedidos.</p>
@@ -403,12 +366,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
       dim('Caixa Drip', f.ddpeso, f.dda, f.ddl, f.ddc));
 
     o += block('NOTA FISCAL',
-      line('Inscrição estadual', f.ie) + line('Certificado A1', f.a1) + line('Senha do certificado', f.a1senha) +
-      line('Contador', f.contador) + line('WhatsApp do contador', f.contadortel));
-
-    o += block('HISTÓRIA',
-      line('Pai', f.pai) + line('Ano da compra', f.ano) + line('Fazenda', f.fazenda) + line('Altitude', f.altitude) +
-      line('Quem cuida hoje', f.familia) + line('Colheita', f.colheita) + line('O que deixa especial', f.especial));
+      line('Inscrição estadual', f.ie) + line('Senha do certificado', f.a1senha));
 
     var wa = f.wa === 'outro' ? f.waoutro : f.wa;
     o += block('LOJA', line('WhatsApp do site', wa) + line('Domínio', f.dominio) + line('Instagram', f.instagram));
@@ -419,7 +377,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
 
     o += block('REUNIÃO DE ENTREGA', line('Melhor dia/horário', f.reuniao));
 
-    o += '\n📸 Em seguida envio as fotos da fazenda como documento.';
+    o += '\n📎 Em seguida envio o arquivo .pfx do certificado digital.';
     return o;
   }
 
@@ -427,7 +385,7 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     e.preventDefault();
     var text = build(collect());
     msg.className = 'err ok';
-    msg.textContent = 'Abrindo o WhatsApp… Depois de enviar, mande as fotos como documento.';
+    msg.textContent = 'Abrindo o WhatsApp… Depois de enviar, mande o arquivo .pfx do certificado.';
     window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
   });
 
