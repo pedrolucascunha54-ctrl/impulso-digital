@@ -127,6 +127,63 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   .row .x::after{content:" remover"}
 }
 .block{margin-top:22px}
+
+.pitch{background:var(--void);color:var(--ink);padding:56px var(--gutter) 60px;margin-bottom:40px}
+.pitch .kicker{color:var(--red)}
+.pitch h2.big{font:400 clamp(28px,5.4vw,42px)/1.06 var(--display);margin:14px 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.pitch .lead{color:#b9b0a5}
+.pitch h3{font:400 22px/1.15 var(--display);margin:52px 0 8px;text-wrap:balance}
+.pitch .sub-lead{color:#aaa196;font-size:15.5px;margin-bottom:22px;max-width:60ch}
+
+.chat{background:#0b141a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23ffffff' fill-opacity='.04'/%3E%3C/svg%3E");border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;margin-top:26px;max-width:460px}
+.chat-top{display:flex;align-items:center;gap:10px;background:#1f2c34;padding:12px 16px}
+.chat-top .av{width:36px;height:36px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:700 15px var(--body);color:#fff}
+.chat-top b{display:block;font-size:15px}
+.chat-top small{font-size:12px;color:#8fa3ad}
+.msgs{display:flex;flex-direction:column;gap:8px;padding:18px 14px 20px}
+.b{max-width:84%;padding:8px 11px 6px;border-radius:10px;font-size:14.5px;line-height:1.42;position:relative}
+.b.in{background:#202c33;align-self:flex-start;border-top-left-radius:2px}
+.b.out{background:#005c4b;align-self:flex-end;border-top-right-radius:2px}
+.b time{display:block;text-align:right;font-size:11px;color:rgba(233,237,239,.55);margin-top:2px}
+.b.out time::after{content:" ✓✓";color:#53bdeb}
+.voice{display:flex;align-items:center;gap:10px;min-width:210px}
+.voice i{width:0;height:0;border-left:12px solid #d1d7db;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.voice .w{flex:1;height:22px;background:repeating-linear-gradient(90deg,rgba(209,215,219,.75) 0 3px,transparent 3px 6px);--wv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 22' preserveAspectRatio='none'%3E%3Cpath d='M0 11h2V7h2v8h2V4h2v14h2V8h2v6h2V2h2v18h2V6h2v10h2V9h2v4h2V5h2v12h2V8h2v6h2V3h2v16h2V7h2v8h2V10h2v2h2V6h2v10h2V4h2v14h2V9h2v4h2V7h2v8h2V11z' fill='%23000'/%3E%3C/svg%3E");-webkit-mask:var(--wv) center/100% 100%;mask:var(--wv) center/100% 100%}
+.voice span{font-size:12px;color:#aebac1}
+.tr{display:block;font-size:12.5px;color:#aebac1;font-style:italic;margin-top:5px;border-top:1px solid rgba(255,255,255,.08);padding-top:5px}
+.note{align-self:center;font:600 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#0b141a;background:#ffd279;padding:6px 10px;border-radius:999px;margin:4px 0}
+
+.benef{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.benef li{list-style:none;background:#141317;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px}
+.benef .ic{font-size:22px;line-height:1;display:block;margin-bottom:10px}
+.benef b{display:block;font-size:16px;margin-bottom:4px;color:var(--ink)}
+.benef p{font-size:14.5px;color:#aaa196;line-height:1.5}
+.benef li.hl{border-color:rgba(239,68,35,.5);background:linear-gradient(160deg,rgba(239,68,35,.14),#141317 60%)}
+
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vs div{border-radius:14px;padding:18px 18px 8px;border:1px solid rgba(255,255,255,.08)}
+.vs .sem{background:#141317}
+.vs .com{background:rgba(239,68,35,.1);border-color:rgba(239,68,35,.4)}
+.vs b{display:block;font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.vs .sem b{color:#8a8177}.vs .com b{color:var(--red)}
+.vs li{list-style:none;font-size:14.5px;color:#cfc7bc;padding:0 0 10px 22px;position:relative}
+.vs .sem li::before{content:"✕";position:absolute;left:0;color:#6f675e}
+.vs .com li::before{content:"✓";position:absolute;left:0;color:var(--red)}
+
+.flow{margin-top:8px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:#0e1015}
+.flow a{display:block}
+.flow img{display:block;width:100%;height:auto}
+.flow figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;font-size:13px;color:#8a8177;border-top:1px solid rgba(255,255,255,.08)}
+.flow figcaption a{color:var(--ink);display:inline}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 12px}
+.stats div{background:#141317;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px}
+.stats strong{display:block;font:400 26px/1 var(--display);color:var(--ink)}
+.stats span{font-size:13px;color:#8a8177}
+.go{display:inline-flex;margin-top:34px;background:var(--red);color:#fff;text-decoration:none;font:700 16px var(--body);padding:15px 22px;border-radius:10px}
+@media (max-width:620px){
+  .benef,.vs{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
 .block .hint{display:block;font-size:13px;color:var(--char-faint);margin:-4px 0 10px}
 </style>
 </head>
@@ -149,6 +206,76 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     <li><b>Pronto</b>Você recebe a proposta com o valor</li>
   </ol>
   <p class="save-note">Suas respostas ficam salvas neste aparelho. Pode fechar e continuar depois.</p>
+</section>
+
+<section class="pitch">
+  <div class="wrap">
+    <p class="kicker">Antes de responder, veja o que a gente entrega</p>
+    <h2 class="big">Não é um robô de “digite 1”. É uma atendente que conversa.</h2>
+    <p class="lead">A automação fala com o seu cliente do jeito que a sua melhor atendente falaria: chama pelo nome, manda áudio, entende quando ele responde por áudio e sabe responder até o que não estava no roteiro, sempre dentro das regras da sua empresa.</p>
+
+    <div class="chat" aria-label="Exemplo de conversa com a automação">
+      <div class="chat-top"><span class="av">A</span><div><b>Ana · atendimento</b><small>online</small></div></div>
+      <div class="msgs">
+        <div class="b in"><span class="voice"><i></i><span class="w"></span><span>0:09</span></span><span class="tr">“Oi, vocês atendem sábado? Quanto fica?”</span><time>21:47</time></div>
+        <span class="note">Entendeu o áudio do cliente</span>
+        <div class="b out">Oi, Mariana! Atendemos sim, aos sábados das 9h às 13h 😊 Vou te mandar um áudio rapidinho explicando como funciona.<time>21:47</time></div>
+        <div class="b out"><span class="voice"><i></i><span class="w"></span><span>0:24</span></span><time>21:47</time></div>
+        <div class="b in">E se eu precisar remarcar depois?<time>21:49</time></div>
+        <span class="note">Pergunta fora do roteiro</span>
+        <div class="b out">Pode remarcar sem custo até 24h antes, é só me chamar aqui. Quer que eu já veja os horários livres deste sábado pra você?<time>21:49</time></div>
+        <div class="b in">Quero sim!<time>21:50</time></div>
+      </div>
+    </div>
+
+    <h3>O que ela faz pela sua empresa</h3>
+    <p class="sub-lead">Tudo isso funcionando sozinho, de dia, de noite e no fim de semana.</p>
+    <ul class="benef">
+      <li class="hl"><span class="ic">💬</span><b>Conversa como uma pessoa</b><p>Nada de menu frio e respostas travadas. Ela cumprimenta, chama pelo nome e escreve no tom da sua marca.</p></li>
+      <li class="hl"><span class="ic">🎙️</span><b>Manda áudios</b><p>Nos momentos certos ela envia áudio, que passa confiança e aproxima, como se fosse alguém da equipe.</p></li>
+      <li class="hl"><span class="ic">👂</span><b>Entende quando o cliente manda áudio</b><p>O cliente fala do jeito que preferir. Ela entende o que foi dito e responde na hora.</p></li>
+      <li class="hl"><span class="ic">🧠</span><b>Responde fora do roteiro</b><p>A inteligência artificial é treinada com os seus preços, regras e políticas. Responde o que o cliente perguntar sem inventar nada.</p></li>
+      <li><span class="ic">⚡</span><b>Responde em segundos, 24 horas</b><p>Cliente que espera vai para o concorrente. Aqui ninguém fica sem resposta, nem às 22h de domingo.</p></li>
+      <li><span class="ic">📅</span><b>Agenda, confirma e lembra</b><p>Mostra os horários livres, marca, manda lembrete antes e pergunta se a pessoa confirma.</p></li>
+      <li><span class="ic">🔁</span><b>Vai atrás de quem sumiu</b><p>Se o cliente parou de responder, ela retoma a conversa depois de um tempo, sem você precisar lembrar.</p></li>
+      <li><span class="ic">🔔</span><b>Chama a equipe na hora certa</b><p>Avisa no celular quando chega um pedido, uma reclamação ou um cliente pronto para fechar, e passa a conversa para uma pessoa.</p></li>
+    </ul>
+
+    <h3>Sem automação e com automação</h3>
+    <div class="vs">
+      <div class="sem"><b>Hoje</b><ul>
+        <li>Mensagem chega à noite e só é respondida no outro dia</li>
+        <li>Alguém da equipe responde as mesmas perguntas o dia inteiro</li>
+        <li>Cliente some e ninguém chama de volta</li>
+        <li>Conversas misturadas, sem saber quem está em qual etapa</li>
+      </ul></div>
+      <div class="com"><b>Com a automação</b><ul>
+        <li>Resposta em segundos, a qualquer hora</li>
+        <li>A equipe só entra quando vale a pena</li>
+        <li>Retomada automática de quem parou de responder</li>
+        <li>Cada cliente etiquetado: novo, interessado, agendado, cliente</li>
+      </ul></div>
+    </div>
+
+    <h3>Uma automação real feita pela Impulso</h3>
+    <p class="sub-lead">É assim por dentro. Cada bloco é uma etapa da conversa, e cada linha é um caminho que o cliente pode seguir. Os textos ficam ocultos para proteger os nossos clientes.</p>
+    <div class="stats">
+      <div><strong>330</strong><span>etapas de conversa</span></div>
+      <div><strong>597</strong><span>caminhos possíveis</span></div>
+      <div><strong>9</strong><span>pontos com IA</span></div>
+      <div><strong>24h</strong><span>no ar, todo dia</span></div>
+    </div>
+    <figure class="flow">
+      <a href="/assets/automacao/fluxo-perto.webp" target="_blank" rel="noopener"><img src="/assets/automacao/fluxo-perto.webp" width="1800" height="1091" loading="lazy" alt="Parte do fluxo da automação: blocos de mensagem, áudio, menu, IA, etiquetas e avisos para a equipe ligados entre si"></a>
+      <figcaption><span>De perto: início da conversa, áudio, menu e IA</span><a href="/assets/automacao/fluxo-perto.webp" target="_blank" rel="noopener">Ampliar</a></figcaption>
+    </figure>
+    <figure class="flow" style="margin-top:14px">
+      <a href="/assets/automacao/fluxo-completo.webp" target="_blank" rel="noopener"><img src="/assets/automacao/fluxo-completo.webp" width="1400" height="1571" loading="lazy" alt="Visão completa da automação com 330 etapas"></a>
+      <figcaption><span>A automação inteira</span><a href="/assets/automacao/fluxo-completo.webp" target="_blank" rel="noopener">Ampliar</a></figcaption>
+    </figure>
+
+    <a class="go" href="#f">Quero uma assim, vou responder o briefing</a>
+  </div>
 </section>
 
 <form id="f" class="wrap" novalidate autocomplete="on">
