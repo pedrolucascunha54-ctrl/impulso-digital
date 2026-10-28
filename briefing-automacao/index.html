@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Briefing da Automação · Impulso Digital</title>
+<meta name="description" content="Formulário para criar a automação de atendimento no WhatsApp da sua empresa.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2ede4;
+  --sheet:#fbf8f3;
+  --char:#141214;
+  --char-dim:#5c554d;
+  --char-faint:#8a8177;
+  --line:rgba(20,18,20,.12);
+  --red:#ef4423;
+  --red-ink:#c4300f;
+  --void:#0a0a0c;
+  --ink:#f4efe6;
+  --ok:#1f7a4d;
+  --display:'Archivo Black','Arial Black',sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --gutter:clamp(16px,4vw,32px);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--char);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--red-ink)}
+
+.top{background:var(--void);color:var(--ink);padding:14px var(--gutter)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font:400 15px/1 var(--display);letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.brand b{color:var(--red)}
+.top small{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#aaa196}
+
+.wrap{max-width:760px;margin:0 auto}
+.hero{padding:44px var(--gutter) 28px}
+.kicker{font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red-ink)}
+h1{font:400 clamp(30px,6vw,46px)/1.05 var(--display);margin:14px 0 16px;letter-spacing:-.01em;text-wrap:balance}
+.lead{color:var(--char-dim);font-size:17px;max-width:60ch}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.steps li{background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:14px;color:var(--char-dim)}
+.steps b{display:block;font:600 12px/1 var(--mono);color:var(--red-ink);margin-bottom:8px;letter-spacing:.06em}
+.save-note{margin-top:16px;font-size:13px;color:var(--char-faint)}
+
+form{padding:0 var(--gutter) 60px}
+fieldset{border:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:26px clamp(18px,4vw,30px) 28px;margin-bottom:18px}
+legend{display:contents}
+.sec-head{display:flex;gap:14px;align-items:baseline;margin-bottom:6px}
+.sec-num{font:600 13px/1 var(--mono);color:var(--red-ink)}
+h2{font:400 22px/1.15 var(--display)}
+.sec-desc{color:var(--char-dim);font-size:14.5px;margin-bottom:22px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.full{grid-column:1/-1}
+label.f{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+label.f span.hint{font-weight:400;color:var(--char-faint);font-size:13px}
+.req::after{content:" *";color:var(--red-ink)}
+input[type=text],input[type=email],input[type=tel],input[type=number],input[type=url],select,textarea{
+  width:100%;font:400 16px/1.4 var(--body);color:var(--char);background:#fff;border:1px solid rgba(20,18,20,.2);border-radius:8px;padding:11px 12px;outline:none;transition:border-color .15s,box-shadow .15s}
+textarea{min-height:92px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(239,68,35,.15)}
+.invalid{border-color:var(--red-ink)!important;box-shadow:0 0 0 3px rgba(196,48,15,.12)!important}
+
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:inline-block;padding:9px 14px;border:1px solid rgba(20,18,20,.2);border-radius:999px;font-size:14px;font-weight:500;background:#fff;transition:all .15s}
+.chip input:checked+span{background:var(--char);color:var(--ink);border-color:var(--char)}
+.chip input:focus-visible+span{box-shadow:0 0 0 3px rgba(239,68,35,.3)}
+.q{font-weight:600;font-size:14px;margin-bottom:8px}
+
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px;background:#fff}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.card-title{font:400 17px/1 var(--display)}
+.rm{background:none;border:0;color:var(--char-faint);font:500 13px var(--body);cursor:pointer;text-decoration:underline}
+.rm:hover{color:var(--red-ink)}
+.sub{font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--char-faint);margin:22px 0 12px;padding-top:18px;border-top:1px dashed var(--line)}
+
+.rows{display:flex;flex-direction:column;gap:10px}
+.row{display:grid;gap:10px;align-items:end}
+.row.pk{grid-template-columns:1fr 1fr auto}
+.row.dim{grid-template-columns:1.2fr 1fr 1fr 1fr 1fr auto}
+.row label.f{font-size:12.5px}
+.x{width:38px;height:44px;border:1px solid rgba(20,18,20,.15);border-radius:8px;background:#fff;color:var(--char-faint);font-size:18px;cursor:pointer}
+.x:hover{color:var(--red-ink);border-color:var(--red-ink)}
+.add{margin-top:10px;background:none;border:1px dashed rgba(20,18,20,.3);border-radius:8px;padding:10px 14px;font:600 14px var(--body);color:var(--char);cursor:pointer;width:100%}
+.add:hover{border-color:var(--red);color:var(--red-ink)}
+.add.big{padding:16px;font-size:15px;background:#fff}
+
+.callout{background:#fff4ef;border:1px solid rgba(239,68,35,.25);border-radius:10px;padding:14px 16px;font-size:14.5px;color:var(--char-dim);margin-top:4px}
+.callout b{color:var(--char)}
+.howto{counter-reset:s;list-style:none;display:grid;gap:10px;margin:14px 0 6px}
+.howto li{counter-increment:s;display:flex;gap:12px;font-size:15px}
+.howto li::before{content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;background:var(--char);color:var(--ink);font:600 13px/26px var(--mono);text-align:center}
+
+.hidden{display:none!important}
+
+.send{background:var(--void);color:var(--ink);border-radius:14px;padding:28px clamp(18px,4vw,30px)}
+.send h2{color:var(--ink)}
+.send p{color:#aaa196;font-size:15px;margin:8px 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:15px 22px;font:700 16px var(--body);cursor:pointer;transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--red);color:#fff;flex:1 1 260px}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.25)}
+.err{color:#ff8a70;font-size:14px;margin-top:12px;min-height:1em}
+.ok{color:#7fd6a7}
+
+footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint);font-size:13px}
+
+@media (max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .row.dim{grid-template-columns:1fr 1fr}
+  .row.dim .tam{grid-column:1/-1}
+  .row .x{grid-column:1/-1;justify-self:end;width:auto;height:34px;padding:0 12px;font-size:13px}
+  .row .x::after{content:" remover"}
+}
+.block{margin-top:22px}
+.block .hint{display:block;font-size:13px;color:var(--char-faint);margin:-4px 0 10px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Impulso <b>Digital</b></a>
+    <small>Briefing · Automação</small>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <p class="kicker">Atendimento automático no WhatsApp</p>
+  <h1>Conte como sua empresa atende, e a gente monta o robô</h1>
+  <p class="lead">Com estas respostas eu desenho a automação do seu WhatsApp e te passo o valor, sem precisar de reunião. Leva uns 10 minutos. O que você não souber pode ficar em branco.</p>
+  <ol class="steps">
+    <li><b>Primeiro</b>Responda sobre a empresa e o atendimento de hoje</li>
+    <li><b>Depois</b>Toque em “Enviar pelo WhatsApp”</li>
+    <li><b>Pronto</b>Você recebe a proposta com o valor</li>
+  </ol>
+  <p class="save-note">Suas respostas ficam salvas neste aparelho. Pode fechar e continuar depois.</p>
+</section>
+
+<form id="f" class="wrap" novalidate autocomplete="on">
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>Sua empresa</h2></div></legend>
+    <p class="sec-desc">Para eu entender o negócio antes de pensar no robô.</p>
+    <div class="grid">
+      <label class="f full"><span class="req">Nome da empresa</span><input type="text" name="empresa" required></label>
+      <label class="f"><span class="req">Ramo / segmento</span><span class="hint">Ex.: clínica, loja de roupas, restaurante</span><input type="text" name="segmento" required></label>
+      <label class="f"><span class="req">Cidade / UF</span><input type="text" name="cidade" placeholder="Lavras / MG" required></label>
+      <label class="f"><span class="req">Seu nome</span><input type="text" name="responsavel" autocomplete="name" required></label>
+      <label class="f"><span class="req">Seu WhatsApp</span><span class="hint">Para eu falar com você</span><input type="tel" name="contato" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000" autocomplete="tel" required></label>
+      <label class="f full"><span>Instagram ou site</span><input type="text" name="instagram" placeholder="@suaempresa"></label>
+      <label class="f full"><span class="req">O que a empresa vende ou faz?</span><span class="hint">Principais produtos ou serviços, em poucas linhas</span><textarea name="oque" rows="3" required></textarea></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>Como é o atendimento hoje</h2></div></legend>
+    <p class="sec-desc">Assim eu sei o tamanho da automação e onde ela mais ajuda.</p>
+    <div class="grid">
+      <label class="f"><span class="req">Número que vai ter a automação</span><input type="tel" name="numero" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000" required></label>
+      <label class="f"><span>Horário de atendimento</span><span class="hint">Ex.: seg a sex 8h às 18h, sáb até 12h</span><input type="text" name="horario"></label>
+    </div>
+    <div class="block"><p class="q">Qual WhatsApp esse número usa?</p><div class="choices">
+      <label class="chip"><input type="radio" name="tipo_wa" value="WhatsApp normal"><span>WhatsApp normal</span></label>
+      <label class="chip"><input type="radio" name="tipo_wa" value="WhatsApp Business"><span>WhatsApp Business</span></label>
+      <label class="chip"><input type="radio" name="tipo_wa" value="API oficial (BSP)"><span>API oficial</span></label>
+      <label class="chip"><input type="radio" name="tipo_wa" value="Não sei"><span>Não sei</span></label>
+    </div></div>
+    <div class="block"><p class="q">Quantas conversas chegam por dia, mais ou menos?</p><div class="choices">
+      <label class="chip"><input type="radio" name="volume" value="Até 20"><span>Até 20</span></label>
+      <label class="chip"><input type="radio" name="volume" value="20 a 50"><span>20 a 50</span></label>
+      <label class="chip"><input type="radio" name="volume" value="50 a 150"><span>50 a 150</span></label>
+      <label class="chip"><input type="radio" name="volume" value="Mais de 150"><span>Mais de 150</span></label>
+    </div></div>
+    <div class="block"><p class="q">Quem responde hoje?</p><div class="choices">
+      <label class="chip"><input type="radio" name="quem" value="Eu mesmo(a)"><span>Eu mesmo(a)</span></label>
+      <label class="chip"><input type="radio" name="quem" value="1 pessoa (secretária/atendente)"><span>1 pessoa</span></label>
+      <label class="chip"><input type="radio" name="quem" value="Uma equipe"><span>Uma equipe</span></label>
+    </div></div>
+    <div class="grid block">
+      <label class="f full"><span>O que mais toma tempo ou dá problema no atendimento?</span><span class="hint">Ex.: demora para responder, cliente some, pergunta sempre a mesma coisa, perde mensagem à noite</span><textarea name="dor" rows="3"></textarea></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>O que o robô precisa fazer</h2></div></legend>
+    <p class="sec-desc">Marque tudo o que você gostaria. Depois eu digo o que faz sentido começar primeiro.</p>
+    <div class="choices">
+      <label class="chip"><input type="checkbox" name="objetivos" value="Responder dúvidas frequentes"><span>Responder dúvidas frequentes</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Mandar preços e catálogo"><span>Mandar preços e catálogo</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Agendar horários"><span>Agendar horários</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Lembrar e confirmar agendamentos"><span>Lembrar e confirmar agendamentos</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Fazer orçamento"><span>Fazer orçamento</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Fechar venda e mandar PIX/link de pagamento"><span>Fechar venda e mandar PIX</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Filtrar o cliente e passar para o vendedor"><span>Filtrar e passar para o vendedor</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Avisar a equipe de pedido ou cliente novo"><span>Avisar a equipe</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Pós-venda e pedir avaliação"><span>Pós-venda e avaliação</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Chamar de volta clientes antigos"><span>Chamar clientes antigos</span></label>
+      <label class="chip"><input type="checkbox" name="objetivos" value="Atender fora do horário"><span>Atender fora do horário</span></label>
+    </div>
+    <div class="grid block">
+      <label class="f full"><span>Outra coisa que o robô deveria fazer?</span><input type="text" name="objetivo_outro"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>O que o robô precisa saber</h2></div></legend>
+    <p class="sec-desc">É daqui que saem as respostas. Quanto mais completo, mais o robô resolve sozinho.</p>
+    <div class="grid">
+      <label class="f full"><span>As perguntas que os clientes mais fazem, e o que você responde</span><span class="hint">Pode ser em tópicos. Ex.: “Vocês entregam? Sim, em Lavras, taxa de R$ 8.”</span><textarea name="faq" rows="6"></textarea></label>
+      <label class="f full"><span>Produtos ou serviços com preço</span><span class="hint">Pode colar a tabela aqui ou mandar um link (Drive, catálogo, cardápio)</span><textarea name="precos" rows="5"></textarea></label>
+      <label class="f full"><span>Entrega, área atendida ou endereço</span><input type="text" name="entrega"></label>
+      <label class="f full"><span>Regras importantes</span><span class="hint">Troca, cancelamento, sinal, prazo, o que não fazem</span><textarea name="regras" rows="3"></textarea></label>
+    </div>
+    <div class="block"><p class="q">Formas de pagamento</p><div class="choices">
+      <label class="chip"><input type="checkbox" name="pagamento" value="PIX"><span>PIX</span></label>
+      <label class="chip"><input type="checkbox" name="pagamento" value="Cartão"><span>Cartão</span></label>
+      <label class="chip"><input type="checkbox" name="pagamento" value="Link de pagamento"><span>Link de pagamento</span></label>
+      <label class="chip"><input type="checkbox" name="pagamento" value="Dinheiro"><span>Dinheiro</span></label>
+      <label class="chip"><input type="checkbox" name="pagamento" value="Boleto"><span>Boleto</span></label>
+    </div></div>
+    <div class="block"><p class="q">Se tem agendamento, onde fica a agenda?</p><div class="choices">
+      <label class="chip"><input type="radio" name="agenda" value="Google Agenda"><span>Google Agenda</span></label>
+      <label class="chip"><input type="radio" name="agenda" value="Sistema próprio"><span>Sistema próprio</span></label>
+      <label class="chip"><input type="radio" name="agenda" value="Caderno / WhatsApp"><span>Caderno ou WhatsApp</span></label>
+      <label class="chip"><input type="radio" name="agenda" value="Não trabalha com agenda"><span>Não tenho agenda</span></label>
+    </div></div>
+    <div class="grid block">
+      <label class="f full"><span>Usa algum sistema que o robô precisaria consultar?</span><span class="hint">Ex.: nome do sistema da clínica, loja virtual, planilha, CRM</span><input type="text" name="sistemas"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>Jeito de falar e passagem para humano</h2></div></legend>
+    <p class="sec-desc">O robô tem que soar como a sua empresa, e saber a hora de chamar alguém.</p>
+    <div class="grid">
+      <label class="f"><span>Nome do atendente virtual</span><span class="hint">Se quiser um. Ex.: “Ana, da Clínica X”</span><input type="text" name="nome_robo"></label>
+      <label class="f"><span>Número que recebe os avisos</span><span class="hint">Quem é chamado quando o robô precisa de alguém</span><input type="tel" name="aviso" inputmode="tel" data-mask="tel" placeholder="(00) 00000-0000"></label>
+    </div>
+    <div class="block"><p class="q">Tom da conversa</p><div class="choices">
+      <label class="chip"><input type="radio" name="tom" value="Mais formal"><span>Mais formal</span></label>
+      <label class="chip"><input type="radio" name="tom" value="Próximo e simpático"><span>Próximo e simpático</span></label>
+      <label class="chip"><input type="radio" name="tom" value="Descontraído"><span>Descontraído</span></label>
+    </div></div>
+    <div class="block"><p class="q">Emojis</p><div class="choices">
+      <label class="chip"><input type="radio" name="emojis" value="Pode usar"><span>Pode usar</span></label>
+      <label class="chip"><input type="radio" name="emojis" value="Poucos"><span>Poucos</span></label>
+      <label class="chip"><input type="radio" name="emojis" value="Nenhum"><span>Nenhum</span></label>
+    </div></div>
+    <div class="block"><p class="q">Quando passar a conversa para uma pessoa?</p><div class="choices">
+      <label class="chip"><input type="checkbox" name="humano" value="Quando o cliente pedir"><span>Quando o cliente pedir</span></label>
+      <label class="chip"><input type="checkbox" name="humano" value="Reclamação"><span>Reclamação</span></label>
+      <label class="chip"><input type="checkbox" name="humano" value="Pedido ou orçamento grande"><span>Pedido grande</span></label>
+      <label class="chip"><input type="checkbox" name="humano" value="Quando o robô não souber responder"><span>Quando não souber responder</span></label>
+      <label class="chip"><input type="checkbox" name="humano" value="Na hora de fechar a venda"><span>Na hora de fechar</span></label>
+    </div></div>
+    <div class="grid block">
+      <label class="f full"><span>Algo que o robô nunca pode falar ou prometer?</span><input type="text" name="proibido"></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><div class="sec-head"><h2>Prazo</h2></div></legend>
+    <div class="choices">
+      <label class="chip"><input type="radio" name="prazo" value="O quanto antes"><span>O quanto antes</span></label>
+      <label class="chip"><input type="radio" name="prazo" value="Em até 15 dias"><span>Em até 15 dias</span></label>
+      <label class="chip"><input type="radio" name="prazo" value="Em até 30 dias"><span>Em até 30 dias</span></label>
+      <label class="chip"><input type="radio" name="prazo" value="Sem pressa"><span>Sem pressa</span></label>
+    </div>
+    <div class="grid block">
+      <label class="f full"><span>Mais alguma coisa?</span><textarea name="obs" rows="3"></textarea></label>
+    </div>
+  </fieldset>
+
+  <div class="send">
+    <div class="sec-head"><span class="sec-num" style="color:var(--red)">✓</span><h2>Tudo pronto?</h2></div>
+    <p>Ao tocar no botão abre o WhatsApp com as suas respostas organizadas. É só enviar a mensagem, e eu volto com a proposta.</p>
+    <div class="btns">
+      <button type="submit" class="btn primary">Enviar pelo WhatsApp</button>
+      <button type="button" class="btn ghost" id="copy">Copiar respostas</button>
+    </div>
+    <p class="err" id="msg" role="status" aria-live="polite"></p>
+  </div>
+</form>
+
+<footer>Impulso Digital · Marketing, tecnologia e automação · <a href="/">impulsodigitalads.website</a></footer>
+
+<script>
+(function(){
+  var WA = '5535992012430';
+  var KEY = 'impulso-briefing-automacao-v1';
+  var form = document.getElementById('f');
+  var msg = document.getElementById('msg');
+
+  function $(s, el){ return (el||document).querySelector(s); }
+  function $$(s, el){ return Array.prototype.slice.call((el||document).querySelectorAll(s)); }
+
+  /* ---------- masks ---------- */
+  function digits(v){ return v.replace(/\D/g,''); }
+  var masks = {
+    tel: function(v){ v = digits(v).slice(0,11);
+      if (v.length <= 2) return v.length ? '(' + v : v;
+      if (v.length <= 6) return '(' + v.slice(0,2) + ') ' + v.slice(2);
+      if (v.length <= 10) return '(' + v.slice(0,2) + ') ' + v.slice(2,6) + '-' + v.slice(6);
+      return '(' + v.slice(0,2) + ') ' + v.slice(2,7) + '-' + v.slice(7); }
+  };
+  function onChange(e){
+    var m = e.target.getAttribute('data-mask');
+    if (m && masks[m]) e.target.value = masks[m](e.target.value);
+    e.target.classList.remove('invalid');
+    save();
+  }
+  form.addEventListener('input', onChange);
+  form.addEventListener('change', onChange);
+
+  /* ---------- state ---------- */
+  function collect(){
+    var s = {};
+    $$('[name]', form).forEach(function(i){
+      if (i.type === 'checkbox'){ s[i.name] = s[i.name] || []; if (i.checked) s[i.name].push(i.value); }
+      else if (i.type === 'radio'){ if (i.checked) s[i.name] = i.value; else if (!(i.name in s)) s[i.name] = ''; }
+      else s[i.name] = i.value.trim();
+    });
+    return s;
+  }
+  var t;
+  function save(){
+    clearTimeout(t);
+    t = setTimeout(function(){ try { localStorage.setItem(KEY, JSON.stringify(collect())); } catch(e){} }, 250);
+  }
+  function restore(){
+    var s = null;
+    try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
+    if (!s) return;
+    $$('[name]', form).forEach(function(i){
+      var v = s[i.name];
+      if (v == null) return;
+      if (i.type === 'checkbox') i.checked = v.indexOf(i.value) >= 0;
+      else if (i.type === 'radio') i.checked = v === i.value;
+      else i.value = v;
+    });
+  }
+
+  /* ---------- message ---------- */
+  function line(label, v){
+    if (Array.isArray(v)) v = v.join(', ');
+    return v ? '• ' + label + ': ' + v + '\n' : '';
+  }
+  function bloco(label, v){ return v ? '• ' + label + ':\n' + v + '\n' : ''; }
+  function build(f){
+    var o = '';
+    o += '*BRIEFING DA AUTOMAÇÃO: ' + (f.empresa || '').toUpperCase() + '*\n';
+    o += '_Enviado pelo formulário da Impulso Digital_\n\n';
+
+    o += '*1. EMPRESA*\n';
+    o += line('Empresa', f.empresa) + line('Segmento', f.segmento) + line('Cidade', f.cidade);
+    o += line('Responsável', f.responsavel) + line('Contato', f.contato) + line('Instagram/site', f.instagram);
+    o += bloco('O que faz', f.oque);
+
+    o += '\n*2. ATENDIMENTO HOJE*\n';
+    o += line('Número da automação', f.numero) + line('Tipo de WhatsApp', f.tipo_wa) + line('Conversas por dia', f.volume);
+    o += line('Quem responde', f.quem) + line('Horário', f.horario);
+    o += bloco('Maior problema', f.dor);
+
+    o += '\n*3. O QUE O ROBÔ DEVE FAZER*\n';
+    (f.objetivos || []).forEach(function(x){ o += '✅ ' + x + '\n'; });
+    o += line('Outro', f.objetivo_outro);
+
+    o += '\n*4. INFORMAÇÕES*\n';
+    o += bloco('Perguntas frequentes', f.faq) + bloco('Produtos e preços', f.precos);
+    o += line('Entrega/endereço', f.entrega) + bloco('Regras', f.regras);
+    o += line('Pagamento', f.pagamento) + line('Agenda', f.agenda) + line('Sistemas', f.sistemas);
+
+    o += '\n*5. JEITO DE FALAR*\n';
+    o += line('Nome do atendente', f.nome_robo) + line('Tom', f.tom) + line('Emojis', f.emojis);
+    o += line('Passar para humano', f.humano) + line('Número de aviso', f.aviso) + line('Nunca falar', f.proibido);
+
+    o += '\n*6. PRAZO*\n';
+    o += line('Prazo', f.prazo) + bloco('Observações', f.obs);
+    return o;
+  }
+
+  function validate(){
+    var bad = [];
+    $$('[required]', form).forEach(function(i){ if (!i.value.trim()) bad.push(i); });
+    $$('[data-mask=tel][required]', form).forEach(function(i){
+      if (i.value && digits(i.value).length < 10 && bad.indexOf(i) < 0) bad.push(i);
+    });
+    bad.forEach(function(i){ i.classList.add('invalid'); });
+    return bad;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    msg.className = 'err'; msg.textContent = '';
+    var bad = validate();
+    if (bad.length){
+      msg.textContent = 'Faltam alguns campos obrigatórios (marcados em vermelho).';
+      bad[0].scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(function(){ bad[0].focus({preventScroll:true}); }, 400);
+      return;
+    }
+    var text = build(collect());
+    msg.className = 'err ok';
+    msg.textContent = 'Abrindo o WhatsApp… É só enviar a mensagem.';
+    window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+  });
+
+  document.getElementById('copy').onclick = function(){
+    var text = build(collect());
+    var done = function(){ msg.className = 'err ok'; msg.textContent = 'Respostas copiadas. É só colar no WhatsApp ou no e-mail.'; };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ msg.textContent = 'Não consegui copiar. Use o botão do WhatsApp.'; }
+      ta.remove();
+    }
+  };
+
+  restore();
+})();
+</script>
+</body>
+</html>
