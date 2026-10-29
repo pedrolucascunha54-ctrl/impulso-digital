@@ -57,7 +57,8 @@
         L('Nome',v('responsavel'))+L('Empresa',v('empresa'))+L('WhatsApp',v('contato'))+L('Cidade',v('cidade'))+L('Ramo',v('segmento'))+
         L(leg[0].textContent,v('q1'))+L(leg[1].textContent,v('q2'))+L('Observações',v('obs'));
       err.textContent='Abrindo o WhatsApp… é só enviar a mensagem.';
-      location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+      var go=function(){location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t);};
+      if(window.impConv)impConv(go);else go();
     });
   });
 })();

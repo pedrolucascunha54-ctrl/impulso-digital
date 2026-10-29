@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18374462075"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18374462075');
+/* conversão Google Ads: clique em link do WhatsApp ou envio de formulário */
+window.impConv=function(cb){var done=false,go=function(){if(!done){done=true;cb&&cb();}};gtag('event','conversion',{send_to:'AW-18374462075/9gj9CP68xK4dEPuU0LlE',event_callback:go});setTimeout(go,900);};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a)impConv();},true);
+</script>
+
 <title>Briefing da Automação · Impulso Digital</title>
 <meta name="description" content="Formulário para criar a automação de atendimento no WhatsApp da sua empresa.">
 <meta name="robots" content="noindex,nofollow">
@@ -546,7 +555,8 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
     var text = build(collect());
     msg.className = 'err ok';
     msg.textContent = 'Abrindo o WhatsApp… É só enviar a mensagem.';
-    window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+    var go = function(){ window.location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text); };
+    if (window.impConv) impConv(go); else go();
   });
 
   document.getElementById('copy').onclick = function(){
