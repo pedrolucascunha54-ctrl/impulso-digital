@@ -491,7 +491,9 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   function build(f){
     var o = '';
     o += '*BRIEFING DA AUTOMAÇÃO: ' + (f.empresa || '').toUpperCase() + '*\n';
-    o += '_Enviado pelo formulário da Impulso Digital_\n\n';
+    o += '_Enviado pelo formulário da Impulso Digital_\n';
+    if (ORIGEM) o += '_Veio da página: ' + ORIGEM + '_\n';
+    o += '\n';
 
     o += '*1. EMPRESA*\n';
     o += line('Empresa', f.empresa) + line('Segmento', f.segmento) + line('Cidade', f.cidade);
@@ -562,6 +564,13 @@ footer{text-align:center;padding:10px var(--gutter) 40px;color:var(--char-faint)
   };
 
   restore();
+
+  /* ---------- prefill vindo das páginas de serviço (?cidade=&segmento=&origem=) ---------- */
+  var P = new URLSearchParams(location.search), ORIGEM = P.get('origem') || '';
+  ['empresa','responsavel','contato','segmento','cidade'].forEach(function(k){
+    var v = P.get(k), i = form.querySelector('[name="'+k+'"]');
+    if (v && i && !i.value.trim()) i.value = v;
+  });
 })();
 </script>
 </body>
