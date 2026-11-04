@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Allow: /assets/
+Disallow: /previa/
 
 Sitemap: https://www.impulsodigitalads.website/sitemap.xml
