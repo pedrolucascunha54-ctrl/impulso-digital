@@ -577,6 +577,26 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   .wa-float:hover{transform:scale(1.08)}
   .wa-float svg{width:30px;height:30px;fill:#fff}
 
+  /* modal de qualificação antes do WhatsApp */
+  body.wa-modal-open{overflow:hidden}
+  .waModal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px}
+  .waModal-backdrop{position:absolute;inset:0;background:rgba(20,18,16,.6);backdrop-filter:blur(3px);opacity:0;transition:opacity .25s var(--ease)}
+  .waModal-card{position:relative;width:100%;max-width:440px;background:var(--paper);border-radius:22px;padding:30px 26px 26px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5);transform:translateY(18px) scale(.97);opacity:0;transition:transform .3s var(--ease),opacity .3s var(--ease);max-height:86vh;overflow:auto}
+  .waModal.open .waModal-backdrop{opacity:1}
+  .waModal.open .waModal-card{transform:none;opacity:1}
+  .waModal-x{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--paper-3);background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,border-color .2s}
+  .waModal-x:hover{background:var(--paper-2);border-color:var(--ink)}
+  .waModal-card .label{display:block;margin-bottom:8px}
+  .waModal-card h3{font-family:var(--display);font-size:24px;font-weight:600;margin:0 0 8px}
+  .waModal-card p{color:var(--ink-2);font-size:15px;margin:0 0 18px}
+  .waModal-opts{display:flex;flex-direction:column;gap:10px}
+  .qopt{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-radius:14px;background:var(--paper-2);color:var(--ink);font-weight:600;font-size:15px;border:1.5px solid transparent;transition:background .2s,border-color .2s,transform .2s}
+  .qopt::after{content:"→";color:var(--fire);font-weight:700}
+  .qopt:hover,.qopt:focus-visible{background:#fff;border-color:var(--fire);transform:translateX(2px)}
+  .qopt-alt{background:transparent;border-color:var(--paper-3);color:var(--ink-2);font-weight:500}
+  .qopt-alt::after{color:var(--ink-2)}
+  @media(max-width:480px){.waModal-card{padding:26px 20px 22px;border-radius:18px}.waModal-card h3{font-size:21px}}
+
   /* reveal */
   .js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
   .js .rv.l{transform:translateX(-40px)}
@@ -651,7 +671,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <a href="#nfc">NFC</a>
       <a href="#sobre">Sobre</a>
     </nav>
-    <a class="btn btn-ink" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
+    <a class="btn btn-ink wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu"><span></span></button>
   </div>
 </header>
@@ -662,7 +682,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <a href="#nfc">NFC</a>
   <a href="#sobre">Sobre</a>
   <a href="#contato">Contato</a>
-  <a class="btn btn-fire" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
+  <a class="btn btn-fire wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
 </nav>
 
 <main id="conteudo">
@@ -677,7 +697,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <h1 class="hero-title" id="hero-title"><span class="line">Sites, anúncios</span><span class="line">e automações</span><span class="line">que <span class="ul"><em>vendem</em><svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 10"/></svg></span>.</span></h1>
     <p class="lead h-in">A Impulso Digital cria a vitrine da sua empresa na internet, leva o cliente certo até ela com tráfego pago e automatiza o caminho até a venda no WhatsApp.</p>
     <div class="hero-ctas h-in">
-      <a class="btn btn-fire" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Quero um orçamento</a>
+      <a class="btn btn-fire wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Quero um orçamento</a>
       <a class="link" href="#projetos">Ver trabalhos <span class="arrow">→</span></a>
     </div>
   </div>
@@ -729,7 +749,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <div class="card next rv" data-cat="all">
         <h3>O próximo pode ser o seu.</h3>
         <p>Conte o que você precisa e a gente monta a solução certa para o seu momento.</p>
-        <a class="btn" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Começar meu projeto <span class="arrow">→</span></a>
+        <a class="btn wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Começar meu projeto <span class="arrow">→</span></a>
       </div>
     </div>
   </div>
@@ -934,7 +954,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <h2 class="rv" id="cta-title">Vamos <em>impulsionar</em> o seu negócio?</h2>
     <p class="lead rv">Conte um pouco sobre a sua empresa e a gente identifica quais soluções fazem mais sentido para o seu momento.</p>
     <div class="row rv">
-      <a class="btn btn-fire" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
+      <a class="btn btn-fire wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg> Falar no WhatsApp</a>
       <a class="btn btn-line" href="https://www.instagram.com/impulso_digitall/" target="_blank" rel="noopener">Instagram @impulso_digitall</a>
     </div>
   </div>
@@ -955,7 +975,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       </div>
       <div>
         <h2>Contato</h2>
-        <ul><li><a href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">WhatsApp · (35) 99201-2430</a></li><li><a href="https://www.instagram.com/impulso_digitall/" target="_blank" rel="noopener">Instagram · @impulso_digitall</a></li><li>Lavras, MG · Brasil</li></ul>
+        <ul><li><a class="wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">WhatsApp · (35) 99201-2430</a></li><li><a href="https://www.instagram.com/impulso_digitall/" target="_blank" rel="noopener">Instagram · @impulso_digitall</a></li><li>Lavras, MG · Brasil</li></ul>
       </div>
     </div>
     <div class="legal">
@@ -965,7 +985,26 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg></a>
+<a class="wa-float wa-quiz" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1C18.1 1.5 15.1.2 12 .2 5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3z"/></svg></a>
+
+<div class="waModal" id="waModal" hidden>
+  <div class="waModal-backdrop" data-waclose></div>
+  <div class="waModal-card" role="dialog" aria-modal="true" aria-labelledby="waModal-title">
+    <button class="waModal-x" type="button" aria-label="Fechar" data-waclose>&times;</button>
+    <span class="label">Antes de chamar no WhatsApp</span>
+    <h3 id="waModal-title">O que você precisa agora?</h3>
+    <p>Escolhe uma opção e já chega lá explicado, sem perder tempo.</p>
+    <div class="waModal-opts">
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20criar%20um%20site%20ou%20landing%20page.">Criar um site ou landing page</a>
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20criar%20uma%20loja%20virtual%20%28e-commerce%29.">Criar uma loja virtual (e-commerce)</a>
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20anunciar%20meu%20neg%C3%B3cio%20%28tr%C3%A1fego%20pago%29.">Anunciar meu negócio (tráfego pago)</a>
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20automatizar%20meu%20WhatsApp%20ou%20Instagram.">Automatizar meu WhatsApp ou Instagram</a>
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20criar%2Fotimizar%20meu%20Perfil%20da%20Empresa%20no%20Google.">Perfil da empresa no Google</a>
+      <a class="qopt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital.%20Preciso%20de%3A%20tecnologia%20NFC%20%28plaquinhas%29.">Tecnologia NFC (plaquinhas)</a>
+      <a class="qopt qopt-alt wa-quiz-opt" target="_blank" rel="noopener" href="https://wa.me/5535992012430?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Impulso%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio.">Ainda não sei, quero falar direto</a>
+    </div>
+  </div>
+</div>
 
 <script>
 (function(){
@@ -1037,6 +1076,31 @@ addEventListener('DOMContentLoaded',function(){
   gsap.to('#wall',{rotateX:8,rotateZ:-4,scale:1.35,ease:'none',scrollTrigger:{trigger:'#inicio',start:'top top',end:'bottom top',scrub:true}});
   gsap.to('#heroInner',{yPercent:-28,opacity:.15,ease:'none',scrollTrigger:{trigger:'#inicio',start:'top top',end:'bottom top',scrub:true}});
 });
+</script>
+<script>
+(function(){
+  var modal=document.getElementById('waModal');
+  if(!modal)return;
+  var lastFocus=null;
+  function openModal(e){
+    if(e)e.preventDefault();
+    lastFocus=document.activeElement;
+    modal.hidden=false;
+    document.body.classList.add('wa-modal-open');
+    requestAnimationFrame(function(){modal.classList.add('open')});
+    var first=modal.querySelector('.qopt');
+    if(first)first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.classList.remove('wa-modal-open');
+    setTimeout(function(){modal.hidden=true;if(lastFocus)lastFocus.focus()},200);
+  }
+  document.querySelectorAll('.wa-quiz').forEach(function(a){a.addEventListener('click',openModal)});
+  modal.querySelectorAll('[data-waclose]').forEach(function(b){b.addEventListener('click',closeModal)});
+  modal.querySelectorAll('.qopt').forEach(function(a){a.addEventListener('click',function(){setTimeout(closeModal,150)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal()});
+})();
 </script>
 </body>
 </html>
