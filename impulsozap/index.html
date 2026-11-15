@@ -7,7 +7,7 @@
 <meta name="description" content="ImpulsoZap: robô de atendimento e caixa de entrada para a equipe no seu próprio número de WhatsApp, pela API oficial da Meta. A gente monta os fluxos pra você. Conta grátis para conhecer, R$ 197 por mês quando conectar seu número.">
 <link rel="canonical" href="https://www.impulsodigitalads.website/impulsozap/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#14110D">
+<meta name="theme-color" content="#07080A">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="ImpulsoZap">
@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 <script>
 /* LINK DO BOTÃO "CRIAR CONTA GRÁTIS": quando o cadastro automático estiver ligado, trocar SÓ esta linha */
 var LINK_CONTA='https://wa.me/5535992012430?text=Quero%20criar%20minha%20conta%20gr%C3%A1tis%20na%20ImpulsoZap';
@@ -365,11 +365,111 @@ html{scroll-behavior:auto}
 .aneis .an,.faixa div,.selo span{animation:none}
 .dor h3 s{background-size:100% .07em}
 }
+
+/* ================= TEMA 3D TECNOLÓGICO ================= */
+:root{--tinta:#07080A;--tinta2:#0E1116;--papel:#EEF1F4;--papel2:#E3E7EC;--nevoa:#8D96A3;--suave:#5B6470;--linha:#D5DAE0;--linha-e:rgba(255,255,255,.1);--syne:'Sora',sans-serif;--serif:'Sora',sans-serif;--grad:linear-gradient(92deg,#FFB24A 0,#FF6A2B 48%,#F0501E 100%)}
+body{background:#07080A}
+.claro{--tinta:#EEF1F4;--papel:#0B0D11;--suave:#8D96A3;--linha:rgba(255,255,255,.12);--laranja-e:#FF7A3D;background:#0B0D11;color:#EEF1F4}
+.sec{overflow:clip}
+.sec.claro::before,.sec.escuro::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 75% 62% at 85% 0,#000,transparent 76%);mask-image:radial-gradient(ellipse 75% 62% at 85% 0,#000,transparent 76%)}
+.sec.claro::before{-webkit-mask-image:radial-gradient(ellipse 75% 62% at 10% 0,#000,transparent 76%);mask-image:radial-gradient(ellipse 75% 62% at 10% 0,#000,transparent 76%)}
+.sec.escuro::after{content:"";position:absolute;width:620px;height:620px;right:-200px;top:18%;background:radial-gradient(circle,rgba(240,80,30,.17),transparent 66%);pointer-events:none}
+.sec>.wrap{position:relative;z-index:1}
+.lbl{display:inline-flex;align-items:center;gap:10px}
+.lbl::before{content:"";width:7px;height:7px;background:var(--laranja);box-shadow:0 0 12px var(--laranja)}
+.monta .lbl::before{background:var(--tinta);box-shadow:none}
+.h1,.h2,.fim h2{font-family:'Sora',sans-serif;font-weight:700;letter-spacing:-.045em}
+.h2{font-size:clamp(31px,4.5vw,62px);line-height:1.04}
+.h1{font-size:clamp(36px,10vw,54px);line-height:1.02;margin:22px 0 22px}
+.h1 em,.h2 em,.fim h2 em,.caso h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.h1 em{margin-top:0}
+.btn{border-radius:14px}
+.btn-p,.btn-p:hover{background:var(--grad)}
+.btn-p{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 14px 44px -10px rgba(240,80,30,.8)}
+.btn-p:hover{filter:brightness(1.12)}
+.btn-s{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
+.nav nav a{border-radius:12px}.nav nav a.ass{background:var(--grad)}
+.marca i{background:var(--grad);box-shadow:0 0 24px rgba(240,80,30,.6)}
+/* hero */
+.hero{background:#07080A}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:-2;display:block}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(7,8,10,.88) 0,rgba(7,8,10,.8) 46%,rgba(7,8,10,0) 72%)}
+.selo{background:rgba(255,255,255,.04)}
+.palco{perspective:1500px}
+.cena{position:absolute;inset:0;display:grid;place-items:start center;transform-style:preserve-3d;will-change:transform}
+.aneis{transform:translateZ(-120px)}
+.aneis .sol{background:radial-gradient(circle,rgba(255,106,43,.6) 0,rgba(240,80,30,.2) 42%,rgba(240,80,30,0) 68%);filter:blur(6px)}
+.aneis .an{border-color:rgba(255,122,61,.5)}
+.fone{background:#05060A;box-shadow:1px 0 0 #4a515b,2px 1px 0 #3f454e,3px 1px 0 #353a42,4px 2px 0 #2c3138,5px 2px 0 #24282e,6px 3px 0 #1d2025,7px 3px 0 #17191d,8px 4px 0 #111316,0 0 0 1.5px #59616c,50px 70px 100px -20px rgba(0,0,0,.95),0 0 150px rgba(240,80,30,.38)}
+.fone::after{content:"";position:absolute;inset:10px;border-radius:37px;background:linear-gradient(118deg,rgba(255,255,255,.26) 0,rgba(255,255,255,0) 26%,rgba(255,255,255,0) 72%,rgba(255,255,255,.08));pointer-events:none;z-index:4}
+.tela-t .av,.cv .av{font-family:'Sora',sans-serif;font-size:12px}
+.ficha{background:rgba(14,17,22,.94);color:#EEF1F4;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 50px -14px #000,0 0 30px rgba(240,80,30,.25);transform:translate3d(0,12px,50px) scale(.94)}
+.ficha.on{transform:translate3d(0,0,95px)}
+.ficha.f3 i{background:var(--grad);color:#07080A}
+.exemplo{color:rgba(238,241,244,.5)}
+.faixa{background:#0B0D11;color:#EEF1F4;border-block:1px solid rgba(255,255,255,.1)}
+.faixa span{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.16em}
+.faixa span::after{background:var(--laranja);box-shadow:0 0 10px var(--laranja);border-radius:0}
+/* dores */
+.dores,.dor{border-color:rgba(255,255,255,.13);border-width:1px}
+.dor h3{font-family:'Sora',sans-serif;font-weight:600;font-size:clamp(22px,2.7vw,36px);line-height:1.14;letter-spacing:-.035em}
+.dor h3 s{color:#AEB6C1}
+/* caixa de entrada */
+.gigante{-webkit-text-stroke:1px rgba(255,255,255,.2)}
+.gigante b{font-family:'Sora',sans-serif;font-style:normal;font-weight:800;letter-spacing:-.05em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.duo>div:last-child,.duo{perspective:1400px}
+.app{box-shadow:0 70px 130px -30px #000,0 0 0 1px rgba(255,255,255,.16),0 0 140px rgba(240,80,30,.24);will-change:transform}
+.lista svg,.inclui svg{filter:drop-shadow(0 0 8px rgba(240,80,30,.7))}
+/* robô */
+.no h3,.passo h3{font-family:'Sora',sans-serif;font-weight:700;letter-spacing:-.035em}
+.no h3{font-size:clamp(20px,2vw,27px)}.passo h3{font-size:clamp(22px,2.1vw,29px)}
+.no.on::before{box-shadow:0 0 22px var(--laranja)}
+.fluxo .fio{box-shadow:0 0 14px var(--laranja)}
+.no .ex{background:#12161C;border-color:rgba(255,255,255,.13);color:#DDE2E8;box-shadow:0 14px 30px -18px #000}
+.no .ex b{color:#3DDC84}
+/* a gente monta */
+.monta{background:var(--grad)}
+.monta h2{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(38px,7.2vw,108px);line-height:1;letter-spacing:-.055em}
+.monta h2 i{font-size:1em;margin-top:.08em;color:#fff;letter-spacing:-.055em}
+.passo p{color:#2A0F05}
+/* caso */
+.caso h2{font-family:'Sora',sans-serif;font-size:clamp(54px,14.6vw,190px);line-height:.92;letter-spacing:-.06em}
+.caso h2 em{font-size:1em;line-height:1}
+.tags li{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:12px}
+/* simulador */
+.calc{border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.03);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 50px 100px -50px #000}
+.cp output{font-family:'Sora',sans-serif}
+.cr{background:linear-gradient(160deg,#151A22,#0A0C10);color:#EEF1F4;border-top:1px solid rgba(255,255,255,.1)}
+.cr .num{font-family:'Sora',sans-serif;letter-spacing:-.06em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 40px rgba(240,80,30,.45))}
+.cr .num span{font-family:var(--mono);font-style:normal;font-size:.13em;letter-spacing:.14em;text-transform:uppercase;color:#EEF1F4;-webkit-text-fill-color:#EEF1F4;margin-top:1.2em}
+.cr p{color:#B8C0CA}
+/* preço */
+.valor{font-family:'Sora',sans-serif;letter-spacing:-.07em;background:linear-gradient(180deg,#fff 18%,#8D96A3);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 70px rgba(240,80,30,.4))}
+.valor sup{-webkit-text-fill-color:var(--laranja)}
+.valor sub{font-family:var(--mono);font-style:normal;font-size:.07em;letter-spacing:.16em;text-transform:uppercase;-webkit-text-fill-color:var(--nevoa);margin-top:2.2em}
+/* faq */
+details{border-color:rgba(255,255,255,.14);border-width:1px}
+summary::after{border-width:1px;border-radius:10px}
+/* final */
+.fim{background:#07080A}
+.fim h2{font-size:clamp(38px,7vw,104px);line-height:1}
+.fixa{border-radius:18px}
+@media (max-width:999px){.ficha.f1,.ficha.f3{left:12px}.ficha.f2{left:auto;right:10px}}
+@media (min-width:760px){
+.h1{font-size:clamp(54px,8vw,74px)}
+.cr{border-top:0;border-left:1px solid rgba(255,255,255,.1)}
+}
+@media (min-width:1000px){
+.h1{font-size:clamp(52px,5vw,78px)}
+.hero::after{background:linear-gradient(90deg,#07080A 0,rgba(7,8,10,.86) 34%,rgba(7,8,10,0) 66%)}
+.cena{place-items:center}
+}
 </style>
 </head>
 <body>
 
 <header class="hero" id="topo">
+  <canvas id="gl" aria-hidden="true"></canvas>
   <div class="nav"><div class="wrap">
     <a class="marca" href="#topo" aria-label="ImpulsoZap, início"><i><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 5 13.2h5.6L9.4 22 19 9.8h-6L13.5 2Z" fill="#14110D"/></svg></i><span>Impulso<b>Zap</b></span></a>
     <nav aria-label="Principal">
@@ -394,6 +494,7 @@ html{scroll-behavior:auto}
     </div>
 
     <div class="palco" aria-hidden="true">
+      <div class="cena" id="cena">
       <div class="aneis"><i class="sol"></i><i class="an"></i><i class="an"></i><i class="an"></i></div>
       <div class="fone"><div class="tela">
         <div class="tela-t"><span class="av">OC</span><div><strong>Oficina Central <svg viewBox="0 0 24 24"><path fill="#25C16A" d="m12 1 2.6 2.2 3.4-.3.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.3L12 23l-2.6-2.2-3.4.3-.9-3.3-3-1.7 1.2-3.2L2.1 9.7l3-1.7.9-3.3 3.4.3L12 1Z"/><path d="m8 12.2 2.7 2.7L16 9.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><small>conta comercial</small></div></div>
@@ -403,6 +504,7 @@ html{scroll-behavior:auto}
       <div class="ficha f1" id="f1"><i></i>Robô respondendo</div>
       <div class="ficha f2" id="f2"><i></i>Etiqueta: Orçamento</div>
       <div class="ficha f3" id="f3"><i>MA</i>Atribuída a Marina</div>
+      </div>
       <p class="exemplo">Conversa de exemplo</p>
     </div>
   </div></div>
@@ -583,6 +685,7 @@ html{scroll-behavior:auto}
 
 <div class="fixa" id="fixa"><span><b>Conta grátis</b>pague só ao conectar o número</span><a class="btn btn-p" data-conta href="#preco">Criar conta</a></div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script>
@@ -645,6 +748,60 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 
 if(!G||calmo){$$('.no').forEach(function(n){n.classList.add('on')});var fio=$('.fio');if(fio)fio.style.transform='none';return}
 G.registerPlugin(ScrollTrigger);
+var largo=innerWidth>=1000;
+
+/* celular em 3D: inclinação base, balanço e resposta ao mouse */
+var cena=$('#cena'),base={y:largo?-22:-14,x:largo?7:5};
+G.set(cena,{rotationY:base.y,rotationX:base.x});
+var sway=G.to(cena,{rotationY:base.y+10,rotationX:base.x-3,duration:5,ease:'sine.inOut',yoyo:true,repeat:-1});
+if(largo&&matchMedia('(hover:hover)').matches){
+  var ry=G.quickTo(cena,'rotationY',{duration:.9,ease:'power3.out'}),rx=G.quickTo(cena,'rotationX',{duration:.9,ease:'power3.out'});
+  hero.addEventListener('mousemove',function(e){sway.pause();var nx=e.clientX/innerWidth-.5,ny=e.clientY/innerHeight-.5;ry(base.y+nx*34);rx(base.x-ny*20)});
+  hero.addEventListener('mouseleave',function(){ry(base.y);rx(base.x);G.delayedCall(1,function(){sway.invalidate().restart()})});
+}
+
+/* cena WebGL: onda de partículas e balões de mensagem em profundidade */
+(function(){
+  var T=window.THREE,cv=$('#gl');if(!T||!cv)return;var R;
+  try{R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){return}
+  R.setPixelRatio(Math.min(devicePixelRatio||1,2));
+  var sc=new T.Scene(),cam=new T.PerspectiveCamera(52,1,.1,120);cam.position.set(0,3,15);
+  sc.fog=new T.FogExp2(0x07080A,.042);
+  var NX=120,NZ=64,geo=new T.BufferGeometry(),pos=new Float32Array(NX*NZ*3),k=0;
+  for(var i=0;i<NX;i++)for(var j=0;j<NZ;j++){pos[k++]=(i-NX/2)*.5;pos[k++]=0;pos[k++]=10-j*.55}
+  geo.setAttribute('position',new T.BufferAttribute(pos,3));
+  var pts=new T.Points(geo,new T.PointsMaterial({color:0xFF6A2B,size:.11,transparent:true,opacity:1}));pts.position.y=-2.9;sc.add(pts);
+  sc.add(new T.AmbientLight(0xffffff,.55));
+  var d1=new T.DirectionalLight(0xffffff,.9);d1.position.set(-4,8,10);sc.add(d1);
+  var p1=new T.PointLight(0xFF6A2B,2.2,40);p1.position.set(6,2,4);sc.add(p1);
+  function rr(w,h,r){var s=new T.Shape();s.moveTo(-w/2+r,-h/2);s.lineTo(w/2-r,-h/2);s.quadraticCurveTo(w/2,-h/2,w/2,-h/2+r);s.lineTo(w/2,h/2-r);s.quadraticCurveTo(w/2,h/2,w/2-r,h/2);s.lineTo(-w/2+r,h/2);s.quadraticCurveTo(-w/2,h/2,-w/2,h/2-r);s.lineTo(-w/2,-h/2+r);s.quadraticCurveTo(-w/2,-h/2,-w/2+r,-h/2);return s}
+  var cores=[0xFF6A2B,0x25C16A,0xE9EDF2,0x1A2029],B=[],linha=new T.MeshBasicMaterial({color:0x07080A,transparent:true,opacity:.42}),linhaC=new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.5});
+  var N=largo?22:13;
+  for(var n=0;n<N;n++){
+    var w=1.5+Math.random()*1.5,h=.62+Math.random()*.5,c=cores[n%4],g=new T.Group();
+    var m=new T.Mesh(new T.ExtrudeGeometry(rr(w,h,.26),{depth:.14,bevelEnabled:true,bevelThickness:.03,bevelSize:.03,bevelSegments:2,curveSegments:8}),new T.MeshStandardMaterial({color:c,roughness:.32,metalness:.25,emissive:c,emissiveIntensity:c===0x1A2029?.0:.22,transparent:true,opacity:.96}));
+    g.add(m);
+    var nl=h>.85?2:1;for(var q=0;q<nl;q++){var lw=w*(.36+Math.random()*.34),l=new T.Mesh(new T.PlaneGeometry(lw,.085),c===0x1A2029?linhaC:linha);l.position.set(-w/2+.26+lw/2,(nl===2?(q?-.13:.13):0),.185);g.add(l)}
+    var lado=n%2?1:-1;
+    var longe=largo&&n%4===3;g.position.set(largo?(longe?-(6+Math.random()*8):1.2+Math.random()*12):lado*(1.3+Math.random()*3.6),largo?-.6+Math.random()*7.2:-6+Math.random()*5.6,longe?-16+Math.random()*6:-16+Math.random()*19);
+    g.rotation.set((Math.random()-.5)*.35,(Math.random()-.5)*.9,(Math.random()-.5)*.16);
+    g.userData={y:g.position.y,f:Math.random()*6.28,v:.35+Math.random()*.5,ry:g.rotation.y};sc.add(g);B.push(g);
+  }
+  var mx=0,my=0,vis=true;
+  addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  function tam(){var w=hero.clientWidth,h=hero.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  tam();addEventListener('resize',tam);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(hero);
+  var t0=performance.now();
+  (function quadro(){requestAnimationFrame(quadro);if(!vis||document.hidden)return;
+    var t=(performance.now()-t0)/1000,a=geo.attributes.position.array;
+    for(var i=0,k=0;i<NX*NZ;i++,k+=3)a[k+1]=Math.sin(a[k]*.38+t*.9)*.5+Math.cos(a[k+2]*.42+t*.7)*.5;
+    geo.attributes.position.needsUpdate=true;
+    for(var b=0;b<B.length;b++){var g=B[b],u=g.userData;g.position.y=u.y+Math.sin(t*u.v+u.f)*.35;g.rotation.y=u.ry+Math.sin(t*u.v*.6+u.f)*.22;g.position.z+=.006;if(g.position.z>(g.position.x<0&&largo?-9:6))g.position.z=-16}
+    cam.position.x+=(mx*2.4-cam.position.x)*.04;cam.position.y+=(3-my*1.2-cam.position.y)*.04;cam.lookAt(0,1.2,0);
+    R.render(sc,cam);
+  })();
+})();
 
 /* entrada do hero */
 var tl=G.timeline({defaults:{ease:'power4.out'}});
@@ -653,7 +810,7 @@ tl.from('.nav',{y:-30,opacity:0,duration:.8})
   .from('.h1 span,.h1 em',{yPercent:110,opacity:0,duration:1.1,stagger:.11},.2)
   .from('.hero .sub,.hero .cta,.hero .micro',{y:26,opacity:0,duration:.9,stagger:.1},.75)
   .from('.aneis .sol',{scale:.2,opacity:0,duration:1.6,ease:'expo.out'},.25)
-  .from('.fone',{y:140,opacity:0,rotate:6,duration:1.4,ease:'expo.out'},.45);
+  .from('.fone',{y:160,opacity:0,duration:1.5,ease:'expo.out'},.45);
 G.to('.hero .aneis .sol',{yPercent:18,scale:1.12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 G.to('.fone',{yPercent:-7,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 
@@ -662,7 +819,7 @@ G.from('#dores .h2',{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{
 $$('.dor').forEach(function(d){G.from(d.children,{x:function(i){return i?40:-40},opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 86%'}})});
 G.fromTo('.gigante',{xPercent:2},{xPercent:-38,ease:'none',scrollTrigger:{trigger:'#recursos',start:'top bottom',end:'bottom top',scrub:.6}});
 G.from('.lista li',{y:30,opacity:0,duration:.7,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.lista',start:'top 82%'}});
-G.from('.app',{clipPath:'inset(0 0 100% 0 round 22px)',y:60,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
+G.fromTo('.app',{rotationX:46,rotationY:-20,scale:.8,opacity:.25,transformPerspective:1300,transformOrigin:'50% 100%'},{rotationX:largo?5:0,rotationY:largo?-9:0,scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:'.app',start:'top 98%',end:'top 38%',scrub:.6}});
 G.from('.cv',{x:-26,opacity:0,duration:.6,stagger:.09,delay:.35,ease:'power3.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
 G.from('.cx-m>*',{y:16,opacity:0,duration:.5,stagger:.22,delay:.7,ease:'power2.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
 G.to('.fio',{scaleY:1,ease:'none',scrollTrigger:{trigger:'#fluxo',start:'top 62%',end:'bottom 62%',scrub:true}});
