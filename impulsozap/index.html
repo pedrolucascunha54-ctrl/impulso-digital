@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ImpulsoZap | Atendimento e automação de WhatsApp pela API oficial</title>
+<meta name="description" content="ImpulsoZap: robô de atendimento e caixa de entrada para a equipe no seu próprio número de WhatsApp, pela API oficial da Meta. A gente monta os fluxos pra você. Conta grátis para conhecer, R$ 197 por mês quando conectar seu número.">
+<link rel="canonical" href="https://www.impulsodigitalads.website/impulsozap/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#14110D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ImpulsoZap">
+<meta property="og:title" content="ImpulsoZap | Seu WhatsApp atende sozinho. Seu número fica com você.">
+<meta property="og:description" content="Robô de atendimento e caixa de entrada para a equipe, pela API oficial da Meta. A gente monta pra você. R$ 197 por mês.">
+<meta property="og:url" content="https://www.impulsodigitalads.website/impulsozap/">
+<meta property="og:image" content="https://www.impulsodigitalads.website/impulsozap/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ImpulsoZap | Seu WhatsApp atende sozinho. Seu número fica com você.">
+<meta name="twitter:description" content="Robô de atendimento e caixa de entrada para a equipe, pela API oficial da Meta. R$ 197 por mês.">
+<meta name="twitter:image" content="https://www.impulsodigitalads.website/impulsozap/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<script>
+/* LINK DO BOTÃO "CRIAR CONTA GRÁTIS": quando o cadastro automático estiver ligado, trocar SÓ esta linha */
+var LINK_CONTA='https://wa.me/5535992012430?text=Quero%20criar%20minha%20conta%20gr%C3%A1tis%20na%20ImpulsoZap';
+document.addEventListener('DOMContentLoaded',function(){[].forEach.call(document.querySelectorAll('[data-conta]'),function(a){a.href=LINK_CONTA;if(LINK_CONTA.indexOf('wa.me')>-1){a.target='_blank';a.rel='noopener'}})});
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","@id":"https://www.impulsodigitalads.website/impulsozap/#app","name":"ImpulsoZap","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.impulsodigitalads.website/impulsozap/","image":"https://www.impulsodigitalads.website/impulsozap/og.jpg","inLanguage":"pt-BR","description":"Atendimento e automação de WhatsApp pela API oficial da Meta (Cloud API): robô de atendimento, caixa de entrada compartilhada com login para a equipe, etiquetas, notas e transferência para humano.","featureList":["API oficial do WhatsApp (Cloud API da Meta)","Caixa de entrada compartilhada com login para a equipe","Robô com menu, perguntas, horário de funcionamento e setores","Avisos automáticos e pesquisa de avaliação","Etiquetas, notas internas e transferência para humano","Fluxos iniciais montados pela Impulso Digital"],"offers":{"@type":"Offer","price":"197.00","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://www.impulsodigitalads.website/impulsozap/#preco","priceSpecification":{"@type":"UnitPriceSpecification","price":"197.00","priceCurrency":"BRL","billingDuration":"P1M","unitText":"mês"}},"provider":{"@id":"https://www.impulsodigitalads.website/#org"}},
+{"@type":"Organization","@id":"https://www.impulsodigitalads.website/#org","name":"Impulso Digital","url":"https://www.impulsodigitalads.website/","taxID":"48.414.287/0001-22","telephone":"+55 35 99201-2430"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"A conta da ImpulsoZap é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim. Você cria a conta sem pagar, entra no painel e conhece a caixa de entrada e o robô. Você paga só quando conectar seu número: aí começa a assinatura de R$ 197 por mês."}},
+{"@type":"Question","name":"Meu número pode ser banido usando a ImpulsoZap?","acceptedAnswer":{"@type":"Answer","text":"A ImpulsoZap usa a API oficial da Meta (Cloud API). Seu número não corre risco de banimento por usar ferramenta não oficial. As regras de uso do WhatsApp continuam valendo para qualquer empresa."}},
+{"@type":"Question","name":"Preciso trocar de número?","acceptedAnswer":{"@type":"Answer","text":"Não. Você conecta o número que a sua empresa já usa."}},
+{"@type":"Question","name":"Quem monta o robô?","acceptedAnswer":{"@type":"Answer","text":"A Impulso Digital monta os fluxos iniciais do seu atendimento: menu, perguntas, horário, setores, avisos e pesquisa de avaliação."}},
+{"@type":"Question","name":"Tem algum custo além dos R$ 197 por mês?","acceptedAnswer":{"@type":"Answer","text":"A Meta pode cobrar por algumas mensagens enviadas pela API oficial. Quando houver, esse custo é do cliente e não está incluído na mensalidade."}},
+{"@type":"Question","name":"Tem fidelidade?","acceptedAnswer":{"@type":"Answer","text":"Não. A assinatura é mensal e você cancela quando quiser. Nos primeiros 7 dias, se desistir, o reembolso é integral."}}
+]}
+]}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18374462075"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18374462075');
+window.impConv=function(cb){var done=false,go=function(){if(!done){done=true;cb&&cb();}};gtag('event','conversion',{send_to:'AW-18374462075/9gj9CP68xK4dEPuU0LlE',event_callback:go});setTimeout(go,900);};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a)impConv();},true);
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--papel:#F2EDE4;--papel2:#E9E2D5;--tinta:#14110D;--tinta2:#1E1A15;--suave:#5E574D;--nevoa:#A79E90;--linha:#DDD4C6;--linha-e:rgba(242,237,228,.14);--laranja:#F0501E;--laranja-e:#C93A0E;--verde:#25C16A;--bolha:#D8F3CF;
+--syne:'Syne',sans-serif;--serif:'Instrument Serif',serif;--mono:'JetBrains Mono',monospace;--pad:20px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden}
+body{background:var(--tinta);color:var(--tinta);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--laranja);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(76px,11vw,150px) 0;position:relative}
+.claro{background:var(--papel);color:var(--tinta)}
+.escuro{background:var(--tinta);color:var(--papel)}
+.lbl{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-e)}
+.escuro .lbl{color:var(--laranja)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,96px);line-height:.96;letter-spacing:-.02em;text-wrap:balance;margin-top:16px}
+.h2 em,.h1 em{font-style:italic;color:var(--laranja)}
+.txt{font-size:clamp(17px,1.5vw,20px);color:var(--suave);max-width:56ch}
+.escuro .txt{color:var(--nevoa)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;white-space:nowrap;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,color .25s,box-shadow .25s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-p{background:var(--laranja);color:#fff;box-shadow:0 10px 30px -10px rgba(240,80,30,.7)}
+.btn-p:hover{transform:translateY(-2px);background:#FF6233}
+.btn-s{border:1.5px solid currentColor}
+.btn-s:hover{background:var(--papel);color:var(--tinta);border-color:var(--papel)}
+.claro .btn-s:hover{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+
+/* topo */
+.nav{position:absolute;inset:0 0 auto 0;z-index:20}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.marca{display:flex;align-items:center;gap:10px;font-family:var(--syne);font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--papel)}
+.marca i{width:34px;height:34px;border-radius:10px;background:var(--laranja);display:grid;place-items:center}
+.marca i svg{width:20px;height:20px}
+.marca b{color:var(--laranja);font-weight:800}
+.nav nav{display:flex;align-items:center;gap:8px}
+.nav nav a{font-size:15px;font-weight:600;color:var(--papel);padding:10px 14px;border-radius:999px}
+.nav nav a.lk{display:none;color:var(--nevoa)}
+.nav nav a.lk:hover{color:var(--papel)}
+.nav nav a.ent{border:1.5px solid var(--linha-e)}
+.nav nav a.ent:hover{background:var(--papel);color:var(--tinta)}
+.nav nav a.ass{display:none;background:var(--laranja);color:#fff}
+
+/* hero */
+.hero{position:relative;background:var(--tinta);color:var(--papel);overflow:hidden;padding:104px 0 0;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-g{display:grid;gap:36px}.hero-g>*{min-width:0}
+.selo{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--papel);border:1px solid var(--linha-e);border-radius:999px;padding:9px 14px 9px 12px}
+.selo span{width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 0 rgba(37,193,106,.6);animation:pisca 2s infinite}
+@keyframes pisca{70%{box-shadow:0 0 0 10px rgba(37,193,106,0)}100%{box-shadow:0 0 0 0 rgba(37,193,106,0)}}
+.h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,16vw,80px);line-height:.9;letter-spacing:-.025em;margin:22px 0 22px}
+.h1 span{display:block}
+.h1 em{display:block;margin-top:.06em}
+.hero .sub{font-size:clamp(17px,1.45vw,20px);color:#CFC7B9;max-width:46ch}
+.hero .sub b{color:var(--papel);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .btn{flex:1 1 auto}
+.micro{margin-top:16px;font-size:14.5px;color:var(--nevoa)}
+.micro b{color:var(--papel);font-weight:600}
+.palco{position:relative;height:560px;display:grid;place-items:start center}
+.aneis{position:absolute;left:50%;top:300px;width:0;height:0;z-index:-1}
+.aneis i{position:absolute;left:0;top:0;border-radius:50%;transform:translate(-50%,-50%)}
+.aneis .sol{width:min(118vw,620px);height:min(118vw,620px);background:radial-gradient(circle at 50% 38%,#FF7A45 0,var(--laranja) 42%,#B93408 100%)}
+.aneis .an{width:min(118vw,620px);height:min(118vw,620px);border:1.5px solid rgba(240,80,30,.55);animation:onda 4.8s linear infinite;opacity:0}
+.aneis .an:nth-child(3){animation-delay:1.6s}.aneis .an:nth-child(4){animation-delay:3.2s}
+@keyframes onda{0%{transform:translate(-50%,-50%) scale(1);opacity:.9}100%{transform:translate(-50%,-50%) scale(2.1);opacity:0}}
+.fone{position:relative;width:286px;height:590px;border-radius:46px;background:#0B0907;padding:10px;box-shadow:0 0 0 1.5px #3A332A,0 50px 90px -30px rgba(0,0,0,.85),0 0 0 9px rgba(20,17,13,.35)}
+.fone::before{content:"";position:absolute;left:50%;top:20px;width:76px;height:20px;border-radius:12px;background:#0B0907;transform:translateX(-50%);z-index:3}
+.tela{height:100%;border-radius:37px;overflow:hidden;background:#ECE5D8;display:flex;flex-direction:column;color:#1B1814}
+.tela-t{background:#F7F3EC;padding:44px 14px 10px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #DDD4C6}
+.tela-t .av{width:36px;height:36px;border-radius:50%;background:var(--tinta);color:var(--papel);display:grid;place-items:center;font-weight:700;font-size:13px;letter-spacing:.02em}
+.tela-t strong{display:flex;align-items:center;gap:5px;font-size:15px;line-height:1.2}
+.tela-t strong svg{width:14px;height:14px}
+.tela-t small{display:block;font-size:11.5px;color:#7A7266;line-height:1.2}
+.corpo{position:relative;flex:1;overflow:hidden;background-image:radial-gradient(rgba(20,17,13,.05) 1px,transparent 1.2px);background-size:14px 14px}
+.msgs{position:absolute;inset:auto 0 0 0;padding:10px 10px 12px;display:flex;flex-direction:column;gap:6px}
+.m{max-width:84%;padding:8px 11px;border-radius:14px;font-size:13.5px;line-height:1.35;box-shadow:0 1px 1px rgba(20,17,13,.1);transform-origin:left bottom}
+.m.bot,.m.hum{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.m.cli{align-self:flex-end;background:var(--bolha);border-top-right-radius:4px;transform-origin:right bottom}
+.m.hum{border-left:3px solid var(--laranja)}
+.m .q{display:block;font-size:11px;font-weight:700;color:var(--laranja-e);margin-bottom:2px}
+.m .ops{display:grid;gap:5px;margin-top:8px}
+.m .ops b{display:block;text-align:center;font-weight:600;font-size:13px;color:#0B7A43;background:#F3F8F1;border:1px solid #D5E7CF;border-radius:9px;padding:6px 8px;transition:background .2s,color .2s,transform .2s}
+.m .ops b.on{background:#0B7A43;color:#fff;transform:scale(.97)}
+.m.sys{align-self:center;max-width:92%;background:#FFF1C9;color:#5C4A12;font-size:11.5px;font-weight:600;text-align:center;border-radius:9px;padding:6px 10px}
+.m.dig{display:flex;gap:4px;padding:11px 12px}
+.m.dig i{width:6px;height:6px;border-radius:50%;background:#A79E90;animation:dig 1s infinite}
+.m.dig i:nth-child(2){animation-delay:.15s}.m.dig i:nth-child(3){animation-delay:.3s}
+@keyframes dig{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.barra{display:flex;align-items:center;gap:8px;padding:8px 10px 14px;background:#F7F3EC}
+.barra span{flex:1;height:34px;border-radius:17px;background:#fff;border:1px solid #DDD4C6;font-size:12.5px;color:#A79E90;display:flex;align-items:center;padding:0 13px}
+.barra i{width:34px;height:34px;border-radius:50%;background:#0B7A43;display:grid;place-items:center}
+.barra i svg{width:15px;height:15px}
+.ficha{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;background:var(--papel);color:var(--tinta);font-size:12.5px;font-weight:700;padding:9px 13px;border-radius:12px;box-shadow:0 18px 40px -14px rgba(0,0,0,.7);white-space:nowrap;opacity:0;transform:translateY(10px) scale(.94);transition:opacity .45s,transform .55s cubic-bezier(.2,1.2,.3,1)}
+.ficha.on{opacity:1;transform:none}
+.ficha i{width:9px;height:9px;border-radius:50%;background:var(--verde);flex:none}
+.ficha.f2 i{background:var(--laranja);border-radius:3px}
+.ficha.f3 i{width:22px;height:22px;background:var(--tinta);color:var(--papel);font-weight:700;font-size:10px;display:grid;place-items:center;font-style:normal}
+.ficha.f1{top:92px;left:calc(50% - 178px)}
+.ficha.f2{top:292px;left:calc(50% + 62px)}
+.ficha.f3{top:438px;left:calc(50% - 184px)}
+.exemplo{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,237,228,.55);z-index:5}
+
+/* faixa */
+.faixa{background:var(--laranja);color:var(--tinta);overflow:hidden;padding:15px 0;position:relative;z-index:6}
+.faixa div{display:flex;width:max-content;animation:rola 34s linear infinite}
+.faixa span{font-family:var(--syne);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;padding-right:34px;display:flex;align-items:center;gap:34px}
+.faixa span::after{content:"";width:7px;height:7px;background:var(--tinta);border-radius:50%}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* dores */
+.dores{margin-top:clamp(40px,6vw,80px);border-top:1.5px solid var(--tinta)}
+.dor{display:grid;gap:14px;padding:26px 0;border-bottom:1.5px solid var(--tinta)}
+.dor h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.3vw,56px);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.dor h3 s{text-decoration:none;background:linear-gradient(var(--laranja),var(--laranja)) left 58%/0 .07em no-repeat;transition:background-size .9s cubic-bezier(.6,0,.2,1)}
+.dor.on h3 s{background-size:100% .07em}
+.dor p{color:var(--suave);font-size:16.5px}
+.dor .res{display:flex;gap:11px;align-items:flex-start;font-weight:600;color:var(--tinta);margin-top:10px;font-size:17px}
+.dor .res svg{width:22px;height:22px;flex:none;margin-top:2px}
+
+/* caixa de entrada */
+.gigante{font-family:var(--syne);font-weight:800;font-size:clamp(64px,13vw,210px);line-height:.9;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(242,237,228,.22);will-change:transform;margin-bottom:clamp(36px,5vw,70px);padding-left:var(--pad)}
+.gigante b{color:var(--laranja);-webkit-text-stroke:0;font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
+.duo{display:grid;gap:44px;align-items:center}
+.lista{list-style:none;margin-top:28px;display:grid;gap:0}
+.lista li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:16px 0;border-top:1px solid var(--linha-e)}
+.lista li:last-child{border-bottom:1px solid var(--linha-e)}
+.lista svg{width:22px;height:22px;margin-top:3px;grid-row:span 2}
+.lista strong{font-size:18px;font-weight:700}
+.lista span{color:var(--nevoa);font-size:15.5px;grid-column:2}
+.app{background:var(--papel);color:var(--tinta);border-radius:22px;overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(242,237,228,.12);font-size:13.5px}
+.app-t{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--papel2);border-bottom:1px solid var(--linha);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+.app-t i{width:10px;height:10px;border-radius:50%;background:var(--linha)}
+.app-t i:first-child{background:var(--laranja)}
+.app-t em{margin-left:auto;font-style:normal;display:flex;align-items:center;gap:6px}
+.app-t em::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--verde)}
+.app-g{display:grid}
+.cvs{border-bottom:1px solid var(--linha)}
+.cv{display:grid;grid-template-columns:38px 1fr auto;gap:2px 11px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--linha);position:relative}
+.cv:last-child{border-bottom:0}
+.cv.at{background:#fff}
+.cv.at::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--laranja)}
+.cv .av{grid-row:span 2;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--tinta);color:var(--papel)}
+.cv:nth-child(2) .av{background:#C8BDA9;color:var(--tinta)}.cv:nth-child(3) .av{background:var(--laranja);color:#fff}.cv:nth-child(4) .av{background:#0B7A43;color:#fff}
+.cv strong{font-size:14px}
+.cv time{font-size:11px;color:var(--suave)}
+.cv p{grid-column:2/4;display:flex;align-items:center;gap:6px;color:var(--suave);font-size:12.5px;min-width:0}
+.cv p span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.et{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap;flex:none}
+.et.o{background:#FFE1D6;color:#A52F09}.et.v{background:#D5F0DE;color:#0B6A3B}.et.c{background:#E4DCCD;color:#4B453C}.et.a{background:#FFF1C9;color:#6B560F}
+.quem{font-size:10px;font-weight:800;width:20px;height:20px;border-radius:50%;background:var(--tinta);color:var(--papel);display:grid;place-items:center;flex:none;font-size:9px;letter-spacing:.02em}
+.quem.r{background:var(--verde);color:var(--tinta)}
+.cx{display:flex;flex-direction:column;background:#fff;min-width:0}
+.cx-t{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--linha);flex-wrap:wrap}
+.cx-t strong{font-size:15px;margin-right:auto}
+.cx-t button{font:700 12px 'Hanken Grotesk',sans-serif;border:1.5px solid var(--tinta);background:none;color:var(--tinta);border-radius:999px;padding:6px 12px;display:flex;align-items:center;gap:6px;cursor:default}
+.cx-t button svg{width:13px;height:13px}
+.cx-m{padding:14px;display:flex;flex-direction:column;gap:7px;background:#FBF8F3;flex:1}
+.cx-m .m{font-size:13px;max-width:82%}
+.cx-m .m.cli{background:#fff;border:1px solid var(--linha);align-self:flex-start;border-radius:14px;border-top-left-radius:4px;box-shadow:none}
+.cx-m .m.eu{align-self:flex-end;background:var(--bolha);border-top-right-radius:4px}
+.nota{align-self:stretch;border:1.5px dashed #D9B93B;background:#FFF7DC;border-radius:12px;padding:9px 12px;font-size:12.5px;color:#5C4A12}
+.nota b{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.cx-b{display:flex;gap:8px;align-items:center;padding:10px 14px;border-top:1px solid var(--linha);color:var(--nevoa);font-size:12.5px}
+.cx-b span{flex:1;border:1px solid var(--linha);border-radius:999px;padding:8px 13px}
+.cx-b i{font-style:normal;font-weight:700;color:#fff;background:var(--tinta);border-radius:999px;padding:8px 14px}
+
+/* robô */
+.robo-g{display:grid;gap:40px}
+.fluxo{position:relative;padding-left:34px}
+.fluxo::before,.fluxo .fio{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--linha)}
+.fluxo .fio{background:var(--laranja);transform-origin:top;transform:scaleY(0)}
+.no{position:relative;padding:0 0 34px}
+.no:last-child{padding-bottom:0}
+.no::before{content:"";position:absolute;left:-34px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--papel);border:2px solid var(--tinta);transition:background .4s,border-color .4s,transform .4s}
+.no.on::before{background:var(--laranja);border-color:var(--laranja);transform:scale(1.12)}
+.no h3{font-family:var(--syne);font-weight:800;font-size:clamp(23px,2.6vw,32px);letter-spacing:-.02em;line-height:1.1}
+.no p{color:var(--suave);margin-top:6px;max-width:44ch}
+.no .ex{display:inline-block;margin-top:12px;background:#fff;border:1px solid var(--linha);border-radius:14px;border-top-left-radius:4px;padding:9px 13px;font-size:14px;max-width:340px;box-shadow:0 8px 20px -14px rgba(20,17,13,.4)}
+.no .ex b{color:#0B7A43}
+
+/* a gente monta */
+.monta{background:var(--laranja);color:var(--tinta);overflow:hidden}
+.monta .lbl{color:var(--tinta)}
+.monta h2{font-family:var(--serif);font-weight:400;font-size:clamp(50px,10.5vw,150px);line-height:.92;letter-spacing:-.03em;margin-top:18px;text-wrap:balance}
+.monta h2 i{display:block;font-family:var(--syne);font-style:normal;font-weight:800;letter-spacing:-.05em;font-size:.5em;line-height:1;margin-top:.25em;color:var(--papel)}
+.passos{display:grid;gap:0;margin-top:clamp(40px,6vw,80px);border-top:1.5px solid var(--tinta)}
+.passo{padding:22px 0;border-bottom:1.5px solid var(--tinta)}
+.passo small{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.passo h3{font-family:var(--syne);font-weight:800;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.02em;line-height:1.1;margin:8px 0}
+.passo p{font-size:16.5px;max-width:36ch;color:#3A1508}
+
+/* caso */
+.caso h2{font-family:var(--syne);font-weight:800;font-size:clamp(36px,9.4vw,128px);line-height:.88;letter-spacing:-.05em;margin:18px 0 0}
+.caso h2 em{display:block;font-size:1.5em;line-height:.8;font-family:var(--serif);font-style:italic;font-weight:400;color:var(--laranja);letter-spacing:-.02em}
+.caso-g{display:grid;gap:30px;margin-top:clamp(34px,5vw,64px);padding-top:28px;border-top:1px solid var(--linha-e)}
+.caso-g p{font-size:clamp(19px,2vw,26px);line-height:1.4;max-width:30ch}
+.caso-g p b{color:var(--laranja);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;align-content:flex-start}
+.tags li{border:1.5px solid var(--linha-e);border-radius:999px;padding:10px 18px;font-weight:600;font-size:15.5px}
+
+/* calculadora */
+.calc{display:grid;gap:0;margin-top:clamp(36px,5vw,64px);border:1.5px solid var(--tinta);border-radius:26px;overflow:hidden}
+.calc form{padding:26px 22px;display:grid;gap:24px}
+.cp label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:600;font-size:16px;margin-bottom:10px}
+.cp output{font-family:var(--syne);font-weight:800;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(var(--tinta),var(--tinta)) 0/var(--p,50%) 100% no-repeat,var(--linha)}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--linha)}
+input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--tinta)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--laranja);border:4px solid var(--papel);box-shadow:0 0 0 1.5px var(--tinta);margin-top:-11px}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--laranja);border:4px solid var(--papel);box-shadow:0 0 0 1.5px var(--tinta)}
+.cr{background:var(--tinta);color:var(--papel);padding:30px 22px;display:flex;flex-direction:column;justify-content:center}
+.cr small{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--nevoa)}
+.cr .num{font-family:var(--syne);font-weight:800;font-size:clamp(80px,10.5vw,124px);line-height:.9;letter-spacing:-.06em;color:var(--laranja);margin:12px 0 4px;font-variant-numeric:tabular-nums}
+.cr .num span{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:.3em;line-height:1.2;letter-spacing:0;color:var(--papel);margin-top:.25em}
+.cr p{color:#CFC7B9;font-size:16px;max-width:38ch}
+.cr .aviso{margin-top:18px;padding-top:16px;border-top:1px solid var(--linha-e);font-size:13.5px;color:var(--nevoa)}
+
+/* preço */
+.preco{overflow:hidden}
+.preco-g{display:grid;gap:40px;align-items:end}
+.valor{font-family:var(--syne);font-weight:800;line-height:.8;letter-spacing:-.07em;font-size:clamp(104px,22vw,200px);color:var(--papel);display:flex;flex-wrap:wrap;align-items:flex-start;margin:30px 0 0}
+.valor sup{font-size:.2em;letter-spacing:-.02em;margin:.22em .2em 0 0;color:var(--laranja)}
+.valor sub{flex-basis:100%;font-family:var(--serif);font-style:italic;font-weight:400;font-size:.2em;line-height:1;letter-spacing:0;margin:.7em 0 0;color:var(--nevoa)}
+.inclui{list-style:none;display:grid;gap:0}
+.inclui li{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--linha-e);font-size:17px}
+.inclui svg{width:20px;height:20px;flex:none;margin-top:4px}
+.preco .cta .btn{flex:1 1 220px}
+.obs{margin-top:20px;font-size:14.5px;color:var(--nevoa);max-width:52ch}
+.obs b{color:var(--papel);font-weight:600}
+
+/* faq */
+.faq-g{display:grid;gap:36px}
+details{border-top:1.5px solid var(--tinta)}
+details:last-child{border-bottom:1.5px solid var(--tinta)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 0;font-weight:700;font-size:clamp(18px,1.6vw,21px);line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:34px;height:34px;flex:none;border-radius:50%;border:1.5px solid var(--tinta);background:linear-gradient(var(--tinta),var(--tinta)) center/12px 1.5px no-repeat,linear-gradient(var(--tinta),var(--tinta)) center/1.5px 12px no-repeat;transition:transform .35s,background-color .35s}
+details[open] summary::after{transform:rotate(45deg);background-color:var(--laranja);border-color:var(--laranja)}
+details p{padding:0 0 24px;color:var(--suave);max-width:62ch}
+details a{color:var(--laranja-e);text-decoration:underline;text-underline-offset:3px}
+
+/* final */
+.fim{background:var(--tinta);color:var(--papel);text-align:center;overflow:hidden;position:relative;isolation:isolate;padding:clamp(100px,15vw,200px) 0}
+.fim .aneis{top:50%}
+.fim .aneis .sol{display:none}
+.fim .aneis .an{width:min(70vw,460px);height:min(70vw,460px);border-color:rgba(240,80,30,.45)}
+.fim h2{font-family:var(--serif);font-weight:400;font-size:clamp(56px,10.5vw,150px);line-height:.92;letter-spacing:-.025em;text-wrap:balance}
+.fim h2 em{font-style:italic;color:var(--laranja)}
+.fim .cta{justify-content:center;margin-top:36px}
+.fim .cta .btn{flex:0 1 auto}
+.fim .micro{margin-top:20px}
+
+footer{background:var(--tinta);color:var(--nevoa);border-top:1px solid var(--linha-e);padding:40px 0 110px;font-size:14.5px}
+footer .wrap{display:grid;gap:22px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer nav a{color:var(--papel);font-weight:600}
+footer nav a:hover{color:var(--laranja)}
+footer p{max-width:70ch}
+
+/* barra fixa mobile */
+.fixa{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(20,17,13,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--linha-e);border-radius:999px;padding:7px 7px 7px 20px;color:var(--papel);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.9,.2,1)}
+.fixa.on{transform:none}
+.fixa span{font-size:14px;line-height:1.2;color:var(--nevoa)}
+.fixa span b{display:block;font-family:var(--syne);font-weight:800;font-size:17px;color:var(--papel)}
+.fixa .btn{min-height:46px;padding:0 20px;font-size:15.5px}
+
+@media (min-width:560px){.cta .btn{flex:0 0 auto}.nav nav a.ass{display:inline-flex}}
+@media (min-width:760px){
+:root{--pad:36px}
+.h1{font-size:clamp(72px,7.4vw,116px)}
+.dor{grid-template-columns:1.05fr .95fr;gap:48px;padding:38px 0;align-items:start}
+.app-g{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.cvs{border-bottom:0;border-right:1px solid var(--linha)}
+.passos{grid-template-columns:repeat(3,1fr);border-bottom:1.5px solid var(--tinta)}
+.passo{border-bottom:0;padding:28px 28px 28px 0}
+.passo+.passo{border-left:1.5px solid var(--tinta);padding-left:28px}
+.caso-g{grid-template-columns:1fr 1fr;gap:60px}
+.calc{grid-template-columns:1fr 1fr}
+.calc form{padding:42px}
+.cr{padding:42px}
+.fixa{display:none}
+footer{padding-bottom:44px}
+}
+@media (min-width:1000px){
+.nav nav a.lk{display:inline-flex}
+.hero{padding:0;min-height:max(100svh,760px);display:flex;align-items:center}
+.hero>.wrap{width:100%}
+.hero-g{grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);align-items:center;gap:20px;padding-top:72px}
+.palco{height:min(760px,100svh);place-items:center}
+.aneis{top:50%}
+.aneis .sol,.aneis .an{width:min(46vw,640px);height:min(46vw,640px)}
+.fone{width:326px;height:668px}
+.m{font-size:14.5px}
+.ficha{font-size:14px;padding:11px 16px}
+.ficha.f1{top:15%;left:calc(50% - 300px)}
+.ficha.f2{top:44%;left:calc(50% + 112px)}
+.ficha.f3{top:70%;left:calc(50% - 280px)}
+.exemplo{bottom:22px}
+.duo{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px}
+.robo-g{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:90px}
+.robo-g>div:first-child{position:sticky;top:110px;align-self:start}
+.preco-g{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:70px;align-items:center}.valor{font-size:min(14.2vw,212px)}
+.faq-g{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:80px}
+.faq-g>div:first-child{position:sticky;top:110px;align-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.aneis .an,.faixa div,.selo span{animation:none}
+.dor h3 s{background-size:100% .07em}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="topo">
+  <div class="nav"><div class="wrap">
+    <a class="marca" href="#topo" aria-label="ImpulsoZap, início"><i><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 5 13.2h5.6L9.4 22 19 9.8h-6L13.5 2Z" fill="#14110D"/></svg></i><span>Impulso<b>Zap</b></span></a>
+    <nav aria-label="Principal">
+      <a class="lk" href="#recursos">Recursos</a>
+      <a class="lk" href="#preco">Preço</a>
+      <a class="lk" href="#duvidas">Dúvidas</a>
+      <a class="ent" href="https://app.impulsodigitalads.website">Entrar</a>
+      <a class="ass" data-conta href="#preco">Criar conta grátis</a>
+    </nav>
+  </div></div>
+
+  <div class="wrap"><div class="hero-g">
+    <div class="copy">
+      <p class="selo"><span></span>API oficial da Meta</p>
+      <h1 class="h1"><span>Seu WhatsApp</span><span>atende sozinho.</span><em>Seu número fica com você.</em></h1>
+      <p class="sub">Robô de atendimento e caixa de entrada para a equipe inteira, no <b>seu próprio número</b>. E você não precisa montar nada: <b>a gente monta pra você</b>.</p>
+      <div class="cta">
+        <a class="btn btn-p" data-conta href="#preco">Criar conta grátis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-s" href="https://wa.me/5535992012430?text=Oi!%20Quero%20saber%20mais%20sobre%20a%20ImpulsoZap." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <p class="micro"><b>A conta é grátis.</b> R$ 197 por mês só quando você conectar seu número.</p>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <div class="aneis"><i class="sol"></i><i class="an"></i><i class="an"></i><i class="an"></i></div>
+      <div class="fone"><div class="tela">
+        <div class="tela-t"><span class="av">OC</span><div><strong>Oficina Central <svg viewBox="0 0 24 24"><path fill="#25C16A" d="m12 1 2.6 2.2 3.4-.3.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.3L12 23l-2.6-2.2-3.4.3-.9-3.3-3-1.7 1.2-3.2L2.1 9.7l3-1.7.9-3.3 3.4.3L12 1Z"/><path d="m8 12.2 2.7 2.7L16 9.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><small>conta comercial</small></div></div>
+        <div class="corpo"><div class="msgs" id="msgs"></div></div>
+        <div class="barra"><span>Mensagem</span><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5 22 12 3 3.5v6.6L15 12 3 13.9v6.6Z"/></svg></i></div>
+      </div></div>
+      <div class="ficha f1" id="f1"><i></i>Robô respondendo</div>
+      <div class="ficha f2" id="f2"><i></i>Etiqueta: Orçamento</div>
+      <div class="ficha f3" id="f3"><i>MA</i>Atribuída a Marina</div>
+      <p class="exemplo">Conversa de exemplo</p>
+    </div>
+  </div></div>
+</header>
+
+<div class="faixa" aria-hidden="true"><div>
+  <span>Conta grátis pra conhecer</span><span>API oficial da Meta</span><span>Seu próprio número</span><span>Equipe inteira no mesmo WhatsApp</span><span>A gente monta pra você</span><span>Cancele quando quiser</span><span>7 dias para desistir</span>
+  <span>Conta grátis pra conhecer</span><span>API oficial da Meta</span><span>Seu próprio número</span><span>Equipe inteira no mesmo WhatsApp</span><span>A gente monta pra você</span><span>Cancele quando quiser</span><span>7 dias para desistir</span>
+</div></div>
+
+<main>
+<section class="sec claro" id="dores"><div class="wrap">
+  <p class="lbl">Reconhece isso?</p>
+  <h2 class="h2">Atender pelo WhatsApp não precisa ser <em>um sufoco.</em></h2>
+  <div class="dores">
+    <article class="dor"><h3><s>Medo de perder o número de uma hora pra outra</s></h3><div><p>Ferramenta não oficial entra no seu WhatsApp por fora das regras. Se a Meta bloqueia, lá se vão os contatos e o histórico.</p><p class="res"><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>A ImpulsoZap usa a API oficial da Meta. Seu número não corre risco de banimento por usar ferramenta não oficial.</p></div></article>
+    <article class="dor"><h3><s>Um celular só, passando de mão em mão</s></h3><div><p>Ninguém sabe quem respondeu o quê, e cliente fica sem resposta porque "achei que você tinha visto".</p><p class="res"><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Cada pessoa da equipe com o próprio login, todos atendendo no mesmo número.</p></div></article>
+    <article class="dor"><h3><s>A mesma pergunta, respondida o dia inteiro</s></h3><div><p>Horário, endereço, "vocês fazem tal coisa?". Tudo digitado na mão, de novo e de novo.</p><p class="res"><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>O robô cuida do menu e das perguntas repetidas. A equipe entra quando precisa de gente.</p></div></article>
+    <article class="dor"><h3><s>Cliente chama fora do horário e fica no vácuo</s></h3><div><p>Mensagem às 22h, resposta só no outro dia. Às vezes ele já resolveu com outro.</p><p class="res"><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>O robô conhece seu horário de funcionamento, avisa quando vocês voltam e já adianta as perguntas.</p></div></article>
+    <article class="dor"><h3><s>Plataforma que te entrega um painel vazio</s></h3><div><p>Você assina, abre e descobre que precisa aprender a montar fluxo sozinho.</p><p class="res"><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Os fluxos iniciais do seu atendimento são montados pela Impulso.</p></div></article>
+  </div>
+</div></section>
+
+<section class="sec escuro" id="recursos" style="overflow:hidden">
+  <p class="gigante" aria-hidden="true">um número, <b>a equipe inteira</b> · um número, <b>a equipe inteira</b></p>
+  <div class="wrap"><div class="duo">
+    <div>
+      <p class="lbl">Caixa de entrada compartilhada</p>
+      <h2 class="h2">Todo mundo atende. <em>Ninguém se atropela.</em></h2>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.9c1.6.9 2.7 2.6 3 5.1"/></svg><strong>Login para cada atendente</strong><span>Vários atendentes no mesmo número, cada um com o seu acesso.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.6V4h8.6l9 9-8.6 8.6-9-9Z"/><circle cx="7.6" cy="8.6" r="1.3"/></svg><strong>Etiquetas</strong><span>Orçamento, pós-venda, financeiro: cada conversa no seu lugar.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v13l-5 5H5V3Z"/><path d="M14 21v-5h5M9 8h6M9 12h4"/></svg><strong>Notas internas</strong><span>Recados que só a equipe vê, dentro da própria conversa.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg><strong>Transferência para humano</strong><span>O robô passa a conversa para a pessoa ou o setor certo.</span></li>
+      </ul>
+    </div>
+    <div class="app" aria-hidden="true">
+      <div class="app-t"><i></i><i></i><i></i>ImpulsoZap · Conversas<em>3 online</em></div>
+      <div class="app-g">
+        <div class="cvs">
+          <div class="cv at"><span class="av">CM</span><strong>Carlos M.</strong><time>agora</time><p><span>Lavadora de alta pressão. Não liga mais.</span><b class="et o">Orçamento</b><b class="quem">MA</b></p></div>
+          <div class="cv"><span class="av">JS</span><strong>Juliana S.</strong><time>2 min</time><p><span>Qual o horário de vocês no sábado?</span><b class="et c">Dúvida</b><b class="quem r">R</b></p></div>
+          <div class="cv"><span class="av">RP</span><strong>Rafael P.</strong><time>9 min</time><p><span>Chegou certinho, obrigado!</span><b class="et v">Pós-venda</b><b class="quem">LU</b></p></div>
+          <div class="cv"><span class="av">AT</span><strong>Ana T.</strong><time>14 min</time><p><span>Pode mandar a segunda via?</span><b class="et a">Financeiro</b><b class="quem">BE</b></p></div>
+        </div>
+        <div class="cx">
+          <div class="cx-t"><strong>Carlos M.</strong><b class="et o">Orçamento</b><button type="button" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg>Transferir</button></div>
+          <div class="cx-m">
+            <div class="m cli">Lavadora de alta pressão. Não liga mais.</div>
+            <div class="m sys">Robô transferiu para Marina · Orçamentos</div>
+            <div class="nota"><b>Nota interna · Lucas</b>Cliente já trouxe essa máquina em março. Conferir a garantia do serviço.</div>
+            <div class="m eu">Oi, Carlos! Aqui é a Marina. Pode trazer hoje até as 18h que a gente avalia na hora.</div>
+          </div>
+          <div class="cx-b"><span>Responder como Marina</span><i>Enviar</i></div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="sec claro" id="robo"><div class="wrap"><div class="robo-g">
+  <div>
+    <p class="lbl">Robô de atendimento</p>
+    <h2 class="h2">Do "oi" até a pessoa certa, <em>sem ninguém digitar.</em></h2>
+    <p class="txt" style="margin-top:22px">O robô recebe o cliente, entende o que ele precisa e entrega a conversa pronta para a equipe. Tudo dentro do WhatsApp que o seu cliente já usa.</p>
+  </div>
+  <div class="fluxo" id="fluxo"><i class="fio"></i>
+    <div class="no"><h3>Menu de opções</h3><p>O cliente escolhe o que precisa em um toque, sem texto longo.</p><span class="ex">Como posso ajudar? <b>Orçamento · Acompanhar pedido · Atendente</b></span></div>
+    <div class="no"><h3>Perguntas</h3><p>O robô coleta o que a equipe sempre pergunta, antes de alguém entrar.</p><span class="ex">Qual é o equipamento e o que está acontecendo?</span></div>
+    <div class="no"><h3>Horário de funcionamento</h3><p>Dentro do horário, segue o atendimento. Fora dele, o cliente fica sabendo quando vocês voltam.</p><span class="ex">Nosso atendimento volta amanhã às 8h. Já deixei seu pedido anotado.</span></div>
+    <div class="no"><h3>Setores</h3><p>Cada assunto vai para a equipe certa: vendas, financeiro, suporte.</p><span class="ex">Vou te passar para a equipe de <b>Orçamentos</b>.</span></div>
+    <div class="no"><h3>Avisos automáticos</h3><p>Mensagens que saem sozinhas na hora certa, sem depender da memória de ninguém.</p><span class="ex">Seu equipamento está pronto para retirada.</span></div>
+    <div class="no"><h3>Pesquisa de avaliação</h3><p>No fim do atendimento, o cliente diz como foi.</p><span class="ex">De 1 a 5, como foi o seu atendimento hoje?</span></div>
+  </div>
+</div></div></section>
+
+<section class="sec monta"><div class="wrap">
+  <p class="lbl">O diferencial</p>
+  <h2>Você não monta nada. <i>A gente monta pra você.</i></h2>
+  <div class="passos">
+    <div class="passo"><small>Primeiro</small><h3>Crie sua conta grátis</h3><p>Você entra no painel e conhece a caixa de entrada e o robô, sem pagar nada.</p></div>
+    <div class="passo"><small>Depois</small><h3>Assine e conecte seu número</h3><p>R$ 197 por mês para usar de verdade, no número que a sua empresa já usa.</p></div>
+    <div class="passo"><small>Pronto</small><h3>A gente monta</h3><p>Você conta como é o seu atendimento e a Impulso monta os fluxos iniciais do robô.</p></div>
+  </div>
+</div></section>
+
+<section class="sec escuro caso" id="caso"><div class="wrap">
+  <p class="lbl">Caso real</p>
+  <h2>Eletromaq <em>Foz</em></h2>
+  <div class="caso-g">
+    <p>Assistência técnica em <b>Foz do Iguaçu</b>. O atendimento pelo WhatsApp usa a automação montada pela Impulso.</p>
+    <ul class="tags"><li>Menu de opções</li><li>Atendimento por setor</li><li>Horário de funcionamento</li><li>Pesquisa de avaliação</li></ul>
+  </div>
+</div></section>
+
+<section class="sec claro" id="simulador"><div class="wrap">
+  <p class="lbl">Faça a conta</p>
+  <h2 class="h2">Quanto tempo a sua equipe gasta <em>repetindo resposta?</em></h2>
+  <div class="calc">
+    <form onsubmit="return false">
+      <div class="cp"><label for="c1">Conversas por dia <output id="o1">40</output></label><input type="range" id="c1" min="5" max="300" step="5" value="40"></div>
+      <div class="cp"><label for="c2">Quantas são perguntas repetidas <output id="o2">50%</output></label><input type="range" id="c2" min="10" max="90" step="5" value="50"></div>
+      <div class="cp"><label for="c3">Minutos gastos em cada uma <output id="o3">3 min</output></label><input type="range" id="c3" min="1" max="10" step="1" value="3"></div>
+      <div class="cp"><label for="c4">Dias de atendimento no mês <output id="o4">22</output></label><input type="range" id="c4" min="4" max="31" step="1" value="22"></div>
+    </form>
+    <div class="cr" aria-live="polite">
+      <small>Tempo em respostas repetidas</small>
+      <p class="num"><b id="horas">22</b><span>horas por mês</span></p>
+      <p id="frase">É esse o tempo que o robô pode assumir no lugar da equipe.</p>
+      <p class="aviso">Simulação feita só com os números que você informou. Não é promessa de resultado: o ganho real depende do seu atendimento.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec escuro preco" id="preco"><div class="wrap">
+  <p class="lbl">Preço</p>
+  <h2 class="h2">Grátis pra conhecer. <em>Um plano pra usar de verdade.</em></h2>
+  <div class="preco-g">
+    <p class="valor" aria-label="197 reais por mês"><sup>R$</sup>197<sub>por mês</sub></p>
+    <div>
+      <ul class="inclui">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>WhatsApp pela API oficial da Meta, no seu número</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Caixa de entrada compartilhada com login para a equipe</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Robô com menu, perguntas, horário, setores, avisos e avaliação</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Etiquetas, notas internas e transferência para humano</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#F0501E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.2 5.2L20 6.8"/></svg>Fluxos iniciais montados pela Impulso</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-p" href="https://pay.cakto.com.br/qhbaehd_1323384">Assinar a ImpulsoZap <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-s" data-conta href="#topo">Criar conta grátis</a>
+      </div>
+      <p class="obs"><b>A conta é grátis:</b> você entra no painel e conhece a caixa de entrada e o robô sem pagar. A assinatura começa quando você decide conectar seu número. <b>Cancele quando quiser.</b> Nos primeiros 7 dias, se desistir, o reembolso é integral. Custos de mensagem cobrados pela Meta, quando houver, são por conta do cliente e não entram na mensalidade.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec claro" id="duvidas"><div class="wrap"><div class="faq-g">
+  <div><p class="lbl">Dúvidas</p><h2 class="h2">Antes de <em>assinar.</em></h2><p class="txt" style="margin-top:20px">Não achou sua pergunta? <a href="https://wa.me/5535992012430?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20ImpulsoZap." target="_blank" rel="noopener" style="color:var(--laranja-e);font-weight:700;text-decoration:underline;text-underline-offset:3px">Chama a gente no WhatsApp.</a></p></div>
+  <div>
+    <details open><summary>A conta é grátis?</summary><p>Sim. Você cria a conta sem pagar, entra no painel e conhece a caixa de entrada e o robô. Você paga só quando conectar seu número: aí começa a assinatura de R$ 197 por mês.</p></details>
+    <details><summary>Meu número pode ser banido usando a ImpulsoZap?</summary><p>A ImpulsoZap funciona pela API oficial da Meta (Cloud API), o caminho que a própria Meta oferece para empresas. Por isso seu número não corre risco de banimento por usar ferramenta não oficial. As regras de uso do WhatsApp continuam valendo para qualquer empresa, como não enviar spam.</p></details>
+    <details><summary>Preciso trocar de número?</summary><p>Não. Você conecta o número que a sua empresa já usa.</p></details>
+    <details><summary>Continuo usando o WhatsApp Business no celular?</summary><p>A ImpulsoZap foi pensada para funcionar junto com o aplicativo WhatsApp Business no seu celular, no mesmo número. Essa forma de conexão depende de habilitação da Meta, então antes de assinar fale com a gente para confirmar como fica no seu caso.</p></details>
+    <details><summary>Quem monta o robô?</summary><p>A Impulso. Você conta como funciona o seu atendimento e a gente monta os fluxos iniciais: menu, perguntas, horário de funcionamento, setores, avisos automáticos e pesquisa de avaliação.</p></details>
+    <details><summary>Quantas pessoas podem atender?</summary><p>A caixa de entrada é compartilhada: cada pessoa da equipe entra com o próprio login e todos atendem no mesmo número, com etiquetas, notas internas e transferência entre atendentes.</p></details>
+    <details><summary>Tem algum custo além dos R$ 197 por mês?</summary><p>Pode ter. A Meta cobra por alguns tipos de mensagem enviados pela API oficial. Quando houver, esse custo é seu, cobrado pela Meta, e não está incluído na mensalidade da ImpulsoZap. Se quiser entender se isso se aplica ao seu uso, pergunte pra gente antes de assinar.</p></details>
+    <details><summary>Tem fidelidade? Como cancelo?</summary><p>Não tem fidelidade. A assinatura é mensal e você cancela quando quiser. Os detalhes estão nos <a href="/termos/">Termos de Uso</a>.</p></details>
+    <details><summary>E se eu assinar e não gostar?</summary><p>Você tem 7 dias para desistir e receber reembolso integral.</p></details>
+    <details><summary>Como vocês tratam os dados dos meus clientes?</summary><p>Seguimos a LGPD. Está tudo explicado na <a href="/privacidade/">Política de Privacidade</a>.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fim">
+  <div class="aneis" aria-hidden="true"><i class="sol"></i><i class="an"></i><i class="an"></i><i class="an"></i></div>
+  <div class="wrap">
+    <h2>Coloque seu WhatsApp <em>pra trabalhar.</em></h2>
+    <div class="cta">
+      <a class="btn btn-p" data-conta href="#preco">Criar conta grátis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-s" href="https://wa.me/5535992012430?text=Oi!%20Quero%20saber%20mais%20sobre%20a%20ImpulsoZap." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <p class="micro"><b>A conta é grátis.</b> R$ 197 por mês só quando você conectar seu número.</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="marca" href="#topo"><i><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 5 13.2h5.6L9.4 22 19 9.8h-6L13.5 2Z" fill="#14110D"/></svg></i><span>Impulso<b>Zap</b></span></a>
+  <nav aria-label="Rodapé">
+    <a href="/termos/">Termos de Uso</a>
+    <a href="/privacidade/">Política de Privacidade</a>
+    <a href="/termos/">Cancelamento e reembolso</a>
+    <a href="https://app.impulsodigitalads.website">Entrar</a>
+    <a href="/">Impulso Digital</a>
+  </nav>
+  <p>ImpulsoZap é um produto da Impulso Digital · 48.414.287 Pedro Lucas Cunha de Souza · CNPJ 48.414.287/0001-22</p>
+  <p>WhatsApp é uma marca da Meta. A ImpulsoZap é um serviço independente que usa a API oficial do WhatsApp Business.</p>
+</div></footer>
+
+<div class="fixa" id="fixa"><span><b>Conta grátis</b>pague só ao conectar o número</span><a class="btn btn-p" data-conta href="#preco">Criar conta</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var G=window.gsap,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+/* conversa do celular */
+var box=$('#msgs'),F=[$('#f1'),$('#f2'),$('#f3')];
+var S=[
+{t:'cli',m:'Oi, boa tarde! Vocês consertam lavadora?'},
+{t:'bot',m:'Olá! Sou o assistente virtual da Oficina Central 👋 Como posso ajudar?',ops:['Orçamento','Acompanhar conserto','Horário e endereço','Falar com atendente'],f:0},
+{t:'tap',i:0},
+{t:'cli',m:'Orçamento'},
+{t:'bot',m:'Certo! Qual é o equipamento e o que está acontecendo?',f:1},
+{t:'cli',m:'Lavadora de alta pressão. Não liga mais.'},
+{t:'bot',m:'Anotado ✅ Vou te passar para a equipe de Orçamentos.'},
+{t:'sys',m:'Conversa transferida para Marina · Orçamentos',f:2},
+{t:'hum',m:'<span class="q">Marina · Orçamentos</span>Oi! Aqui é a Marina 😊 Pode trazer hoje até as 18h que a gente avalia na hora.'}
+];
+function bolha(s){var d=document.createElement('div');d.className='m '+s.t;d.innerHTML=s.m+(s.ops?'<span class="ops">'+s.ops.map(function(o){return '<b>'+o+'</b>'}).join('')+'</span>':'');return d}
+function entra(d){box.appendChild(d);if(G)G.from(d,{y:18,opacity:0,scale:.9,duration:.45,ease:'back.out(1.6)'})}
+function espera(ms){return new Promise(function(r){setTimeout(r,ms)})}
+async function conversa(){
+  while(true){
+    box.innerHTML='';F.forEach(function(f){f.classList.remove('on')});
+    await espera(700);
+    for(var k=0;k<S.length;k++){var s=S[k];
+      if(s.t==='tap'){var b=$$('.ops b',box)[s.i];await espera(900);if(b)b.classList.add('on');await espera(650);continue}
+      if(s.t==='bot'||s.t==='hum'){var d=document.createElement('div');d.className='m bot dig';d.innerHTML='<i></i><i></i><i></i>';entra(d);await espera(s.t==='hum'?1500:1000);d.remove()}
+      else if(s.t==='cli'&&k>0)await espera(500);
+      entra(bolha(s));
+      if(s.f!=null)F[s.f].classList.add('on');
+      await espera(s.t==='sys'?900:1350);
+    }
+    await espera(5200);
+    if(G)await new Promise(function(r){G.to(box.children,{opacity:0,y:-14,duration:.4,stagger:.03,onComplete:r})});
+  }
+}
+if(calmo){S.forEach(function(s){if(s.t!=='tap')box.appendChild(bolha(s))});F.forEach(function(f){f.classList.add('on')})}else conversa();
+
+/* barra fixa */
+var fixa=$('#fixa'),hero=$('.hero'),fim=$('.fim');
+function barra(){var y=scrollY,ok=y>hero.offsetHeight-120&&y+innerHeight<fim.offsetTop+120;fixa.classList.toggle('on',ok)}
+addEventListener('scroll',barra,{passive:true});barra();
+
+/* simulador */
+var H=$('#horas'),fr=$('#frase'),alvo={v:22};
+function conta(anima){
+  var a=+$('#c1').value,b=+$('#c2').value,c=+$('#c3').value,d=+$('#c4').value;
+  $('#o1').textContent=a;$('#o2').textContent=b+'%';$('#o3').textContent=c+' min';$('#o4').textContent=d;
+  $$('.calc input').forEach(function(i){i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%')});
+  var h=Math.round(a*b/100*c*d/60),dias=(h/8).toFixed(1).replace('.',',').replace(',0','');
+  fr.textContent=h>=8?'Dá uns '+dias+' dias inteiros de trabalho por mês. É esse o tempo que o robô pode assumir no lugar da equipe.':'É esse o tempo que o robô pode assumir no lugar da equipe.';
+  if(G&&anima&&!calmo)G.to(alvo,{v:h,duration:.5,ease:'power2.out',onUpdate:function(){H.textContent=Math.round(alvo.v)}});else{alvo.v=h;H.textContent=h}
+}
+$$('.calc input').forEach(function(i){i.addEventListener('input',function(){conta(true)})});conta(false);
+
+/* dores: risca ao entrar na tela */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -28% 0px'});$$('.dor').forEach(function(d){io.observe(d)})}else $$('.dor').forEach(function(d){d.classList.add('on')});
+
+if(!G||calmo){$$('.no').forEach(function(n){n.classList.add('on')});var fio=$('.fio');if(fio)fio.style.transform='none';return}
+G.registerPlugin(ScrollTrigger);
+
+/* entrada do hero */
+var tl=G.timeline({defaults:{ease:'power4.out'}});
+tl.from('.nav',{y:-30,opacity:0,duration:.8})
+  .from('.selo',{y:20,opacity:0,duration:.7},.1)
+  .from('.h1 span,.h1 em',{yPercent:110,opacity:0,duration:1.1,stagger:.11},.2)
+  .from('.hero .sub,.hero .cta,.hero .micro',{y:26,opacity:0,duration:.9,stagger:.1},.75)
+  .from('.aneis .sol',{scale:.2,opacity:0,duration:1.6,ease:'expo.out'},.25)
+  .from('.fone',{y:140,opacity:0,rotate:6,duration:1.4,ease:'expo.out'},.45);
+G.to('.hero .aneis .sol',{yPercent:18,scale:1.12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+G.to('.fone',{yPercent:-7,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+/* seções */
+G.from('#dores .h2',{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'#dores',start:'top 78%'}});
+$$('.dor').forEach(function(d){G.from(d.children,{x:function(i){return i?40:-40},opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 86%'}})});
+G.fromTo('.gigante',{xPercent:2},{xPercent:-38,ease:'none',scrollTrigger:{trigger:'#recursos',start:'top bottom',end:'bottom top',scrub:.6}});
+G.from('.lista li',{y:30,opacity:0,duration:.7,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.lista',start:'top 82%'}});
+G.from('.app',{clipPath:'inset(0 0 100% 0 round 22px)',y:60,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
+G.from('.cv',{x:-26,opacity:0,duration:.6,stagger:.09,delay:.35,ease:'power3.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
+G.from('.cx-m>*',{y:16,opacity:0,duration:.5,stagger:.22,delay:.7,ease:'power2.out',scrollTrigger:{trigger:'.app',start:'top 84%'}});
+G.to('.fio',{scaleY:1,ease:'none',scrollTrigger:{trigger:'#fluxo',start:'top 62%',end:'bottom 62%',scrub:true}});
+$$('.no').forEach(function(n){ScrollTrigger.create({trigger:n,start:'top 64%',onEnter:function(){n.classList.add('on')},onLeaveBack:function(){n.classList.remove('on')}});G.from(n.children,{x:30,opacity:0,duration:.7,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:n,start:'top 84%'}})});
+G.from('.monta h2',{scale:.86,opacity:0,transformOrigin:'left center',duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.monta',start:'top 70%'}});
+G.from('.passo',{y:40,opacity:0,duration:.8,stagger:.14,ease:'power3.out',scrollTrigger:{trigger:'.passos',start:'top 84%'}});
+G.from('.caso h2',{yPercent:40,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.caso',start:'top 70%'}});
+G.from('.tags li',{scale:.6,opacity:0,duration:.6,stagger:.08,ease:'back.out(1.8)',scrollTrigger:{trigger:'.tags',start:'top 88%'}});
+G.from('.calc',{y:70,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.calc',start:'top 86%'}});
+G.from('.valor',{xPercent:-30,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'.valor',start:'top 88%'}});
+G.from('.inclui li',{x:40,opacity:0,duration:.7,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'.inclui',start:'top 84%'}});
+G.from('details',{y:24,opacity:0,duration:.6,stagger:.06,ease:'power3.out',scrollTrigger:{trigger:'#duvidas',start:'top 70%'}});
+G.from('.fim h2',{scale:.8,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.fim',start:'top 72%'}});
+});
+</script>
+</body>
+</html>
