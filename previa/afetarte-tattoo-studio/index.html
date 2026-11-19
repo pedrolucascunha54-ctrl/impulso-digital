@@ -1,76 +1,103 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Afetarte Tattoo Studio · Tatuagem em Bom Despacho, MG</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0d0b0c;--bg2:#151213;--ink:#f3ebe4;--mut:#a89b94;--ac:#e08a7b;--ac2:#f0b9ab;--ln:#2a2325}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font:300 16px/1.65 Manrope,sans-serif;overflow-x:hidden}
+:root{--bg-dark:#0b090a;--bg-dark2:#141011;--bg-light:#efe6dd;--bg-accent:#6e2434;--ink:#f4ece5;--ink-d:#1a1213;--mut:#a89b94;--mut-d:#6d5f58;--ac:#ec8d7d;--ln:#2b2325}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}body{background:var(--bg-dark);color:var(--ink);font:300 16px/1.65 Manrope,sans-serif;overflow-x:hidden}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
-.aviso{position:fixed;top:0;left:0;right:0;z-index:50;background:#f3ebe4;color:#0d0b0c;font-size:12px;text-align:center;padding:6px 12px;font-weight:500}
-nav{position:fixed;top:30px;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;transition:background .4s}
-nav.solid{background:rgba(13,11,12,.92);backdrop-filter:blur(10px)}
-nav .m{font-family:Fraunces,serif;font-size:22px;font-style:italic}nav .l{display:flex;gap:28px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;align-items:center}
-nav .l .nb{border:1px solid var(--ac);padding:9px 18px;border-radius:30px;color:var(--ac2)}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+.grain{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");animation:gr 1s steps(4) infinite}
+@keyframes gr{25%{background-position:-30px 20px}50%{background-position:20px -30px}75%{background-position:-20px -10px}}
+.aviso{position:fixed;top:0;left:0;right:0;z-index:80;background:#f4ece5;color:#0b090a;font-size:12px;text-align:center;padding:6px 12px;font-weight:500}
+nav{position:fixed;top:30px;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw 30px;background:linear-gradient(rgba(11,9,10,.85),transparent);transition:background .4s}
+nav.solid{background:rgba(11,9,10,.9);backdrop-filter:blur(10px)}
+nav .m{font-family:'Instrument Serif',serif;font-size:26px;font-style:italic}nav .l{display:flex;gap:28px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;align-items:center}
+nav .l .nb{border:1px solid var(--ac);padding:9px 18px;border-radius:30px;color:var(--ac)}
+/* HERO */
 .hero{position:relative;height:100svh;min-height:680px;overflow:hidden;background:#000}
-.hero .ph{position:absolute;top:0;right:0;bottom:0;width:min(46vw,760px);overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transform-origin:60% 30%;filter:saturate(.9) contrast(1.05)}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0b0c 40%,rgba(13,11,12,.7) 56%,rgba(13,11,12,0) 74%),linear-gradient(0deg,#0d0b0c,transparent 30%)}
+.cols{position:absolute;inset:-10% -8% -10% 30%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;transform:rotate(-7deg)}
+.col{display:flex;flex-direction:column;gap:16px;animation:sobe 55s linear infinite}.col:nth-child(2){animation-direction:reverse;animation-duration:65s}.col:nth-child(3){animation-duration:75s}
+.col img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;filter:saturate(1.1) contrast(1.05)}
+@keyframes sobe{to{transform:translateY(-50%)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg-dark) 24%,rgba(11,9,10,.78) 46%,rgba(11,9,10,.05) 85%),linear-gradient(0deg,var(--bg-dark),transparent 28%)}
 .hc{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding:60px 5vw 0}
-.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac2);margin-bottom:24px}
-.hero h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(64px,11.5vw,190px);line-height:.88;letter-spacing:-.03em}
-.hero h1 em{font-weight:400;color:var(--ac)}
-.line{display:block;overflow:hidden;padding-bottom:.06em}.line>span{display:block}
-.hero p{font-size:clamp(17px,1.5vw,20px);max-width:460px;margin:30px 0 38px;color:#dcd0c8}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ac);color:#1a0f0d;padding:17px 32px;border-radius:40px;font-weight:600;font-size:15px;transition:transform .3s,background .3s}.btn:hover{background:var(--ac2);transform:translateY(-2px)}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--ac);margin-bottom:22px}
+.hero h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(78px,13.5vw,230px);line-height:.84;letter-spacing:-.025em}
+.hero h1 em{color:var(--ac)}
+.line{display:block;overflow:hidden;padding:.04em 0 .1em}.line>span{display:block}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:440px;margin:26px 0 36px;color:#ddd0c7}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ac);color:#1a0f0d;padding:17px 32px;border-radius:40px;font-weight:700;font-size:15px;transition:transform .3s,background .3s}.btn:hover{background:#f5b3a6;transform:translateY(-2px)}
 .btn.o{background:transparent;border:1px solid rgba(255,255,255,.35);color:var(--ink)}.hb{display:flex;gap:12px;flex-wrap:wrap}
-.rate{position:absolute;z-index:2;left:5vw;bottom:36px;text-align:left;font-size:13px;color:#dcd0c8}.rate b{display:block;font-family:Fraunces,serif;font-size:44px;font-weight:300;color:var(--ink);line-height:1}
-.mq{border-block:1px solid var(--ln);overflow:hidden;white-space:nowrap;padding:22px 0;background:var(--bg2)}
-.mq div{display:inline-block;animation:mq 38s linear infinite}.mq span{font-family:Fraunces,serif;font-style:italic;font-size:clamp(26px,3.4vw,46px);color:var(--ink);margin:0 26px}.mq i{color:var(--ac);font-style:normal}
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:130px 5vw}.lab{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:18px}
-h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(40px,5.4vw,80px);line-height:1;letter-spacing:-.02em}h2 em{color:var(--ac);font-weight:400}
-.sobre{display:grid;grid-template-columns:5fr 6fr;gap:7vw;align-items:center}
-.sobre .ph{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px}.sobre .ph img{width:100%;height:100%;object-fit:cover}
-.sobre p{font-size:18px;color:var(--mut);margin:26px 0 34px}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid var(--ln);padding-top:30px}.nums b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(34px,4vw,56px);line-height:1;color:var(--ac2)}.nums span{font-size:13px;color:var(--mut)}
-.trab{background:var(--bg2)}.trab .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}.trab .top p{color:var(--mut);max-width:380px}
-.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
-.gal figure{overflow:hidden;border-radius:4px;cursor:zoom-in;position:relative}.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.06)}
-.g1{grid-column:1/5;grid-row:1/6}.g2{grid-column:5/9;grid-row:1/3}.g3{grid-column:9/13;grid-row:1/6}.g4{grid-column:5/9;grid-row:3/6}
-.mais{margin-top:40px;text-align:center}
-.serv{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;border-top:1px solid var(--ln)}
-.sv{padding:40px 32px 40px 0;border-right:1px solid var(--ln);margin-right:32px}.sv:last-child{border:0;margin:0}
-.sv h3{font-family:Fraunces,serif;font-weight:400;font-size:30px;line-height:1.1;margin-bottom:14px}.sv p{color:var(--mut);font-size:15px}
-.dep{background:var(--bg2)}.dep .g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
-.dp{background:var(--bg);border:1px solid var(--ln);padding:38px 32px;border-radius:6px}.dp .st{color:var(--ac);letter-spacing:.2em;font-size:14px;margin-bottom:18px}.dp q{font-family:Fraunces,serif;font-weight:300;font-size:21px;line-height:1.35;display:block;margin-bottom:22px;quotes:none}.dp span{font-size:12px;color:var(--mut);letter-spacing:.1em;text-transform:uppercase}
-.onde{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center}.onde iframe{width:100%;height:440px;border:0;border-radius:6px;filter:grayscale(1) invert(.9) contrast(.9)}
+.rate{position:absolute;z-index:2;left:5vw;bottom:34px;font-size:13px;color:#ddd0c7}.rate b{font-family:'Instrument Serif',serif;font-weight:400;font-size:42px;color:var(--ink);margin-right:10px;vertical-align:middle}
+.scroll{position:absolute;z-index:2;right:5vw;bottom:36px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#ddd0c7;writing-mode:vertical-rl}
+/* TEXTÃO GIGANTE */
+.big{background:var(--bg-dark);padding:70px 0;overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--ln)}
+.big div{display:inline-block;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(90px,15vw,260px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(244,236,229,.55);will-change:transform}
+.big div b{font-weight:400;-webkit-text-stroke:0;color:var(--ac)}
+section{padding:140px 5vw}.lab{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:20px}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(46px,6vw,96px);line-height:.98;letter-spacing:-.02em}h2 em{color:var(--ac)}
+/* SOBRE (zona clara) */
+.sobre{background:var(--bg-light);color:var(--ink-d);display:grid;grid-template-columns:5fr 6fr;gap:7vw;align-items:center}
+.sobre .lab{color:#b4503f}.sobre h2 em{color:#b4503f}
+.sobre .ph{position:relative;aspect-ratio:3/4;overflow:hidden;clip-path:inset(0 0 0 0)}.sobre .ph img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.sobre p{font-size:18px;color:var(--mut-d);margin:26px 0 38px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid #cdbfb3;padding-top:30px}.nums b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(56px,6vw,96px);line-height:1;color:#b4503f}.nums small{font-size:.45em;margin-left:2px}.nums span{font-size:12px;color:var(--mut-d);letter-spacing:.12em;text-transform:uppercase}
+/* GALERIA PINADA */
+.trab{background:var(--bg-dark);padding:0;overflow:hidden}
+.trab .pin{height:100svh;display:flex;flex-direction:column;justify-content:center;gap:34px;padding-top:70px}
+.trab .top{padding:0 5vw;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.trab .top p{color:var(--mut);max-width:340px;font-size:14px}
+.trk{display:flex;gap:22px;padding:0 5vw;width:max-content}
+.trk figure{height:min(62svh,560px);aspect-ratio:4/5;overflow:hidden;border-radius:6px;cursor:zoom-in;flex:none;position:relative}.trk figure.w{aspect-ratio:1/1}
+.trk img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.trk figure:hover img{transform:scale(1.05)}
+.trk .fim{display:grid;place-items:center;aspect-ratio:3/4;height:min(62svh,560px);flex:none;padding:0 40px}
+.mais{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+/* ESTILOS */
+.est{background:var(--bg-dark2)}
+.serv{margin-top:60px;border-top:1px solid var(--ln)}
+.sv{display:grid;grid-template-columns:90px 1fr 1fr;gap:30px;align-items:baseline;padding:36px 0;border-bottom:1px solid var(--ln);transition:padding .4s}.sv:hover{padding-left:20px}
+.sv h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1}.sv p{color:var(--mut);max-width:420px}.sv i{font-style:normal;color:var(--ac);letter-spacing:.2em;font-size:13px}
+/* AMBIENTE */
+.amb{display:grid;grid-template-columns:6fr 5fr;gap:7vw;align-items:center;background:var(--bg-dark)}
+.amb .ph{aspect-ratio:3/4;overflow:hidden}.amb .ph img{width:100%;height:115%;object-fit:cover}
+.amb p{color:var(--mut);font-size:18px;margin:24px 0 0;max-width:460px}
+/* AVALIAÇÕES (zona vinho) */
+.dep{background:var(--bg-accent)}.dep .lab{color:#f5b3a6}.dep h2 em{color:#f5b3a6}
+.dep .g{margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.dp .st{color:#f5b3a6;letter-spacing:.25em;font-size:14px;margin-bottom:16px}.dp q{font-family:'Instrument Serif',serif;font-size:clamp(24px,2.1vw,32px);line-height:1.2;display:block;margin-bottom:20px;quotes:none}.dp span{font-size:11px;color:#d9b4b9;letter-spacing:.2em;text-transform:uppercase}
+/* ONDE */
+.onde{background:var(--bg-dark);display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center}.onde iframe{width:100%;height:480px;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
 .onde .i{margin:26px 0 24px;color:var(--mut);font-size:17px}.onde .i b{display:block;color:var(--ink);font-weight:500}
 .hor{border-top:1px solid var(--ln);margin-bottom:32px}.hor div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:15px;color:var(--mut)}.hor div b{color:var(--ink);font-weight:400}
-.cta{position:relative;text-align:center;padding:150px 5vw;background:radial-gradient(ellipse at 50% 120%,rgba(224,138,123,.35),transparent 60%),var(--bg)}.cta h2{max-width:900px;margin:0 auto 40px}
-footer{padding:34px 5vw 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut);border-top:1px solid var(--ln)}
-.fab{position:fixed;right:22px;bottom:22px;z-index:45;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:60;display:none;place-items:center;padding:4vw}.lb.on{display:grid}.lb img{max-height:90vh;border-radius:4px}
-.rv{opacity:0;transform:translateY(40px)}
-@media(max-width:900px){nav .l a:not(.nb){display:none}.ax{display:none}
-.hero .ph{width:auto;left:0}.hero:before{background:linear-gradient(0deg,#0d0b0c 22%,rgba(13,11,12,.55) 55%,rgba(13,11,12,.2))}.hero .ph img{object-position:50% 6%}
-.hc{justify-content:flex-end;padding-bottom:120px}.rate{display:none}
-section{padding:90px 6vw}.sobre,.onde{grid-template-columns:1fr}.serv{grid-template-columns:1fr}.sv{border-right:0;border-bottom:1px solid var(--ln);margin:0;padding:28px 0}.dep .g{grid-template-columns:1fr}
-.gal{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.g1,.g2,.g3,.g4{grid-column:auto;grid-row:auto}.g1{grid-row:span 2}.g3{grid-row:span 2}}
+.cta{position:relative;text-align:center;padding:170px 5vw;background:radial-gradient(ellipse at 50% 130%,rgba(236,141,125,.4),transparent 60%),var(--bg-dark2)}.cta h2{max-width:1000px;margin:0 auto 42px;font-size:clamp(52px,8vw,130px)}
+footer{padding:34px 5vw 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut);border-top:1px solid var(--ln);background:var(--bg-dark2)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:65;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:90;display:none;place-items:center;padding:4vw}.lb.on{display:grid}.lb img{max-height:90vh;border-radius:4px}
+@media(max-width:900px){nav{padding:14px 6vw}nav .m{font-size:21px}nav .l{gap:0}nav .l .nb{padding:8px 14px;font-size:11px}nav .l a:not(.nb){display:none}.ax{display:none}.scroll{display:none}
+.cols{inset:-5% -20% -5% -20%;grid-template-columns:repeat(2,1fr);opacity:.7}.col:nth-child(3){display:none}
+.hero:before{background:linear-gradient(0deg,var(--bg-dark) 30%,rgba(11,9,10,.6) 62%,rgba(11,9,10,.15))}
+.hc{justify-content:flex-end;padding-bottom:110px}.rate{bottom:46px}
+section{padding:90px 6vw}.sobre,.onde,.amb{grid-template-columns:minmax(0,1fr)}.sobre>*,.onde>*,.amb>*{min-width:0}.dep .g{grid-template-columns:1fr}
+.sv{grid-template-columns:1fr;gap:10px}.nums b{font-size:52px}
+.trab .pin{height:auto;padding:90px 0;width:100%}.trab{overflow:hidden}.trk{overflow-x:auto;width:100%;max-width:100vw;scroll-snap-type:x mandatory;padding-bottom:10px}.trk figure{height:58svh;scroll-snap-align:center}.trk figure.w{height:auto;width:78vw}
+.trk .fim{height:auto;aspect-ratio:auto;padding:0 20px}}
 </style></head><body>
+<div class="grain"></div>
 <div class="aviso">Prévia criada para Afetarte Tattoo Studio<span class="ax"> · feita com as suas fotos e avaliações reais</span></div>
 <nav><a class="m" href="#">Afetarte Tattoo Studio</a><div class="l"><a href="#sobre">Sobre</a><a href="#trabalhos">Trabalhos</a><a href="#contato">Contato</a><a class="nb" href="https://wa.me/5537998048650?text=Ol%C3%A1%20Fernanda!%20Vi%20o%20site%20do%20Afetarte%20e%20quero%20reservar%20um%20hor%C3%A1rio." target="_blank">Agendar</a></div></nav>
-<header class="hero"><div class="ph"><img src="fernanda2.jpg" alt="Fernanda Melo, tatuadora do Afetarte Tattoo Studio"></div>
+<header class="hero"><div class="cols"><div class="col"><img src="t2.jpg" alt=""><img src="wc.jpg" alt=""><img src="t4.jpg" alt=""><img src="t2.jpg" alt=""><img src="wc.jpg" alt=""><img src="t4.jpg" alt=""></div><div class="col"><img src="t1.jpg" alt=""><img src="t3.jpg" alt=""><img src="t2.jpg" alt=""><img src="t1.jpg" alt=""><img src="t3.jpg" alt=""><img src="t2.jpg" alt=""></div><div class="col"><img src="wc.jpg" alt=""><img src="t4.jpg" alt=""><img src="t1.jpg" alt=""><img src="wc.jpg" alt=""><img src="t4.jpg" alt=""><img src="t1.jpg" alt=""></div></div>
 <div class="hc"><div class="eyebrow h">Bom Despacho, MG · Fernanda Melo</div>
 <h1><span class="line"><span>Tatuagem</span></span><span class="line"><span><em>com afeto.</em></span></span></h1>
 <p class="h">Um studio moderno e aconchegante, com atendimento personalizado e tatuagens criadas só pra você.</p><div class="hb h"><a class="btn" href="https://wa.me/5537998048650?text=Ol%C3%A1%20Fernanda!%20Vi%20o%20site%20do%20Afetarte%20e%20quero%20reservar%20um%20hor%C3%A1rio." target="_blank">Reservar meu horário</a><a class="btn o" href="#trabalhos">Ver trabalhos</a></div></div>
-<div class="rate h"><b>5,0 ★</b>119 avaliações no Google</div></header>
-<div class="mq"><div><span>Traços finos</span><i>✦</i><span>Tatuagem feminina</span><i>✦</i><span>Arte autoral</span><i>✦</i><span>Bom Despacho, MG</span><i>✦</i><span>Atendimento afetivo</span><i>✦</i><span>Traços finos</span><i>✦</i><span>Tatuagem feminina</span><i>✦</i><span>Arte autoral</span><i>✦</i><span>Bom Despacho, MG</span><i>✦</i><span>Atendimento afetivo</span><i>✦</i></div></div>
-<section id="sobre" class="sobre"><div class="ph rv"><img src="studio.jpg" alt="Fernanda Melo no estúdio"></div>
+<div class="rate h"><b>5,0 ★</b>119 avaliações no Google</div><div class="scroll h">Role</div></header>
+<div class="big"><div id="big"><b>Traços finos</b> · Traços finos · Tatuagem feminina · Arte autoral · Bom Despacho, MG · Atendimento afetivo · Traços finos · Tatuagem feminina · Arte autoral · Bom Despacho, MG · Atendimento afetivo · </div></div>
+<section id="sobre" class="sobre"><div class="ph"><img src="studio.jpg" alt="Fernanda Melo no estúdio"></div>
 <div><div class="lab rv">O estúdio</div><h2 class="rv">Uma experiência <em>muito além</em> da tattoo</h2><p class="rv">O Afetarte Tattoo Studio é um espaço de tattoo moderno e acolhedor, com foco no atendimento personalizado e afetivo. A Fernanda Melo é especialista em tatuagens femininas exclusivas e há 6 anos transforma memórias em arte. A equipe tem dois tatuadores: ela e um aprendiz que desenvolve os demais estilos. Para reservar o seu horário, é só chamar no WhatsApp.</p>
-<div class="nums rv"><div><b>5,0</b><span>nota no Google</span></div><div><b>119</b><span>avaliações</span></div><div><b>15,3 mil</b><span>seguidores no Instagram</span></div></div></div></section>
-<section id="trabalhos" class="trab"><div class="top"><div><div class="lab">Trabalhos</div><h2 class="rv">Cada tattoo é <em>única</em></h2></div><p class="rv">Algumas das tatuagens da Fernanda. Mais no Instagram.</p></div>
-<div class="gal"><figure class="g1 rv"><img src="t1.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class="g2 rv"><img src="t4.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class="g3 rv"><img src="t2.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class="g4 rv"><img src="t3.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure></div>
-<div class="mais rv"><a class="btn o" href="https://www.instagram.com/fernandatattooist/" target="_blank">Ver mais no Instagram @fernandatattooist</a></div></section>
-<section id="estilos"><div class="lab rv">Estilos</div><h2 class="rv">O que fazemos <em>aqui</em></h2>
-<div class="serv"><div class="sv rv"><h3>Traços finos</h3><p>Tatuagens delicadas, com detalhe e leveza, feitas com precisão.</p></div><div class="sv rv"><h3>Tatuagem feminina</h3><p>Especialidade da Fernanda: florais, delicadas e pensadas para o seu corpo.</p></div><div class="sv rv"><h3>Arte autoral</h3><p>Cada tatuagem nasce da sua história e da sua ideia. Não existe igual.</p></div></div></section>
+<div class="nums"><div class="rv"><b data-n="5,0" data-s="★">0</b><span>nota no Google</span></div><div class="rv"><b data-n="119" data-s="">0</b><span>avaliações</span></div><div class="rv"><b data-n="15,3" data-s="mil">0</b><span>mil seguidores no Instagram</span></div></div></div></section>
+<section id="trabalhos" class="trab"><div class="pin"><div class="top"><div><div class="lab">Trabalhos</div><h2>Cada tattoo é <em>única</em></h2></div><p>Role e veja algumas tatuagens da Fernanda. Arraste de lado no celular.</p></div>
+<div class="trk" id="trk"><figure class=""><img src="t1.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class=""><img src="t2.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class=""><img src="wc.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class=""><img src="t3.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><figure class="w"><img src="t4.jpg" alt="Tatuagem feita no Afetarte Tattoo Studio"></figure><div class="fim"><div class="mais"><h2>E tem <em>mais</em></h2><a class="btn o" href="https://www.instagram.com/fernandatattooist/" target="_blank">Instagram @fernandatattooist</a></div></div></div></div></section>
+<section class="est"><div class="lab rv">Estilos</div><h2 class="rv">O que fazemos <em>aqui</em></h2>
+<div class="serv"><div class="sv rv"><i>I</i><h3>Traços finos</h3><p>Tatuagens delicadas, com detalhe e leveza, feitas com precisão.</p></div><div class="sv rv"><i>II</i><h3>Tatuagem feminina</h3><p>Especialidade da Fernanda: florais, delicadas e pensadas para o seu corpo.</p></div><div class="sv rv"><i>III</i><h3>Arte autoral</h3><p>Cada tatuagem nasce da sua história e da sua ideia. Não existe igual.</p></div></div></section>
+<section class="amb"><div class="ph"><img src="ambiente.jpg" alt="Estúdio Afetarte Tattoo Studio"></div><div><div class="lab rv">O espaço</div><h2 class="rv">Moderno e <em>acolhedor</em></h2><p class="rv">Um espaço de tattoo moderno e acolhedor, com música ambiente e atendimento personalizado e afetivo. Fica na região central de Bom Despacho, perto de lanchonetes, restaurantes e da rodoviária.</p></div></section>
 <section class="dep"><div class="lab rv">Avaliações no Google</div><h2 class="rv">Nota 5,0 em 119 avaliações</h2>
 <div class="g"><div class="dp rv"><div class="st">★★★★★</div><q>Minha primeira tatuagem e a experiência foi perfeita! A Fernanda é extremamente profissional, atenciosa e cuidadosa. Tudo impecável, desde o atendimento até o resultado final. Não senti dor e me senti muito segura durante todo o processo. Com certeza voltarei!</q><span>Cliente, avaliação no Google</span></div><div class="dp rv"><div class="st">★★★★★</div><q>Trabalho impecável, ambiente agradável, além da Fernanda ser um amor de pessoa!</q><span>Cliente, avaliação no Google</span></div><div class="dp rv"><div class="st">★★★★★</div><q>Fernanda foi muito atenciosa desde o primeiro contato, trabalho impecável, tudo feito com muito amor ❤️</q><span>Cliente, avaliação no Google</span></div></div></section>
 <section id="contato" class="onde"><div><div class="lab rv">Onde fica</div><h2 class="rv">Venha <em>conhecer</em></h2>
@@ -86,12 +113,30 @@ section{padding:90px 6vw}.sobre,.onde{grid-template-columns:1fr}.serv{grid-templ
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 gsap.registerPlugin(ScrollTrigger);
-gsap.from('.hero h1 .line>span',{yPercent:115,duration:1.4,ease:'expo.out',stagger:.14,delay:.15});
-gsap.from('.h',{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.12,delay:.5});
-gsap.fromTo('.hero .ph img',{scale:1.35,opacity:0},{scale:1.05,opacity:1,duration:2.4,ease:'expo.out'});
-gsap.to('.hero .ph img',{yPercent:8,scale:1.15,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-gsap.utils.toArray('.rv').forEach(e=>gsap.to(e,{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 92%',once:true}}));
+const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+tl.from('.cols',{scale:1.5,opacity:0,duration:2.2},0).from('.hero h1 .line>span',{yPercent:115,duration:1.4,stagger:.14},.2).from('.h',{y:26,opacity:0,duration:1,ease:'power3.out',stagger:.1},.6);
+gsap.to('.cols',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+// textão gigante anda na horizontal
+const big=document.getElementById('big');
+gsap.fromTo(big,{x:0},{x:()=>-(big.scrollWidth-innerWidth)*.9,ease:'none',scrollTrigger:{trigger:'.big',start:'top bottom',end:'bottom top',scrub:true}});
+// cada seção com uma entrada diferente
+const ent=(s,from)=>gsap.utils.toArray(s).forEach((e,i)=>gsap.from(e,Object.assign({opacity:0,duration:1.1,ease:'power3.out',delay:(i%4)*.08,scrollTrigger:{trigger:e,start:'top 90%',once:true}},from)));
+ent('.sobre .rv',{y:50});
+ent('.est .rv',{x:-80});
+ent('.amb .rv',{x:80});
+ent('.dep .rv',{scale:.92,y:30});
+ent('.onde .rv',{y:40});ent('.cta .rv',{scale:.9,y:30});
+// foto do sobre abre em clip-path
+gsap.from('.sobre .ph',{clipPath:'inset(0 100% 0 0)',duration:1.6,ease:'expo.out',scrollTrigger:{trigger:'.sobre',start:'top 70%',once:true}});
+gsap.utils.toArray('.sobre .ph img,.amb .ph img').forEach(i=>gsap.fromTo(i,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:i.parentNode,scrub:true}}));
+// números contam
+document.querySelectorAll('[data-n]').forEach(el=>{const raw=el.dataset.n.replace(',','.');const dec=raw.includes('.')?1:0;const v=parseFloat(raw);const suf=el.dataset.s;const o={n:0};
+  ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>gsap.to(o,{n:v,duration:2,ease:'power2.out',onUpdate:()=>{el.innerHTML=(dec?o.n.toFixed(1).replace('.',','):Math.round(o.n))+(suf?'<small>'+suf+'</small>':'')}})})});
+// galeria pinada na horizontal (só desktop)
+const mm=gsap.matchMedia();
+mm.add('(min-width:901px)',()=>{const trk=document.getElementById('trk');const dist=()=>trk.scrollWidth-innerWidth+60;
+  gsap.to(trk,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.trab',pin:'.pin',start:'top top',end:()=>'+='+dist(),scrub:.6,invalidateOnRefresh:true}})});
 addEventListener('load',()=>ScrollTrigger.refresh());setTimeout(()=>ScrollTrigger.refresh(),1500);
 const nv=document.querySelector('nav');addEventListener('scroll',()=>nv.classList.toggle('solid',scrollY>innerHeight*.8),{passive:true});
-const lb=document.getElementById('lb');document.querySelectorAll('.gal img').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on');
+const lb=document.getElementById('lb');document.querySelectorAll('.trk img').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on');
 </script></body></html>
