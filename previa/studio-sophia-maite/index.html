@@ -1,0 +1,118 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Studio Sophia Maitê · Campo Grande, MS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8fa;--bg2:#fbe7ef;--ink:#2b1a22;--mut:#7d6470;--ac:#e0337f;--ac2:#c21f68;--dk:#2b1a22;--ln:#f0d3df;--on:#fff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Figtree,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.aviso{position:fixed;top:0;left:0;right:0;z-index:80;background:var(--dk);color:#fff;font-size:12px;text-align:center;padding:6px 12px;font-weight:500}
+nav{position:fixed;top:30px;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;transition:background .4s,box-shadow .4s}
+nav.solid{background:rgba(255,248,250,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--ln)}
+nav .m{font-family:'Playfair Display',serif;font-size:24px;display:flex;align-items:center;gap:10px}nav .m i{width:14px;height:14px;border-radius:50%;background:var(--ac);display:block}
+nav .l{display:flex;gap:28px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;align-items:center;font-weight:500}
+nav .l .nb{background:var(--ac);color:var(--on);padding:10px 20px;border-radius:30px;font-weight:700}
+/* HERO */
+.hero{position:relative;min-height:100svh;padding:140px 5vw 80px;display:grid;grid-template-columns:1.05fr 1fr;gap:4vw;align-items:center;overflow:hidden}
+.ring{position:absolute;right:-12vw;top:8vh;width:min(60vw,760px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffc2d9,var(--ac) 62%);opacity:.9;z-index:0}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac2);font-weight:600;margin-bottom:22px}
+.hero h1{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(54px,8vw,128px);line-height:.92;letter-spacing:-.02em;position:relative;z-index:2}
+.hero h1 em{color:var(--ac2)}
+.line{display:block;overflow:hidden;padding:.04em 0 .1em}.line>span{display:block}
+.hero p{font-size:clamp(17px,1.4vw,20px);max-width:470px;margin:24px 0 34px;color:var(--mut);position:relative;z-index:2}
+.hb{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ac);color:var(--on);padding:17px 32px;border-radius:40px;font-weight:700;font-size:15px;transition:transform .3s,background .3s}.btn:hover{background:#f0589a;transform:translateY(-2px)}
+.btn.o{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.rate{margin-top:36px;font-size:13px;color:var(--mut);display:flex;align-items:center;gap:12px;position:relative;z-index:2}.rate b{font-family:'Playfair Display',serif;font-weight:400;font-size:38px;color:var(--ink)}
+.hv{position:relative;z-index:2;height:min(74vh,660px)}
+.hv .a{position:absolute;overflow:hidden;border-radius:999px 999px 18px 18px;box-shadow:0 30px 60px rgba(120,20,60,.22)}
+.hv .a img{width:100%;height:100%;object-fit:cover}
+.hv .a1{right:2%;top:0;width:58%;height:100%}.hv .a2{left:0;bottom:4%;width:40%;height:54%;border-radius:999px 999px 18px 18px}
+.hv .a3{left:12%;top:2%;width:28%;height:32%;border-radius:20px}
+/* TEXTÃO */
+.big{overflow:hidden;white-space:nowrap;padding:34px 0;background:var(--dk);color:#fff}
+.big div{display:inline-block;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(70px,11vw,170px);line-height:1.05;will-change:transform}.big b{font-weight:400;color:var(--ac)}
+section{padding:130px 5vw}.lab{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac2);font-weight:600;margin-bottom:18px}
+h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(42px,5.6vw,88px);line-height:1;letter-spacing:-.015em}h2 em{color:var(--ac2)}
+/* SOBRE */
+.sobre{display:grid;grid-template-columns:5fr 6fr;gap:7vw;align-items:center}
+.sobre .ph{aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 18px 18px;position:relative}.sobre .ph img{width:100%;height:112%;object-fit:cover;object-position:50% 90%}
+.sobre p{font-size:18px;color:var(--mut);margin:24px 0 34px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid var(--ln);padding-top:28px}.nums b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(52px,5.6vw,88px);line-height:1;color:var(--ac2)}.nums span{font-size:12px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+/* BENEFÍCIOS */
+.ben{background:var(--ac);color:#fff}.ben .lab{color:#ffd3e4}.ben h2 em{color:#fff}
+.bl{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:0 6vw;border-top:1px solid rgba(255,255,255,.35)}
+.bl div{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.35);font-size:clamp(19px,1.8vw,26px);font-family:'Playfair Display',serif;line-height:1.15;display:flex;gap:16px;align-items:baseline;transition:padding .4s}.bl div:hover{padding-left:14px}
+.bl i{font-style:normal;font-family:Figtree,sans-serif;font-size:12px;letter-spacing:.2em;font-weight:700;color:#ffd3e4}
+/* ESTÚDIO */
+.est .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}.est .top p{color:var(--mut);max-width:380px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gal figure{overflow:hidden;border-radius:18px;cursor:zoom-in;aspect-ratio:4/5}.gal figure.w{aspect-ratio:7/5;grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.05)}
+.dif{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:70px}.dif div{border-top:2px solid var(--ac);padding-top:22px}.dif h3{font-family:'Playfair Display',serif;font-weight:400;font-size:30px;line-height:1.1;margin-bottom:10px}.dif p{color:var(--mut);font-size:15px}
+/* AVALIAÇÕES */
+.dep{background:var(--bg2)}.dep .g{margin-top:56px;display:grid;grid-template-columns:1fr;gap:40px;max-width:900px}
+.dp .st{color:var(--ac2);letter-spacing:.25em;font-size:14px;margin-bottom:14px}.dp q{font-family:'Playfair Display',serif;font-size:clamp(28px,3vw,46px);line-height:1.12;display:block;quotes:none;margin-bottom:16px}.dp span{font-size:12px;color:var(--mut);letter-spacing:.18em;text-transform:uppercase}
+/* ONDE */
+.onde{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center}.onde iframe{width:100%;height:480px;border:0;border-radius:18px}
+.onde .i{margin:24px 0;color:var(--mut);font-size:17px}.onde .i b{display:block;color:var(--ink);font-weight:600}
+.hor{border-top:1px solid var(--ln);margin-bottom:30px}.hor div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:15px;color:var(--mut)}.hor div b{color:var(--ink);font-weight:500}
+.cta{text-align:center;padding:160px 5vw;background:var(--dk);color:#fff;position:relative;overflow:hidden}.cta:before{content:"";position:absolute;left:50%;bottom:-60%;width:90vw;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(224,51,127,.55),transparent 65%)}
+.cta h2{max-width:1000px;margin:0 auto 18px;position:relative;font-size:clamp(46px,7vw,112px)}.cta h2 em{color:var(--ac)}.cta p{color:#f1d7e2;margin-bottom:38px;position:relative}.cta .btn{position:relative}
+footer{padding:30px 5vw 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:65;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.lb{position:fixed;inset:0;background:rgba(25,8,16,.94);z-index:90;display:none;place-items:center;padding:4vw}.lb.on{display:grid}.lb img{max-height:90vh;border-radius:8px}
+@media(max-width:900px){nav{padding:12px 6vw}nav .m{font-size:20px}nav .l a:not(.nb){display:none}nav .l .nb{padding:8px 14px;font-size:11px}.ax{display:none}
+.hero{grid-template-columns:minmax(0,1fr);padding:120px 6vw 60px;gap:40px}.ring{width:100vw;right:-30vw;top:74vh}.hv{height:62vh;min-height:380px}
+section{padding:80px 6vw}.sobre,.onde{grid-template-columns:minmax(0,1fr)}.sobre>*,.onde>*{min-width:0}
+.bl{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal figure.w{grid-column:1/-1;aspect-ratio:4/3}.dif{grid-template-columns:1fr;gap:28px}.dep .g{grid-template-columns:1fr;gap:40px}.nums b{font-size:48px}}
+</style></head><body>
+<div class="aviso">Prévia criada para Studio Sophia Maitê<span class="ax"> · feita com as fotos e avaliações reais do studio</span></div>
+<nav><a class="m" href="#"><i></i>Sophia Maitê</a><div class="l"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a><a class="nb" href="https://wa.me/5567992217113?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Sophia%20Mait%C3%AA%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Agendar horário</a></div></nav>
+<header class="hero"><div class="ring"></div>
+<div><div class="eyebrow h">Campo Grande, MS · Salão de beleza e estética</div>
+<h1><span class="line"><span>Sua beleza</span></span><span class="line"><span>é nossa</span></span><span class="line"><span><em>prioridade.</em></span></span></h1>
+<p class="h">O lugar onde a sua beleza é prioridade: cílios, unhas, cabelo, sobrancelha, maquiagem, depilação e muito mais.</p><div class="hb h"><a class="btn" href="https://wa.me/5567992217113?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Sophia%20Mait%C3%AA%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Agendar meu horário</a><a class="btn o" href="#estudio">Ver serviços</a></div>
+<div class="rate h"><b>4,8 ★</b>164 avaliações no Google</div></div>
+<div class="hv"><div class="a a1"><img src="unhas.jpg" alt="Unhas feitas no Studio Sophia Maitê"></div><div class="a a2"><img src="sobrancelha.jpg" alt="Design de sobrancelha no Studio Sophia Maitê"></div></div></header>
+<div class="big"><div id="big"><b>Cílios</b> · Cílios · Unhas · Cabelo · Sobrancelha · Maquiagem · Campo Grande · Cílios · Unhas · Cabelo · Sobrancelha · Maquiagem · Campo Grande · </div></div>
+<section id="sobre" class="sobre"><div class="ph"><img src="fachada.jpg" alt="Fachada do Studio Sophia Maitê"></div>
+<div><div class="lab rv">O studio</div><h2 class="rv">Beleza com <em>carinho</em> e cuidado</h2><p class="rv">Conheça o Studio Sophia Maitê, em Campo Grande, o lugar onde a sua beleza é realçada com todo carinho e cuidado. Um ambiente acolhedor e uma equipe dedicada a oferecer excelência em cada detalhe, com atendimento personalizado e aquele toque especial que só você merece.</p>
+<div class="nums"><div class="rv"><b data-n="4,8">0</b><span>nota no Google</span></div><div class="rv"><b data-n="164">0</b><span>avaliações</span></div><div class="rv"><b data-n="6">0</b><span>dias de atendimento por semana</span></div></div></div></section>
+<section id="servicos" class="ben"><div class="lab rv">Serviços</div><h2 class="rv">Tudo para realçar <em>você</em></h2>
+<div class="bl"><div class="rv"><i>A</i>Alongamento de cílios, em todas as técnicas</div><div class="rv"><i>B</i>Unhas acrílicas e nail designer</div><div class="rv"><i>C</i>Manicure e pedicure</div><div class="rv"><i>D</i>Design de sobrancelha</div><div class="rv"><i>E</i>Cabeleireira: lavar e escovar</div><div class="rv"><i>F</i>Maquiagem</div><div class="rv"><i>G</i>Depilação</div><div class="rv"><i>H</i>Estética</div></div></section>
+<section id="galeria" class="est"><div class="top"><div><div class="lab rv">Galeria</div><h2 class="rv">Um ambiente <em>acolhedor</em></h2></div><p class="rv">Trabalhos e cantinhos do studio, com equipe dedicada a cada detalhe.</p></div>
+<div class="gal"><figure class="w rv"><img src="salao1.jpg" alt="Studio Sophia Maitê, Campo Grande, MS"></figure><figure class="rv"><img src="unhas.jpg" alt="Studio Sophia Maitê, Campo Grande, MS"></figure><figure class="rv"><img src="sobrancelha.jpg" alt="Studio Sophia Maitê, Campo Grande, MS"></figure><figure class="w rv"><img src="salao2.jpg" alt="Studio Sophia Maitê, Campo Grande, MS"></figure><figure class="rv"><img src="fachada.jpg" alt="Studio Sophia Maitê, Campo Grande, MS"></figure></div>
+<div class="dif"><div class="rv"><h3>Ambiente acolhedor</h3><p>Um espaço pensado para você se sentir bem desde a chegada.</p></div><div class="rv"><h3>Equipe dedicada</h3><p>Profissionais de cílios, unhas, cabelo, estética, maquiagem e depilação em um só lugar.</p></div><div class="rv"><h3>Atendimento personalizado</h3><p>Tratamentos feitos para você, com atenção a cada detalhe.</p></div></div></section>
+<section class="dep"><div class="lab rv">Avaliações no Google</div><h2 class="rv">Nota 4,8 em 164 avaliações</h2>
+<div class="g"><div class="dp rv"><div class="st">★★★★★</div><q>Trabalho impecável e as meninas são super atenciosas com a gente.</q><span>Cliente, avaliação no Google</span></div></div></section>
+<section id="contato" class="onde"><div><div class="lab rv">Onde fica</div><h2 class="rv">Venha <em>conhecer</em></h2>
+<div class="i rv"><b>Av. Presidente Tancredo Neves, 705, sala 03, Aero Rancho, Campo Grande, MS, 79082-085</b>Studio de cílios e salão de beleza no Aero Rancho.</div>
+<div class="hor rv"><div><span>Segunda a sexta</span><b>08h às 18h</b></div><div><span>Sábado</span><b>08h às 20h</b></div><div><span>Domingo</span><b>Fechado</b></div></div>
+<a class="btn rv" href="https://wa.me/5567992217113?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Sophia%20Mait%C3%AA%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Falar no WhatsApp</a></div>
+<iframe class="rv" loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Av.%20Presidente%20Tancredo%20Neves%2C%20705%2C%20sala%2003%2C%20Aero%20Rancho%2C%20Campo%20Grande%2C%20MS%2C%2079082-085&output=embed"></iframe></section>
+<section class="cta"><h2 class="rv">Venha se cuidar, se <em>sentir linda</em>.</h2><p class="rv">Agende o seu horário pelo WhatsApp.</p><a class="btn rv" href="https://wa.me/5567992217113?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Sophia%20Mait%C3%AA%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank">Chamar no WhatsApp</a></section>
+<footer><span>Studio Sophia Maitê · Campo Grande, MS</span><span>Beleza com carinho e cuidado</span></footer>
+<a class="fab" href="https://wa.me/5567992217113?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Sophia%20Mait%C3%AA%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+<div class="lb" id="lb"><img alt=""></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+tl.from('.ring',{scale:.4,opacity:0,duration:2},0).from('.hero h1 .line>span',{yPercent:115,duration:1.3,stagger:.12},.15).from('.h',{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.1},.5)
+  .from('.hv .a1',{clipPath:'inset(100% 0 0 0)',duration:1.6},.3).from('.hv .a2',{clipPath:'inset(100% 0 0 0)',duration:1.6},.6);
+gsap.to('.hv .a1',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.hv .a2',{yPercent:-16,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.ring',{yPercent:18,rotate:30,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+const big=document.getElementById('big');
+gsap.fromTo(big,{x:0},{x:()=>-(big.scrollWidth-innerWidth)*.9,ease:'none',scrollTrigger:{trigger:'.big',start:'top bottom',end:'bottom top',scrub:true}});
+const ent=(s,from)=>gsap.utils.toArray(s).forEach((e,i)=>gsap.from(e,Object.assign({opacity:0,duration:1.1,ease:'power3.out',delay:(i%4)*.08,scrollTrigger:{trigger:e,start:'top 90%',once:true}},from)));
+ent('.sobre .lab,.sobre h2,.sobre p',{y:50});ent('.ben .rv',{x:-70});ent('.est .rv',{y:60,scale:.96});ent('.dep .rv',{y:40});ent('.onde .rv',{y:40});ent('.cta .rv',{scale:.92,y:30});
+gsap.from('.sobre .ph',{clipPath:'inset(100% 0 0 0)',duration:1.6,ease:'expo.out',scrollTrigger:{trigger:'.sobre',start:'top 70%',once:true}});
+gsap.fromTo('.sobre .ph img',{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.sobre .ph',scrub:true}});
+document.querySelectorAll('[data-n]').forEach(el=>{const raw=el.dataset.n.replace(',','.');const dec=raw.includes('.')?1:0;const v=parseFloat(raw);const o={n:0};
+  ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>gsap.to(o,{n:v,duration:2,ease:'power2.out',onUpdate:()=>{el.textContent=dec?o.n.toFixed(1).replace('.',','):Math.round(o.n)}})})});
+addEventListener('load',()=>ScrollTrigger.refresh());setTimeout(()=>ScrollTrigger.refresh(),1500);
+const nv=document.querySelector('nav');addEventListener('scroll',()=>nv.classList.toggle('solid',scrollY>innerHeight*.4),{passive:true});
+const lb=document.getElementById('lb');document.querySelectorAll('.gal img').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on');
+</script></body></html>
