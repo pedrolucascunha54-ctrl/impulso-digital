@@ -1,0 +1,185 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Atendimento automático · Vet Poa Clínica Veterinária</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff9f2;--bg2:#f4ece1;--ink:#1b2350;--mut:#5d6385;--or:#ee7a1d;--or2:#c85f0a;--ln:#e8dccb;--in:#d9fdd3;--chat:#efe7dc}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Figtree,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.aviso{position:fixed;top:0;left:0;right:0;z-index:90;background:var(--ink);color:#fff;font-size:12px;text-align:center;padding:6px 12px;font-weight:500}
+nav{position:fixed;top:30px;left:0;right:0;z-index:70;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;transition:background .4s,box-shadow .4s}
+nav.solid{background:rgba(255,249,242,.93);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--ln)}
+nav .m{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:19px}nav .m img{height:40px;width:auto}
+nav .nb{background:var(--or);color:#fff;padding:10px 18px;border-radius:30px;font-weight:700;font-size:13px}
+.hero{min-height:100svh;padding:120px 5vw 50px;display:grid;grid-template-columns:1fr 400px;gap:5vw;align-items:center;max-width:1280px;margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-bottom:18px}
+h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(40px,5vw,76px);line-height:.98;letter-spacing:-.03em}h1 em{font-style:normal;color:var(--or)}
+.line{display:block;overflow:hidden;padding-bottom:.08em}.line>span{display:block}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--mut);max-width:520px;margin:22px 0 28px}
+.steps{display:flex;flex-direction:column;gap:6px;max-width:520px}
+.st{display:flex;gap:14px;align-items:center;text-align:left;padding:12px 14px;border-radius:14px;border:1.5px solid transparent;transition:.3s;opacity:.55}
+.st i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px;transition:.3s}
+.st b{display:block;font-weight:700;line-height:1.2}.st span{font-size:13px;color:var(--mut)}
+.st.on{opacity:1;background:#fff;border-color:var(--ln);box-shadow:0 8px 24px rgba(27,35,80,.08)}.st.on i{background:var(--or);color:#fff}.st.done{opacity:.9}.st.done i{background:var(--ink);color:#fff}
+.again{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:14px 26px;border-radius:40px;font-weight:700;font-size:15px;transition:transform .3s}.again:hover{transform:translateY(-2px)}
+/* TELEFONE */
+.pw{position:relative;justify-self:center;width:100%;max-width:400px}
+.phone{position:relative;width:100%;height:min(700px,calc(100svh - 170px));min-height:540px;background:#101322;border-radius:44px;padding:11px;box-shadow:0 40px 80px rgba(27,35,80,.3),0 0 0 1.5px #2b3052 inset}
+.scr{position:relative;height:100%;border-radius:34px;overflow:hidden;background:var(--chat);display:flex;flex-direction:column}
+.wh{flex:none;display:flex;align-items:center;gap:11px;padding:14px 14px 12px;background:#0f7a63;color:#fff}
+.wh .av{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;flex:none}.wh .av img{width:34px;height:auto}
+.wh b{display:block;font-size:15px;line-height:1.2;font-weight:600}.wh small{font-size:12px;opacity:.85}
+.chat{flex:1;overflow-y:auto;padding:14px 12px 10px;display:flex;flex-direction:column;gap:7px;background-image:radial-gradient(rgba(27,35,80,.05) 1px,transparent 1.2px);background-size:16px 16px;scroll-behavior:smooth}
+.chat::-webkit-scrollbar{display:none}
+.tm{align-self:center;background:rgba(255,255,255,.85);color:#6a6f8c;font-size:11.5px;padding:4px 11px;border-radius:9px;font-weight:600}
+.tag{align-self:center;background:#fff3e6;color:var(--or2);font-size:11.5px;padding:5px 12px;border-radius:9px;font-weight:600;text-align:center}
+.b{max-width:82%;padding:8px 11px 7px;border-radius:12px;font-size:14.5px;line-height:1.35;box-shadow:0 1px 1px rgba(0,0,0,.08);animation:pop .35s cubic-bezier(.2,.9,.3,1.2) both}
+.b.out{align-self:flex-start;background:#fff;border-top-left-radius:3px}.b.in{align-self:flex-end;background:var(--in);border-top-right-radius:3px}
+.b small{display:block;text-align:right;font-size:10.5px;color:#8a8fa8;margin-top:2px}
+.typing{align-self:flex-start;background:#fff;border-radius:12px;border-top-left-radius:3px;padding:11px 14px;display:flex;gap:4px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.typing i{width:6px;height:6px;border-radius:50%;background:#9aa0b8;animation:bl 1.1s infinite}.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes bl{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.chips{align-self:flex-start;display:flex;flex-wrap:wrap;gap:7px;max-width:92%;animation:pop .35s both}
+.chip{background:#fff;border:1.5px solid #0f7a63;color:#0f7a63;border-radius:20px;padding:6px 13px;font-size:13.5px;font-weight:600;transition:.3s}
+.chip.pick{background:#0f7a63;color:#fff;transform:scale(1.05)}
+.ficha{align-self:stretch;background:#fff;border:1.5px solid var(--or);border-radius:16px;padding:12px 14px;animation:pop .5s both;box-shadow:0 8px 22px rgba(238,122,29,.18)}
+.ficha h4{font-family:'Bricolage Grotesque',sans-serif;font-size:14px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.ficha h4 em{font-style:normal;background:var(--or);color:#fff;font-size:10.5px;padding:3px 9px;border-radius:20px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.ficha dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px}.ficha dt{color:var(--mut)}.ficha dd{font-weight:600;text-align:right}
+.fb{flex:none;display:flex;align-items:center;gap:8px;padding:9px 10px 14px;background:var(--chat)}.fb div{flex:1;background:#fff;border-radius:22px;padding:9px 14px;color:#9aa0b8;font-size:14px}.fb span{width:38px;height:38px;border-radius:50%;background:#0f7a63;display:grid;place-items:center}
+/* CRM */
+.crm{position:absolute;inset:0;background:#f5f6fb;transform:translateY(102%);transition:transform .8s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;z-index:5}.crm.on{transform:none}
+.crm .ch{flex:none;background:var(--ink);color:#fff;padding:16px 16px 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center}.crm .ch small{font-family:Figtree;font-weight:500;font-size:11px;opacity:.7}
+.cols{flex:1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:12px 9px;overflow:hidden}
+.cl{background:#e9ebf5;border-radius:12px;padding:8px 6px;display:flex;flex-direction:column;gap:7px;min-width:0}.cl h5{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#6a6f8c;text-align:center}
+.sk{background:#fff;border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:5px}.sk i{display:block;height:5px;border-radius:3px;background:#dfe2ee}.sk i:nth-child(2){width:60%}
+.nc{background:#fff;border:1.5px solid var(--or);border-radius:9px;padding:8px;font-size:10px;line-height:1.35;box-shadow:0 6px 16px rgba(238,122,29,.25);transform:translateY(-260px) scale(1.2);opacity:0;transition:transform 1s cubic-bezier(.2,.9,.25,1.1),opacity .5s}
+.nc.in{transform:none;opacity:1}.nc b{display:block;font-size:11px}.nc em{font-style:normal;color:var(--or2);font-weight:700}
+.crm .cf{flex:none;padding:12px 16px 20px;text-align:center;font-weight:700;font-size:14px;color:var(--ink);opacity:0;transform:translateY(10px);transition:.8s .9s}.crm.on .cf{opacity:1;transform:none}
+.cap{margin-top:14px;text-align:center;font-size:12.5px;color:var(--mut)}
+/* SEÇÕES */
+section{padding:110px 5vw}.in-w{max-width:1100px;margin:0 auto}
+.lab{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--or2);font-weight:700;margin-bottom:16px}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,66px);line-height:1;letter-spacing:-.025em}h2 em{font-style:normal;color:var(--or)}
+.val{background:var(--bg2)}.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.vg div{border-top:2.5px solid var(--or);padding-top:20px}.vg h3{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15;margin-bottom:10px}.vg p{color:var(--mut);font-size:15px}
+.cli{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}.cli p{color:var(--mut);font-size:18px;margin-top:22px}
+.card{background:#fff;border:1.5px solid var(--ln);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:16px}
+.card .r{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--ln);padding-bottom:12px;font-size:15px;color:var(--mut)}.card .r:last-child{border:0;padding:0}.card .r b{color:var(--ink);text-align:right;font-weight:600}
+.cta{background:var(--ink);color:#fff;text-align:center;position:relative;overflow:hidden;padding:140px 5vw}
+.cta:before{content:"";position:absolute;left:50%;bottom:-70%;width:90vw;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(238,122,29,.5),transparent 65%)}
+.cta h2{max-width:900px;margin:0 auto 18px;position:relative}.cta h2 em{color:var(--or)}.cta p{color:#c9cde6;margin-bottom:34px;position:relative}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;background:var(--or);color:#fff;padding:18px 34px;border-radius:40px;font-weight:700;font-size:16px;transition:transform .3s}.btn:hover{transform:translateY(-2px)}
+footer{padding:28px 5vw 40px;font-size:13px;color:var(--mut);text-align:center}
+@media(max-width:960px){.hero{grid-template-columns:minmax(0,1fr);padding:112px 6vw 50px;gap:34px;min-height:0}.hero>*{min-width:0}
+.steps{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px;scrollbar-width:none;margin-right:-6vw;padding-right:6vw}.steps::-webkit-scrollbar{display:none}.st{flex:none;padding:8px 12px 8px 8px;background:#fff;border:1.5px solid var(--ln)}.st span{display:none}.st b{font-size:13px;white-space:nowrap}.st i{width:28px;height:28px;font-size:12px}
+.phone{height:78svh;min-height:540px;border-radius:38px}.scr{border-radius:29px}
+section{padding:80px 6vw}.vg{grid-template-columns:1fr;gap:28px}.cli{grid-template-columns:minmax(0,1fr)}nav .m span{display:none}}
+@media(prefers-reduced-motion:reduce){.b,.chips,.ficha{animation:none}}
+</style></head><body>
+<div class="aviso">Demonstração criada para a Vet Poa</div>
+<nav><a class="m" href="#"><img src="logo.png" alt="Vet Poa"><span>Vet Poa</span></a><a class="nb" href="#falar">Quero isso</a></nav>
+<header class="hero">
+<div>
+<div class="eyebrow h">Demonstração · Vet Poa Clínica Veterinária</div>
+<h1><span class="line"><span>Assim ficaria o</span></span><span class="line"><span><em>atendimento</em></span></span><span class="line"><span>automático.</span></span></h1>
+<p class="lead h">Veja uma conversa de exemplo no WhatsApp, a partir do anúncio da profilaxia dentária pet. Clique em cada etapa ou veja tudo de novo.</p>
+<div class="steps h" id="steps"></div>
+<button class="again h" id="again">↻ Ver de novo</button>
+</div>
+<div class="pw h">
+<div class="phone"><div class="scr">
+<div class="wh"><div class="av"><img src="logo.png" alt=""></div><div><b>Vet Poa Clínica Veterinária</b><small id="onl">online</small></div></div>
+<div class="chat" id="chat"></div>
+<div class="fb"><div>Mensagem</div><span><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></span></div>
+<div class="crm" id="crm"><div class="ch">Seu CRM<small>exemplo</small></div>
+<div class="cols"><div class="cl"><h5>Novos</h5><div id="slot"></div><div class="sk"><i></i><i></i></div></div><div class="cl"><h5>Em atendimento</h5><div class="sk"><i></i><i></i></div><div class="sk"><i></i><i></i></div></div><div class="cl"><h5>Agendados</h5><div class="sk"><i></i><i></i></div></div></div>
+<div class="cf">Se integra com o CRM que vocês já usam</div></div>
+</div></div>
+<div class="cap">Conversa de exemplo. Nomes e horários são ilustrativos.</div>
+</div>
+</header>
+<section class="val"><div class="in-w"><div class="lab rv">O que muda no dia a dia</div><h2 class="rv">Nenhum tutor <em>fica sem resposta</em></h2>
+<div class="vg"><div class="rv"><h3>Resposta na hora</h3><p>De noite, no fim de semana ou no feriado, o tutor que clica no anúncio já é atendido com o nome da clínica.</p></div>
+<div class="rv"><h3>Dúvidas e agendamento</h3><p>A assistente explica o básico, mostra os horários livres e agenda. Sem prometer nada clínico e sem falar de valores.</p></div>
+<div class="rv"><h3>Equipe com tudo resumido</h3><p>Urgência ou assunto fora do roteiro chega pra equipe com uma ficha pronta: tutor, pet, serviço e horário.</p></div></div></div></section>
+<section class="cli"><div class="in-w" style="display:contents"><div><div class="lab rv">Continua com o seu CRM</div><h2 class="rv">A primeira conversa é <em>automática</em>, o resto é com vocês</h2><p class="rv">O CRM que vocês já usam continua. O atendimento automático faz a primeira conversa e passa o contato já resumido pra equipe. Dependendo do CRM, dá pra enviar os dados pra lá também.</p></div>
+<div class="card rv"><div class="r"><span>Clínica</span><b>Vet Poa Clínica Veterinária</b></div><div class="r"><span>Endereço</span><b>Av. Jordão, 123, Bom Jesus, Porto Alegre, RS</b></div><div class="r"><span>Segunda a sexta</span><b>09h às 18h</b></div><div class="r"><span>Sábado</span><b>09h às 16h</b></div><div class="r"><span>Avaliações no Google</span><b>4,9 ★ (mais de 800)</b></div></div></div></section>
+<section class="cta" id="falar"><h2 class="rv">Quer isso <em>funcionando</em> na Vet Poa?</h2><p class="rv">Me chama no WhatsApp e eu explico como funciona no caso de vocês.</p>
+<a class="btn rv" id="wa" href="https://wa.me/5535992012430?text=Quero%20conversar%20sobre%20o%20atendimento%20autom%C3%A1tico%20da%20Vet%20Poa" target="_blank">Conversar no WhatsApp</a></section>
+<footer>Demonstração criada para a Vet Poa Clínica Veterinária · Porto Alegre, RS</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const STEPS=[['Resposta na hora','De noite e no fim de semana, com o nome da clínica'],['Tira dúvidas','Profilaxia dentária, sem prometer nada clínico'],['Agenda o horário','Mostra os horários livres e confirma'],['Avisa a equipe','A conversa chega resumida, em uma ficha'],['Ficha no CRM','Cai direto no CRM que vocês já usam']];
+const E=[
+{s:1,k:'time',t:'Sábado · 21:47'},
+{s:1,k:'tag',t:'Veio do anúncio: Profilaxia dentária pet'},
+{s:1,k:'in',t:'Oi! Vi o anúncio da limpeza de dentes do pet. Como funciona?',tm:'21:47'},
+{s:1,k:'out',t:'Oi! Aqui é a assistente da Vet Poa Clínica Veterinária 🐾 Recebi sua mensagem agora mesmo.',tm:'21:47'},
+{s:1,k:'out',t:'A equipe atende de segunda a sexta, das 9h às 18h, e aos sábados, das 9h às 16h. Mas eu já te ajudo por aqui! Qual o seu nome e o do seu pet?',tm:'21:47',d:1500},
+{s:1,k:'in',t:'Marina, e o Thor 🐶',tm:'21:48'},
+{s:2,k:'out',t:'Prazer, Marina! Vamos cuidar bem do Thor. O que você quer saber sobre a profilaxia dentária?',tm:'21:48'},
+{s:2,k:'in',t:'O que é isso exatamente?',tm:'21:48'},
+{s:2,k:'out',t:'É a limpeza dos dentes do pet, feita na clínica por veterinário, pra cuidar do tártaro e da saúde da boca 🦷',tm:'21:48',d:1400},
+{s:2,k:'in',t:'Precisa de jejum? Serve pra gato também?',tm:'21:49'},
+{s:2,k:'out',t:'Cuidamos de cães e gatos 🐶🐱. Sobre jejum e preparo, quem orienta é o veterinário, de acordo com o seu pet. Eu não passo orientação clínica por aqui, tá? 😉',tm:'21:49',d:1700},
+{s:3,k:'out',t:'Quer já deixar a avaliação do Thor agendada? Estes horários estão livres:',tm:'21:49'},
+{s:3,k:'chips',opts:['Seg 09:30','Seg 14:00','Ter 10:30'],pick:1},
+{s:3,k:'out',t:'Pronto, Marina! Agendado: segunda, às 14h, na Av. Jordão, 123, Bom Jesus. Antes eu te mando um lembrete 🗓️',tm:'21:50',d:1500},
+{s:4,k:'in',t:'Ah, o Thor está com a gengiva sangrando e não quer comer desde ontem',tm:'21:51'},
+{s:4,k:'out',t:'Isso merece atenção da equipe. Já estou avisando o time da Vet Poa e passo tudo resumido, pra você não precisar repetir nada.',tm:'21:51',d:1500},
+{s:4,k:'out',t:'Se ele piorar, procure atendimento veterinário de urgência.',tm:'21:51'},
+{s:4,k:'tag',t:'Conversa enviada pra equipe, já resumida'},
+{s:4,k:'ficha'},
+{s:5,k:'crm'}
+];
+const $=s=>document.querySelector(s),chat=$('#chat'),crm=$('#crm'),slot=$('#slot');
+const stepsEl=$('#steps');
+STEPS.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.innerHTML='<i>'+(i+1)+'</i><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>';b.onclick=()=>play(i+1);stepsEl.appendChild(b)});
+let token=0;
+const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
+const down=()=>{chat.scrollTop=chat.scrollHeight};
+const el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
+const fichaHTML=()=>'<h4>Ficha do atendimento<em>Urgente</em></h4><dl><dt>Tutor</dt><dd>Marina</dd><dt>Pet</dt><dd>Thor (cão)</dd><dt>Serviço</dt><dd>Profilaxia dentária</dd><dt>Horário</dt><dd>Segunda, 14h</dd><dt>Origem</dt><dd>Anúncio no Meta</dd><dt>Resumo</dt><dd>Gengiva sangrando, sem comer desde ontem</dd></dl>';
+function add(e,instant){
+  if(e.k==='time')chat.appendChild(el('div','tm',e.t));
+  else if(e.k==='tag')chat.appendChild(el('div','tag',e.t));
+  else if(e.k==='in'||e.k==='out'){const b=el('div','b '+e.k,e.t+'<small>'+e.tm+(e.k==='in'?' ✓✓':'')+'</small>');if(instant)b.style.animation='none';chat.appendChild(b)}
+  else if(e.k==='chips'){const c=el('div','chips');e.opts.forEach((o,i)=>{const x=el('span','chip'+(instant&&i===e.pick?' pick':''),o);c.appendChild(x)});if(instant)c.style.animation='none';chat.appendChild(c);return c}
+  else if(e.k==='ficha'){const f=el('div','ficha',fichaHTML());if(instant)f.style.animation='none';chat.appendChild(f)}
+  down();
+}
+function setStep(n){[...stepsEl.children].forEach((b,i)=>{b.classList.toggle('on',i+1===n);b.classList.toggle('done',i+1<n)});const on=stepsEl.children[n-1];if(on&&innerWidth<=960)stepsEl.scrollTo({left:on.offsetLeft-20,behavior:'smooth'})}
+async function play(from){
+  const my=++token;from=from||1;
+  chat.innerHTML='';crm.classList.remove('on');slot.innerHTML='';
+  for(const e of E){if(e.s<from)add(e,true)}
+  let cur=0;
+  for(const e of E){
+    if(e.s<from)continue;
+    if(e.s!==cur){cur=e.s;setStep(cur);await sleep(cur===from?500:700);if(my!==token)return}
+    if(e.k==='time'||e.k==='tag'){add(e);await sleep(500)}
+    else if(e.k==='in'){await sleep(900);if(my!==token)return;add(e)}
+    else if(e.k==='out'){const t=el('div','typing','<i></i><i></i><i></i>');chat.appendChild(t);down();await sleep(e.d||1100);if(my!==token)return;t.remove();add(e)}
+    else if(e.k==='chips'){const c=add(e);await sleep(1100);if(my!==token)return;c.children[e.pick].classList.add('pick');await sleep(700)}
+    else if(e.k==='ficha'){await sleep(500);if(my!==token)return;add(e);await sleep(1800)}
+    else if(e.k==='crm'){
+      await sleep(400);if(my!==token)return;
+      slot.innerHTML='';const nc=el('div','nc','<b>Marina · Thor (cão)</b>Profilaxia dentária<br>Seg 14h · <em>Urgente</em>');slot.appendChild(nc);
+      crm.classList.add('on');await sleep(1100);if(my!==token)return;nc.classList.add('in');
+    }
+    if(my!==token)return;
+  }
+  [...stepsEl.children].forEach(b=>{b.classList.remove('on');b.classList.add('done')});
+}
+$('#again').onclick=()=>play(1);
+// entrada da página
+gsap.registerPlugin(ScrollTrigger);
+gsap.timeline({defaults:{ease:'expo.out'}}).from('h1 .line>span',{yPercent:115,duration:1.3,stagger:.12},.1).from('.h',{y:26,opacity:0,duration:1,ease:'power3.out',stagger:.1},.4);
+const ent=(s,from)=>gsap.utils.toArray(s).forEach((e,i)=>gsap.from(e,Object.assign({opacity:0,duration:1.1,ease:'power3.out',delay:(i%4)*.08,scrollTrigger:{trigger:e,start:'top 90%',once:true}},from)));
+ent('.val .rv',{y:50});ent('.cli .rv',{x:-60});ent('.cta .rv',{scale:.92,y:30});
+addEventListener('load',()=>ScrollTrigger.refresh());setTimeout(()=>ScrollTrigger.refresh(),1500);
+const nv=document.querySelector('nav');addEventListener('scroll',()=>nv.classList.toggle('solid',scrollY>60),{passive:true});
+let started=false;const io=new IntersectionObserver(es=>{if(!started&&es.some(x=>x.isIntersecting)){started=true;setTimeout(()=>play(1),500)}},{threshold:.45});io.observe(document.querySelector('.phone'));
+</script></body></html>
