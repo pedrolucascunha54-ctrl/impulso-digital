@@ -1,0 +1,175 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Juliana Arci Confeitaria · Doces finos e bolos personalizados em Santos, SP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#f8f1e7;--cr2:#efe3d2;--ink:#2a1a14;--mut:#7d6a5d;--cc:#24160f;--cc2:#33211a;--gd:#c6a66b;--gd2:#e3cf9f;--ln:#e5d6c1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--cr);color:var(--ink);font:300 16px/1.7 Jost,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.serif,h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:400}
+.aviso{position:fixed;top:0;left:0;right:0;z-index:80;background:#000;color:#f3e7d3;font-size:12px;text-align:center;padding:6px 12px;letter-spacing:.03em}
+nav{position:fixed;top:30px;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;color:var(--cr);transition:background .45s,color .45s,box-shadow .45s}
+nav.solid{background:rgba(248,241,231,.94);color:var(--ink);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--ln)}
+nav .m{display:flex;align-items:center;gap:12px;font-family:'Bodoni Moda',serif;font-size:21px;letter-spacing:.02em}
+.mono{width:40px;height:40px;border-radius:50%;background:var(--cc);border:1px solid var(--gd);color:var(--gd);display:grid;place-items:center;font-family:'Bodoni Moda',serif;font-style:italic;font-size:15px;letter-spacing:.02em;flex:none}
+nav .l{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+nav .nb{border:1px solid var(--gd);color:var(--gd2);padding:10px 20px;border-radius:40px;transition:background .3s,color .3s}nav.solid .nb{color:var(--ink)}nav .nb:hover{background:var(--gd);color:var(--cc)}
+/* HERO */
+.hero{position:relative;min-height:100svh;background:var(--cc);color:var(--cr);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:5vw;align-items:center;padding:130px 5vw 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:70vw;aspect-ratio:1;border-radius:50%;right:-22vw;top:-18vw;background:radial-gradient(circle,rgba(198,166,107,.18),transparent 62%)}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gd);display:flex;align-items:center;gap:14px;margin-bottom:26px}.eyebrow:before{content:"";width:40px;height:1px;background:var(--gd)}
+.hero h1{font-size:clamp(44px,5.5vw,92px);line-height:1.02;letter-spacing:-.01em;position:relative}
+.hero h1 em{font-style:italic;color:var(--gd2)}
+.line{display:block;overflow:hidden;padding-bottom:.08em}.line>span{display:block}
+.hero p{font-size:clamp(17px,1.4vw,19px);color:#d9cbb8;max-width:500px;margin:28px 0 38px}
+.hb{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gd);color:var(--cc);padding:17px 32px;border-radius:50px;font-weight:500;font-size:14.5px;letter-spacing:.06em;transition:transform .35s,background .35s,box-shadow .35s}
+.btn:hover{background:var(--gd2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(198,166,107,.25)}
+.btn.o{background:transparent;color:var(--cr);border:1px solid rgba(248,241,231,.35)}.btn.o:hover{background:rgba(248,241,231,.08);box-shadow:none}
+.btn.dk{background:var(--cc);color:var(--gd2)}.btn.dk:hover{background:var(--cc2)}
+.hv{position:relative;height:min(76vh,720px);justify-self:end;width:100%;max-width:520px}
+.hv .arch{position:absolute;inset:0 0 0 12%;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid rgba(198,166,107,.5);box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.hv video,.hv .arch img{width:100%;height:100%;object-fit:cover}
+.hv .rg{position:absolute;inset:-18px -18px -18px calc(12% - 18px);border:1px solid rgba(198,166,107,.35);border-radius:999px 999px 30px 30px;pointer-events:none}
+.hv .sm{position:absolute;left:0;bottom:9%;width:42%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--cc);box-shadow:0 20px 50px rgba(0,0,0,.5)}.hv .sm img{width:100%;height:100%;object-fit:cover}
+.sc{position:absolute;left:5vw;bottom:26px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#a8957f}
+/* FAIXA */
+.mq{background:var(--gd);color:var(--cc);overflow:hidden;white-space:nowrap;padding:18px 0;font-family:'Bodoni Moda',serif;font-style:italic;font-size:24px}
+.mq div{display:inline-block;animation:mq 38s linear infinite}.mq i{font-style:normal;font-size:12px;margin:0 28px;opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:130px 5vw}.lab{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#a07f45;margin-bottom:18px}
+h2{font-size:clamp(38px,4.8vw,72px);line-height:1.05;letter-spacing:-.01em}h2 em{font-style:italic;color:#a07f45}
+.top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}.top p{color:var(--mut);max-width:400px}
+/* EVENTOS */
+.evg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.evc{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4.4;color:var(--cr);display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
+.evc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.evc:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(36,22,15,.96) 12%,rgba(36,22,15,.55) 45%,rgba(36,22,15,0) 75%)}
+.evc>*:not(img){position:relative;z-index:2}.evc img{z-index:0}.evc:after{z-index:1}.evc:hover img{transform:scale(1.07)}
+.evc h3{font-size:32px;line-height:1}.evc p{font-size:14.5px;color:#e4d6c2;margin:10px 0 16px}
+.evc a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gd2);border-bottom:1px solid var(--gd);align-self:flex-start;padding-bottom:3px}
+/* PRODUTOS */
+.prod{background:var(--cc);color:var(--cr)}.prod .lab{color:var(--gd)}.prod h2 em{color:var(--gd2)}.prod .top p{color:#bfae98}
+.pl{border-top:1px solid rgba(198,166,107,.28)}
+.pr{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1fr) 150px;gap:30px;align-items:center;padding:26px 0;border-bottom:1px solid rgba(198,166,107,.28);transition:padding .5s}
+.pr:hover{padding-left:12px}
+.pr i{font-family:'Bodoni Moda',serif;font-style:italic;color:var(--gd);font-size:22px}
+.pr h3{font-size:clamp(28px,3.2vw,46px);line-height:1}.pr p{color:#bfae98;font-size:15px}
+.pr .ph{width:150px;height:100px;border-radius:60px;overflow:hidden}.pr .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.pr:hover .ph img{transform:scale(1.1)}
+/* CATÁLOGO */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.chips button{font:400 13px Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:10px 18px;border-radius:40px;border:1px solid var(--ln);background:transparent;color:var(--ink);cursor:pointer;transition:.3s}
+.chips button.on,.chips button:hover{background:var(--cc);color:var(--gd2);border-color:var(--cc)}
+.cat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px}
+.it{display:flex;flex-direction:column;transition:opacity .4s,transform .4s}.it.hide{display:none}
+.it .im{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--cr2);cursor:zoom-in}
+.it .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}.it:hover .im img{transform:scale(1.06)}
+.it .tg{position:absolute;top:12px;left:12px;background:rgba(248,241,231,.92);color:var(--ink);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;padding:5px 11px;border-radius:20px}
+.it h3{font-size:23px;line-height:1.15;margin:16px 0 6px}.it p{font-size:14.5px;color:var(--mut);flex:1}
+.it a{margin-top:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--ink);border-radius:40px;padding:11px 16px;font-size:13px;letter-spacing:.08em;transition:.3s}
+.it a:hover{background:var(--cc);color:var(--gd2);border-color:var(--cc)}
+.orc{margin-top:46px;text-align:center;color:var(--mut);font-size:15px}.orc b{color:var(--ink);font-weight:500}
+/* DEGUSTAÇÃO */
+.deg{background:var(--cr2);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;align-items:center}
+.deg .ph{border-radius:999px 999px 16px 16px;overflow:hidden;aspect-ratio:4/5;max-width:520px}.deg .ph img{width:100%;height:112%;object-fit:cover}
+.deg ul{list-style:none;margin:30px 0 36px;border-top:1px solid var(--ln)}
+.deg li{padding:15px 0;border-bottom:1px solid var(--ln);display:flex;gap:16px;align-items:baseline;font-size:16.5px}.deg li:before{content:"✦";color:#a07f45;font-size:12px}
+/* COMO PEDIR */
+.como{text-align:center}.como h2{max-width:820px;margin:0 auto}
+.ps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:64px;text-align:left}
+.st{border-top:1px solid var(--gd);padding-top:24px}.st b{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:400;font-size:52px;line-height:1;color:#a07f45}
+.st h3{font-size:25px;margin:12px 0 8px;line-height:1.15}.st p{color:var(--mut);font-size:15px}
+/* GALERIA */
+.gal{background:var(--cc);color:var(--cr);padding-left:0;padding-right:0}.gal .top{padding:0 5vw}.gal .lab{color:var(--gd)}.gal h2 em{color:var(--gd2)}.gal .top p{color:#bfae98}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 5vw 10px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.row figure{flex:0 0 clamp(230px,24vw,340px);aspect-ratio:3/4.3;border-radius:14px;overflow:hidden;scroll-snap-align:start;cursor:zoom-in}
+.row img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.row figure:hover img{transform:scale(1.05)}
+.hint{padding:16px 5vw 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#a8957f}
+/* SOBRE */
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:7vw;align-items:center}
+.sobre .ph{position:relative;max-width:470px}.sobre .ph .f{border-radius:999px 999px 16px 16px;overflow:hidden;aspect-ratio:3/4}.sobre .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sobre .ph .mono{position:absolute;right:-18px;bottom:40px;width:96px;height:96px;font-size:32px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.sobre p{font-size:18px;color:var(--mut);margin:26px 0 34px}
+.sig{font-family:'Bodoni Moda',serif;font-style:italic;font-size:30px;color:#a07f45}
+/* ONDE */
+.onde{background:var(--cr2);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6vw;align-items:center}
+.onde iframe{width:100%;height:420px;border:0;border-radius:16px;filter:sepia(.25) saturate(.8)}
+.onde .i{margin:24px 0 32px;color:var(--mut);font-size:17px}.onde .i b{display:block;color:var(--ink);font-weight:400;font-size:19px}
+/* CTA */
+.cta{background:var(--cc);color:var(--cr);text-align:center;padding:160px 5vw;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;left:50%;top:50%;width:80vw;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(198,166,107,.16),transparent 60%)}
+.cta h2{max-width:900px;margin:0 auto 18px;position:relative;font-size:clamp(40px,6vw,92px)}.cta h2 em{color:var(--gd2)}
+.cta p{color:#cdbda8;margin-bottom:38px;position:relative}.cta .btn{position:relative}
+footer{padding:30px 5vw 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:65;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.lb{position:fixed;inset:0;background:rgba(20,12,8,.95);z-index:90;display:none;place-items:center;padding:4vw}.lb.on{display:grid}.lb img{max-height:90vh;max-width:100%;border-radius:10px}
+.rv{opacity:0;transform:translateY(40px)}
+@media(max-width:900px){
+nav{padding:12px 6vw}nav .m{font-size:18px;gap:10px}.mono{width:36px;height:36px;font-size:13px}nav .l a:not(.nb){display:none}nav .nb{padding:8px 14px;font-size:10.5px;letter-spacing:.14em}.ax{display:none}
+.hero{grid-template-columns:minmax(0,1fr);padding:0;min-height:100svh;align-items:end}
+.hv{position:absolute;inset:0;height:auto;max-width:none}.hv .arch{inset:0;border-radius:0;border:0;box-shadow:none}.hv .rg,.hv .sm,.sc{display:none}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--cc) 30%,rgba(36,22,15,.55) 62%,rgba(36,22,15,.35));z-index:1}
+.hero .tx{position:relative;z-index:2;padding:0 6vw 64px}.hero h1{font-size:clamp(40px,11.5vw,60px)}.hero p{margin:20px 0 28px}
+section{padding:84px 6vw}.evg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.evc{padding:16px;aspect-ratio:3/4.6}.evc h3{font-size:24px}.evc p{display:none}.evc a{font-size:10.5px;letter-spacing:.12em}
+.pr{grid-template-columns:44px minmax(0,1fr) 92px;gap:14px}.pr p{grid-column:2/4;grid-row:2;margin-top:-6px}.pr .ph{width:92px;height:64px}
+.cat{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}.it h3{font-size:19px}.it p{font-size:13.5px}.it a{font-size:12px;padding:10px 8px}
+.deg,.sobre,.onde{grid-template-columns:minmax(0,1fr)}.ps{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:44px}
+.gal{padding-left:0;padding-right:0}.gal .top{padding:0 6vw}.row{padding:0 6vw 10px}.row figure{flex-basis:72vw}.hint{padding:16px 6vw 0}
+.sobre .ph .mono{right:6px;width:76px;height:76px;font-size:26px}.mq{font-size:20px;padding:15px 0}.cta{padding:100px 6vw}
+}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}}
+</style></head><body>
+<div class="aviso">Prévia criada para Juliana Arci Confeitaria<span class="ax"> · feita com fotos reais dos trabalhos</span></div>
+<nav><a class="m" href="#"><span class="mono">JA</span>Juliana Arci</a><div class="l"><a href="#eventos">Eventos</a><a href="#catalogo">Catálogo</a><a href="#como">Como pedir</a><a href="#sobre">Sobre</a><a class="nb" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank">Orçamento</a></div></nav>
+<header class="hero"><div class="tx"><div class="eyebrow h">Confeitaria fina · Santos, SP</div>
+<h1><span class="line"><span>Cada detalhe</span></span><span class="line"><span>da sua festa</span></span><span class="line"><span>merece ser</span></span><span class="line"><span><em>inesquecível.</em></span></span></h1>
+<p class="h">Doces finos e bolos artesanais que encantam pelo sabor e pela apresentação. Casamentos, noivados, debutantes, aniversários e eventos especiais.</p>
+<div class="hb h"><a class="btn" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank">Solicitar orçamento</a><a class="btn o" href="#catalogo">Ver catálogo</a></div></div>
+<div class="hv"><div class="arch"><video src="hero.mp4" poster="hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video></div><div class="rg"></div><div class="sm"><img src="c-caixa.jpg" alt="Caixa de doces finos"></div></div>
+<div class="sc">Role para ver</div></header>
+<div class="mq"><div><span>Casamentos</span><i>✦</i><span>Noivados</span><i>✦</i><span>Debutantes</span><i>✦</i><span>Aniversários</span><i>✦</i><span>Eventos especiais</span><i>✦</i><span>Casamentos</span><i>✦</i><span>Noivados</span><i>✦</i><span>Debutantes</span><i>✦</i><span>Aniversários</span><i>✦</i><span>Eventos especiais</span><i>✦</i><span>Casamentos</span><i>✦</i><span>Noivados</span><i>✦</i><span>Debutantes</span><i>✦</i><span>Aniversários</span><i>✦</i><span>Eventos especiais</span><i>✦</i><span>Casamentos</span><i>✦</i><span>Noivados</span><i>✦</i><span>Debutantes</span><i>✦</i><span>Aniversários</span><i>✦</i><span>Eventos especiais</span><i>✦</i></div></div>
+<section id="eventos"><div class="top"><div><div class="lab rv">Para cada celebração</div><h2 class="rv">Doces para o seu <em>grande momento</em></h2></div><p class="rv">Cada evento tem a sua história. A gente prepara os doces e o bolo para combinar com ela.</p></div>
+<div class="evg"><div class="evc rv"><img loading="lazy" src="c-mesa.jpg" alt="Doces para casamentos"><h3>Casamentos</h3><p>Bem-casados, bolo e doces finos escolhidos a dedo pelos noivos, numa mesa à altura do grande dia.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20de%20doces%20para%20casamentos." target="_blank">Pedir orçamento</a></div><div class="evc rv"><img loading="lazy" src="e-mesaposta.jpg" alt="Doces para noivados"><h3>Noivados</h3><p>Doces delicados para celebrar o sim com elegância, do brinde à sobremesa.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20de%20doces%20para%20noivados." target="_blank">Pedir orçamento</a></div><div class="evc rv"><img loading="lazy" src="c-bombons.jpg" alt="Doces para debutantes"><h3>Debutantes</h3><p>Doces finos com a cor e o estilo da festa, para uma noite inesquecível.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20de%20doces%20para%20debutantes." target="_blank">Pedir orçamento</a></div><div class="evc rv"><img loading="lazy" src="c-frutas.jpg" alt="Doces para aniversários"><h3>Aniversários</h3><p>Bolos decorados e doces que deixam a comemoração ainda mais doce.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20de%20doces%20para%20anivers%C3%A1rios." target="_blank">Pedir orçamento</a></div></div></section>
+<section class="prod"><div class="top"><div><div class="lab rv">O que fazemos</div><h2 class="rv">Da caixa de doces à <em>mesa completa</em></h2></div><p class="rv">Tudo preparado com ingredientes selecionados e muito carinho.</p></div>
+<div class="pl"><div class="pr rv"><i>01</i><h3>Doces finos</h3><p>Feitos à mão, com ingredientes selecionados e acabamento delicado.</p><div class="ph"><img loading="lazy" src="c-finos.jpg" alt="Doces finos"></div></div><div class="pr rv"><i>02</i><h3>Bolos personalizados</h3><p>Pensados para o seu evento, do sabor à decoração.</p><div class="ph"><img loading="lazy" src="c-bolocasamento.jpg" alt="Bolos personalizados"></div></div><div class="pr rv"><i>03</i><h3>Bolos decorados</h3><p>Frutas frescas, chantilly e detalhes que encantam.</p><div class="ph"><img loading="lazy" src="c-natal.jpg" alt="Bolos decorados"></div></div><div class="pr rv"><i>04</i><h3>Mesas de doces</h3><p>Uma mesa completa, montada com cuidado em cada detalhe.</p><div class="ph"><img loading="lazy" src="c-mesa2.jpg" alt="Mesas de doces"></div></div></div></section>
+<section id="catalogo"><div class="top"><div><div class="lab rv">Catálogo</div><h2 class="rv">Escolha e peça <em>pelo WhatsApp</em></h2></div><p class="rv">Toque em "Pedir no WhatsApp" e a mensagem já vai com o nome do doce. A Juliana responde com o orçamento.</p></div>
+<div class="chips rv"><button class="on" data-c="Todos">Todos</button><button data-c="Bolos">Bolos</button><button data-c="Doces finos">Doces finos</button><button data-c="Casamento">Casamento</button><button data-c="Sobremesas">Sobremesas</button><button data-c="Natal">Natal</button></div>
+<div class="cat"><article class="it rv" data-c="Bolos"><div class="im"><img loading="lazy" src="c-bolocasamento.jpg" alt="Bolo de casamento"><span class="tg">Bolos</span></div><h3>Bolo de casamento</h3><p>Bolo em andares, com flores e acabamento clássico.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Bolo%20de%20casamento." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Doces finos"><div class="im"><img loading="lazy" src="c-degusta.jpg" alt="Caixa degustação"><span class="tg">Doces finos</span></div><h3>Caixa degustação</h3><p>24 doces finos diversificados, com garrafa de água e folder descritivo.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Caixa%20degusta%C3%A7%C3%A3o." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Casamento"><div class="im"><img loading="lazy" src="c-bemcasado.jpg" alt="Bem-casados personalizados"><span class="tg">Casamento</span></div><h3>Bem-casados personalizados</h3><p>Com o nome dos noivos na embalagem.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Bem-casados%20personalizados." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Sobremesas"><div class="im"><img loading="lazy" src="c-morangoffe.jpg" alt="Morangoffe"><span class="tg">Sobremesas</span></div><h3>Morangoffe</h3><p>Camadas de creme, morango e chantilly.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Morangoffe." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Doces finos"><div class="im"><img loading="lazy" src="c-finos.jpg" alt="Doces finos sortidos"><span class="tg">Doces finos</span></div><h3>Doces finos sortidos</h3><p>Trufas, bombons e docinhos com acabamento artesanal.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Doces%20finos%20sortidos." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Bolos"><div class="im"><img loading="lazy" src="c-frutas.jpg" alt="Bolo de frutas"><span class="tg">Bolos</span></div><h3>Bolo de frutas</h3><p>Chantilly e frutas frescas, decorado à mão.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Bolo%20de%20frutas." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Sobremesas"><div class="im"><img loading="lazy" src="c-copinhos.jpg" alt="Copinhos de sobremesa"><span class="tg">Sobremesas</span></div><h3>Copinhos de sobremesa</h3><p>Sobremesas individuais com morango para a mesa de doces.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Copinhos%20de%20sobremesa." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Sobremesas"><div class="im"><img loading="lazy" src="c-suspiro.jpg" alt="Suspiro com frutas vermelhas"><span class="tg">Sobremesas</span></div><h3>Suspiro com frutas vermelhas</h3><p>Camadas de suspiro com recheio e frutas vermelhas.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Suspiro%20com%20frutas%20vermelhas." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Doces finos"><div class="im"><img loading="lazy" src="c-bombons.jpg" alt="Bombons finos"><span class="tg">Doces finos</span></div><h3>Bombons finos</h3><p>Bombons delicados para mesas de casamento e festas.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Bombons%20finos." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Doces finos"><div class="im"><img loading="lazy" src="c-caixa.jpg" alt="Caixa de doces finos"><span class="tg">Doces finos</span></div><h3>Caixa de doces finos</h3><p>Uma seleção de doces finos em caixa personalizada.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Caixa%20de%20doces%20finos." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Natal"><div class="im"><img loading="lazy" src="c-brownie.jpg" alt="Brownie guirlanda"><span class="tg">Natal</span></div><h3>Brownie guirlanda</h3><p>Brownie decorado com morangos e trufas, para o Natal.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Brownie%20guirlanda." target="_blank">Pedir no WhatsApp</a></article><article class="it rv" data-c="Natal"><div class="im"><img loading="lazy" src="c-choco.jpg" alt="Chocotone trufado"><span class="tg">Natal</span></div><h3>Chocotone trufado</h3><p>Recheio generoso, massa macia e muito chocolate.</p><a href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Chocotone%20trufado." target="_blank">Pedir no WhatsApp</a></article></div>
+<p class="orc rv">Valores sob consulta. <b>Solicite seu orçamento</b> com a data e a quantidade de convidados.</p></section>
+<section class="deg"><div class="ph rv"><img loading="lazy" src="c-degusta.jpg" alt="Caixa degustação de doces finos"></div>
+<div><div class="lab rv">Caixa degustação</div><h2 class="rv">Prove antes de <em>escolher</em></h2>
+<ul><li class="rv">Caixa personalizada com 24 doces diversificados</li><li class="rv">Sacola personalizada</li><li class="rv">Garrafa de água personalizada, para limpar o paladar entre as provas</li><li class="rv">Folder com os detalhes de cada doce</li><li class="rv">Lápis personalizado para anotar as preferências</li></ul>
+<a class="btn dk rv" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20saber%20da%20caixa%20degusta%C3%A7%C3%A3o." target="_blank">Quero a caixa degustação</a></div></section>
+<section id="como" class="como"><div class="lab rv">Como pedir</div><h2 class="rv">Simples, do primeiro <em>oi</em> ao grande dia</h2>
+<div class="ps"><div class="st rv"><b>1</b><h3>Escolha</h3><p>Veja o catálogo e separe os doces e o bolo que combinam com a sua festa.</p></div><div class="st rv"><b>2</b><h3>Chame no WhatsApp</h3><p>Mande o que escolheu, a data do evento e a quantidade de convidados.</p></div><div class="st rv"><b>3</b><h3>Combine os detalhes</h3><p>Sabores, decoração e se vai ser retirada ou entrega.</p></div><div class="st rv"><b>4</b><h3>Celebre</h3><p>Tudo preparado com carinho para o seu momento ficar ainda mais doce.</p></div></div></section>
+<section class="gal"><div class="top"><div><div class="lab rv">Galeria</div><h2 class="rv">Detalhes que transbordam em <em>elegância</em></h2></div><p class="rv">Bastidores de casamentos e eventos com os doces da Juliana.</p></div>
+<div class="row"><figure><img loading="lazy" src="e-salao.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-mesa2.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-bemcasado.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="e-mesaposta.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-copinhos.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-bolocasamento.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-mesa.jpg" alt="Doces e mesa de evento"></figure><figure><img loading="lazy" src="c-bombons.jpg" alt="Doces e mesa de evento"></figure></div><div class="hint">Arraste para o lado</div></section>
+<section id="sobre" class="sobre"><div class="ph rv"><div class="f"><img loading="lazy" src="juliana.jpg" alt="Juliana Arci, confeiteira em Santos"></div><span class="mono">JA</span></div>
+<div><div class="lab rv">Quem faz</div><h2 class="rv">Prazer, eu sou a <em>Juliana</em></h2><p class="rv">Sou a Juliana Arci, confeiteira em Santos. A Cups da Ju cresceu e agora é Juliana Arci Confeitaria, especializada em doces finos e bolos personalizados. Cada encomenda é preparada com ingredientes selecionados e muito carinho, para que o sabor e a apresentação estejam à altura do seu momento.</p><div class="sig rv">Juliana Arci</div></div></section>
+<section id="contato" class="onde"><div><div class="lab rv">Onde atendemos</div><h2 class="rv">Santos e <em>Baixada Santista</em></h2>
+<div class="i rv"><b>Santos, SP</b>Encomendas pelo WhatsApp (13) 97404-2071<br>juliana_arci@hotmail.com</div>
+<a class="btn dk rv" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank">Falar com a Juliana</a></div>
+<iframe class="rv" loading="lazy" title="Mapa de Santos" src="https://maps.google.com/maps?q=Santos%2C%20SP&z=12&output=embed"></iframe></section>
+<section class="cta"><h2 class="rv">Seu evento merece <em>esse cuidado.</em></h2><p class="rv">Conte a data e o tipo de festa. A Juliana prepara uma proposta para você.</p><a class="btn rv" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank">Solicitar orçamento</a></section>
+<footer><span>Juliana Arci Confeitaria · Doces finos e bolos personalizados</span><span>Santos, SP</span></footer>
+<a class="fab" href="https://wa.me/5513974042071?text=Ol%C3%A1%2C%20Juliana!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+<div class="lb" id="lb"><img alt=""></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const mob=matchMedia('(max-width:900px)').matches;
+const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+tl.from('.hero h1 .line>span',{yPercent:115,duration:1.4,stagger:.12},.2).from('.h',{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.12},.6)
+  .from('.hv .arch',{clipPath:mob?'inset(0 0 0 0)':'inset(100% 0 0 0 round 999px 999px 18px 18px)',opacity:mob?0:1,duration:1.8},.1).from('.hv .sm',{scale:.5,opacity:0,duration:1.4},.9).from('.hv .rg',{opacity:0,scale:1.08,duration:2},.6);
+if(!mob){gsap.to('.hv .sm',{yPercent:-40,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});gsap.to('.hv .arch',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});}
+gsap.utils.toArray('.rv').forEach((e,i)=>gsap.to(e,{opacity:1,y:0,duration:1.1,ease:'power3.out',delay:(e.closest('.cat,.evg,.ps')?(i%4)*.08:0),scrollTrigger:{trigger:e,start:'top 92%',once:true}}));
+gsap.from('.row figure',{x:120,opacity:0,duration:1.2,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.row',start:'top 85%',once:true}});
+gsap.fromTo('.deg .ph img',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.deg',scrub:true}});
+addEventListener('load',()=>ScrollTrigger.refresh());setTimeout(()=>ScrollTrigger.refresh(),1500);
+const nv=document.querySelector('nav');addEventListener('scroll',()=>nv.classList.toggle('solid',scrollY>innerHeight*.8),{passive:true});
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chips button').forEach(x=>x.classList.toggle('on',x===b));const c=b.dataset.c;document.querySelectorAll('.it').forEach(it=>{const show=c==='Todos'||it.dataset.c===c;it.classList.toggle('hide',!show);if(show)gsap.fromTo(it,{opacity:0,y:20},{opacity:1,y:0,duration:.6,ease:'power3.out'})});ScrollTrigger.refresh()});
+const lb=document.getElementById('lb');document.querySelectorAll('.it .im img,.row img').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on');
+</script></body></html>
