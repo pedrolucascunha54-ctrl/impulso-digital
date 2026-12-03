@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganache Bolos Itu | Peça online</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Bolos, fatias, sobremesas e salgados artesanais em Itu. Escolha online e o pedido chega pronto no WhatsApp da Ganache.">
+<meta name="theme-color" content="#E8701A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#E8701A;--vinho2:#5A2E1A;--coral:#F5A54A;--creme:#FCF6EE;--papel:#F6E9D8;--tinta:#2B1A12;--suave:#7B6252;--linha:#EADBC6;--verde:#1F9D5B}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--creme);color:var(--tinta);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.aviso-previa{background:var(--tinta);color:#f6e7dc;font-size:12.5px;text-align:center;padding:7px 14px}
+.aviso-previa b{color:#ffb4a5}
+header.topo{position:sticky;top:0;z-index:40;background:rgba(251,244,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo-in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:14px;padding:12px 20px}
+.marca{display:flex;align-items:baseline;gap:8px;text-decoration:none}
+.marca .serif{font-size:30px;color:var(--vinho);line-height:1}
+.marca small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+.status{margin-left:auto;display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--suave)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 4px rgba(31,157,91,.15)}
+.status.fechado i{background:#c9a2a2;box-shadow:none}
+.btn-sacola{position:relative;border:0;background:var(--vinho);color:#fff;font:700 14px Manrope;padding:11px 18px;border-radius:999px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.btn-sacola b{background:#fff;color:var(--vinho);min-width:22px;height:22px;border-radius:11px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.btn-sacola.pulo{animation:pulo .4s}
+@keyframes pulo{50%{transform:scale(1.08)}}
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;overflow:hidden;color:#fff}
+.hero img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:respira 18s ease-in-out infinite alternate}
+@keyframes respira{to{transform:scale(1.0) translateY(-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,10,14,.82) 0%,rgba(30,10,14,.55) 45%,rgba(30,10,14,.05) 75%),linear-gradient(180deg,rgba(30,10,14,0) 50%,rgba(30,10,14,.7))}
+.hero-in{position:relative;z-index:2;max-width:1180px;width:100%;margin:auto;padding:70px 20px 56px}
+.selo{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600}
+.hero h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(46px,6.6vw,88px);line-height:.95;margin:18px 0 16px;letter-spacing:-.01em;max-width:11ch}
+.hero h1 em{color:#FFD3C4}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:46ch;line-height:1.55;color:#f8e9e2;margin:0 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;font:700 15.5px Manrope;padding:16px 26px;border-radius:999px;text-decoration:none}
+.btn.cheio{background:var(--coral);color:#2a0d10}
+.btn.cheio:hover{background:#ff8a76}
+.btn.vidro{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.hero-info{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;font-size:13.5px;color:#f3dcd4}
+.hero-info b{display:block;color:#fff;font-size:15px}
+.faixa{background:var(--vinho);color:#ffe2d9;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"DM Serif Display";font-size:22px}
+.faixa div{display:inline-block;animation:corre 38s linear infinite}
+.faixa span{margin:0 26px}.faixa span:nth-child(even){color:var(--coral);font-style:italic}
+@keyframes corre{to{transform:translateX(-50%)}}
+.loja{max-width:1180px;margin:auto;padding:64px 20px 40px}
+.loja-cab{margin-bottom:10px}
+.loja-cab h2{font-family:"DM Serif Display";font-weight:400;font-size:clamp(34px,5vw,54px);margin:0;line-height:1}
+.loja-cab p{margin:8px 0 0;color:var(--suave)}
+.abas{position:sticky;top:64px;z-index:30;background:var(--creme);display:flex;gap:8px;overflow-x:auto;padding:12px 0 14px;scrollbar-width:none}
+.abas button{flex:none;border:1px solid var(--linha);background:#fff;color:var(--tinta);font:600 14px Manrope;padding:10px 18px;border-radius:999px;cursor:pointer}
+.abas button.on{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(110,30,40,.12)}
+.foto{aspect-ratio:4/3;overflow:hidden;background:var(--papel);position:relative}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .foto img{transform:scale(1.06)}
+.foto.desenho{display:grid;place-items:center;background:linear-gradient(135deg,var(--coral),var(--vinho))}
+.foto.desenho svg{width:42%;height:auto;stroke:#fff3ec;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
+.tag{position:absolute;top:12px;left:12px;z-index:1;background:#fff;color:var(--vinho);font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;letter-spacing:.02em}
+.card-c{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{margin:0;font-size:17px;font-weight:700;line-height:1.25}
+.card .desc{margin:0;color:var(--suave);font-size:13.5px;line-height:1.5;flex:1}
+.preco-l{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-top:10px}
+.preco,.parc{font-weight:800;font-size:19px;color:var(--vinho2)}
+.vista{font-size:12.5px;color:var(--suave);font-weight:600}
+.add{border:0;background:var(--vinho);color:#fff;width:44px;height:44px;border-radius:14px;font-size:24px;line-height:1;cursor:pointer;flex:none;transition:background .2s,transform .15s}
+.add:hover{background:var(--vinho2)}.add:active{transform:scale(.92)}
+.qtd{display:flex;align-items:center;gap:4px;background:var(--papel);border-radius:14px;padding:4px}
+.qtd button{border:0;background:#fff;width:34px;height:34px;border-radius:10px;font-size:18px;cursor:pointer;color:var(--vinho)}
+.qtd span{min-width:22px;text-align:center;font-weight:800}
+.como{background:var(--papel);padding:64px 20px}
+.como-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.como h2{font-family:"DM Serif Display";font-weight:400;font-size:clamp(32px,4.6vw,50px);margin:0 0 18px;line-height:1.02}
+.passos{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.passos li{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid var(--linha)}
+.passos b.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--vinho);color:#fff;display:grid;place-items:center;font-family:"DM Serif Display";font-size:18px}
+.passos strong{display:block;margin-bottom:2px}
+.passos span{color:var(--suave);font-size:14px;line-height:1.5}
+.como-foto{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(110,30,40,.18)}
+.como-foto img{width:100%;height:100%;object-fit:cover}
+.visita{max-width:1180px;margin:auto;padding:64px 20px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bloco{background:#fff;border:1px solid var(--linha);border-radius:24px;padding:28px}
+.bloco h3{font-family:"DM Serif Display";font-weight:400;font-size:30px;margin:0 0 14px}
+.horas{display:grid;gap:8px;font-size:15px}
+.horas div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--linha);padding-bottom:8px}
+.horas div.hoje{color:var(--vinho);font-weight:800}
+.bloco p{color:var(--suave);line-height:1.6;margin:0 0 16px}
+.btn.escuro{background:var(--tinta);color:#fff}
+.btn.claro{background:var(--papel);color:var(--tinta)}
+.festival img{border-radius:16px;margin-top:6px;width:100%}
+.selo-f{display:inline-block;background:var(--vinho);color:#fff;font-weight:700;font-size:13px;padding:7px 12px;border-radius:999px;margin-bottom:12px}
+footer{background:var(--tinta);color:#d9c3bd;padding:36px 20px 110px;text-align:center;font-size:13.5px;line-height:1.7}
+footer .serif{font-size:34px;color:#fff;display:block}
+footer a{color:#ffb4a5}
+.barra-sacola{position:fixed;left:14px;right:14px;bottom:14px;z-index:45;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--vinho);color:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 16px 40px rgba(110,20,40,.35);cursor:pointer;font-weight:700}
+.veu{position:fixed;inset:0;background:rgba(30,10,14,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
+.veu.on{opacity:1;pointer-events:auto}
+.gaveta{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--creme);z-index:61;transform:translateX(100%);transition:transform .32s cubic-bezier(.2,.8,.2,1);display:grid;grid-template-rows:auto 1fr auto}
+.gaveta.on{transform:none}
+.gav-cab{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--linha)}
+.gav-cab h3{font-family:"DM Serif Display";font-weight:400;font-size:28px;margin:0}
+.fechar{border:0;background:var(--papel);width:38px;height:38px;border-radius:50%;font-size:20px;cursor:pointer}
+.gav-corpo{overflow-y:auto;padding:16px 20px}
+.item{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linha)}
+.item .mini{width:58px;height:58px;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--coral),var(--vinho))}
+.item .mini img{width:100%;height:100%;object-fit:cover}
+.item h4{margin:0;font-size:14.5px}
+.item small{color:var(--suave)}
+.vazio{text-align:center;color:var(--suave);padding:40px 10px;line-height:1.6}
+.campo{margin-top:16px}
+.campo>label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.campo input,.campo textarea{width:100%;font:15px Manrope;padding:12px 14px;border-radius:12px;border:1px solid var(--linha);background:#fff;color:var(--tinta)}
+.opcoes{display:flex;gap:8px;flex-wrap:wrap}
+.opcoes label{flex:1;min-width:110px;display:flex;align-items:center;gap:8px;border:1px solid var(--linha);background:#fff;border-radius:12px;padding:11px 12px;font-weight:600;font-size:14px;cursor:pointer}
+.opcoes input{accent-color:var(--vinho);width:auto;padding:0}
+.opcoes label:has(input:checked){border-color:var(--vinho);background:#fff3f0}
+.gav-pe{padding:16px 20px 20px;border-top:1px solid var(--linha);background:#fff}
+.total{display:flex;justify-content:space-between;font-size:15px;margin-bottom:4px;color:var(--suave)}
+.total.forte{font-size:19px;font-weight:800;color:var(--tinta);margin:6px 0 14px}
+.btn.zap{width:100%;justify-content:center;background:#1FAF5A;color:#fff;font-size:16px}
+.btn.zap:disabled{opacity:.45;cursor:not-allowed}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--tinta);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;transition:.3s;z-index:70;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.revela{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.revela.on{opacity:1;transform:none}
+@media (max-width:860px){
+  .como-in,.visita{grid-template-columns:1fr}
+  .como-foto{aspect-ratio:4/3}
+  .status span{display:none}
+  .btn-sacola .txt{display:none}
+  .barra-sacola.tem{display:flex}
+  .abas{top:62px}
+  .hero::after{background:linear-gradient(180deg,rgba(30,10,14,.55),rgba(30,10,14,.8) 55%,rgba(30,10,14,.92))}
+  .hero img.fundo{object-position:60% 75%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revela{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="aviso-previa"><b>Prévia</b> feita pela Impulso Digital com as fotos dos anúncios da Ganache. Preços de exemplo, tudo é ajustável.</div>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="#"><span class="serif">Ganache</span><small>Bolos · Itu</small></a>
+    <div class="status" id="status"><i></i><span id="statusTxt">Loja física e delivery</span></div>
+    <button class="btn-sacola" id="abrirSacola" type="button" aria-label="Abrir sacola">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span class="txt">Sacola</span><b id="contador">0</b>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="fundo" src="capa.jpg" alt="Fatia do Bolo Delícia da Casa da Ganache Bolos" fetchpriority="high">
+  <div class="hero-in">
+    <span class="selo">🍰 Festival de Fatias · 05 e 06/12</span>
+    <h1>A fatia que faz <em>o seu dia.</em></h1>
+    <p>Bolos, fatias, sobremesas e salgados artesanais, feitos com carinho em Itu. Escolha aqui e o pedido chega prontinho no nosso WhatsApp.</p>
+    <div class="acoes">
+      <a class="btn cheio" href="#loja">Fazer meu pedido
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn vidro" href="#visita">Ver o Festival</a>
+    </div>
+    <div class="hero-info">
+      <div><b>Loja física e delivery</b>Itu e Salto</div>
+      <div><b>Bolos inteiros</b>por encomenda</div>
+      <div><b>Salgados</b>pra festa e pro café</div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
+
+<main>
+<section class="loja" id="loja">
+  <div class="loja-cab revela">
+    <h2>Escolha o seu doce</h2>
+    <p>Toque no <b>+</b> pra colocar na sacola. No fim, é só enviar pelo WhatsApp.</p>
+  </div>
+  <nav class="abas" id="abas"></nav>
+  <div class="grade" id="grade"></div>
+</section>
+
+<section class="como">
+  <div class="como-in">
+    <div class="revela">
+      <h2>Pedir na Ganache ficou fácil assim</h2>
+      <ol class="passos">
+        <li><b class="n">1</b><div><strong>Escolha com calma</strong><span>Tudo com foto e preço, a qualquer hora, até de madrugada.</span></div></li>
+        <li><b class="n">2</b><div><strong>Retirada ou entrega</strong><span>Você diz se busca na loja ou se quer receber em casa.</span></div></li>
+        <li><b class="n">3</b><div><strong>Pedido pronto no WhatsApp</strong><span>A Ganache recebe a lista certinha, com total e endereço. É só confirmar.</span></div></li>
+      </ol>
+    </div>
+    <div class="como-foto revela"><img src="capa.jpg" alt="Bolo Delícia da Casa" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="bloco revela festival">
+    <span class="selo-f">Sáb 05/12 · 10h às 16h &nbsp;|&nbsp; Dom 06/12 · 9h às 12h</span>
+    <h3>2º Festival de Fatias Exclusivas</h3>
+    <p>O último encontro mais doce de 2026: Delícia da Casa, Suspiro Branco com Morango, Chocolate ao Leite (Suflair), Sedução 3 Recheios e um sabor extra surpresa. E ainda tem o painel de bexigas premiadas, com brindes e descontos.</p>
+    <img src="festival.jpg" alt="Cartaz do 2º Festival de Fatias da Ganache Bolos" loading="lazy">
+  </div>
+  <div class="bloco revela">
+    <h3>Visite a loja</h3>
+    <p>Rua Monsenhor Paulo Florêncio da São Camargo, 289, Jardim Padre Bento, Itu, SP. Bolos inteiros e personalizados por encomenda, pra aniversário, casamento ou aquela reunião de família.</p>
+    <div class="acoes">
+      <a class="btn escuro" id="zapEncomenda" target="_blank" rel="noopener">Encomendar pelo WhatsApp</a>
+      <a class="btn claro" href="https://maps.google.com/?q=Rua+Monsenhor+Paulo+Florencio+da+Sao+Camargo+289+Itu+SP" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+    <p style="margin-top:18px">Telefone (11) 4023-4484 · WhatsApp (11) 93088-2062</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="serif">Ganache</span>
+  Bolos · Rua Monsenhor Paulo Florêncio da São Camargo, 289, Jardim Padre Bento, Itu, SP<br>
+  WhatsApp (11) 93088-2062 · Loja física e delivery<br>
+  <small>Prévia criada por <a href="https://www.impulsodigitalads.website" target="_blank" rel="noopener">Impulso Digital</a></small>
+</footer>
+
+<div class="barra-sacola" id="barraSacola"><span id="barraQtd">0 itens</span><span id="barraTotal">Ver sacola · R$ 0,00</span></div>
+
+<div class="veu" id="veu"></div>
+<aside class="gaveta" id="gaveta" aria-label="Sacola">
+  <div class="gav-cab"><h3>Sua sacola</h3><button class="fechar" id="fecharSacola" type="button" aria-label="Fechar">×</button></div>
+  <div class="gav-corpo">
+    <div id="itens"></div>
+    <div id="form" hidden>
+      <div class="campo"><label>Como você quer receber?</label>
+        <div class="opcoes">
+          <label><input type="radio" name="modo" value="retirada" checked> Retiro na loja</label>
+          <label><input type="radio" name="modo" value="entrega"> Entrega em casa</label>
+        </div>
+      </div>
+      <div class="campo"><label for="nome">Seu nome</label><input id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
+      <div class="campo" id="campoEnd" hidden><label for="end">Endereço de entrega</label><textarea id="end" rows="2" placeholder="Rua, número, quadra, bairro"></textarea></div>
+      <div class="campo"><label>Pagamento</label>
+        <div class="opcoes">
+          <label><input type="radio" name="pag" value="Pix" checked> Pix</label>
+          <label><input type="radio" name="pag" value="Cartão"> Cartão</label>
+          <label><input type="radio" name="pag" value="Dinheiro"> Dinheiro</label>
+        </div>
+      </div>
+      <div class="campo"><label for="obs">Observação (opcional)</label><input id="obs" placeholder="Ex.: escrever Parabéns, Ana"></div>
+    </div>
+  </div>
+  <div class="gav-pe">
+    <div class="total"><span>Produtos</span><span id="subtotal">R$ 0,00</span></div>
+    <div class="total" id="linhaFrete" hidden><span>Entrega</span><span>a combinar</span></div>
+    <div class="total forte"><span>Total</span><span id="total">R$ 0,00</span></div>
+    <button class="btn zap" id="enviar" type="button" disabled>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3ZM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2Z"/></svg>
+      Enviar pedido pelo WhatsApp</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const ZAP = '5511930882062';
+const ICONES = {
+  bolo: '<svg viewBox="0 0 64 64"><path d="M10 34h44v20H10z"/><path d="M10 42c5 4 9 4 14 0s9-4 14 0 9 4 16 0"/><path d="M14 34c0-8 8-12 18-12s18 4 18 12"/><path d="M32 22v-8"/><path d="M32 10c2 1 2 3 0 4-2-1-2-3 0-4Z"/></svg>',
+  rosca: '<svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="20"/><circle cx="32" cy="34" r="7"/><path d="M18 26l3 2M44 22l-2 3M48 38l-3-1M22 46l2-3M36 50l-1-3"/></svg>',
+  nhoque: '<svg viewBox="0 0 64 64"><path d="M8 34h48c0 12-10 20-24 20S8 46 8 34Z"/><path d="M18 30c0-3 3-5 5-3M30 28c0-3 3-5 5-3M41 30c0-3 3-5 5-3"/><path d="M48 14 34 30"/></svg>',
+  cafe: '<svg viewBox="0 0 64 64"><path d="M12 26h34v12a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14V26Z"/><path d="M46 30h4a6 6 0 0 1 0 12h-5"/><path d="M22 18c0-4 4-4 4-8M32 18c0-4 4-4 4-8"/></svg>',
+  cesta: '<svg viewBox="0 0 64 64"><path d="M8 30h48l-6 24H14L8 30Z"/><path d="M20 30 28 12M44 30 36 12"/><path d="M20 40v6M32 40v6M44 40v6"/></svg>',
+  pao: '<svg viewBox="0 0 64 64"><path d="M10 40c0-12 10-20 22-20s22 8 22 20c0 6-4 8-8 8H18c-4 0-8-2-8-8Z"/><path d="M24 26c2 4 2 8 0 12M34 24c2 5 2 10 0 15M44 28c1 3 1 6 0 9"/></svg>',
+};
+const PRODUTOS = [
+  { id:'del', cat:'Fatias', nome:'Fatia Delícia da Casa', desc:'A queridinha da Ganache: massa branca, creme e doce de leite com suspiro.', preco:16.9, foto:'p-delicia.jpg', tag:'Mais pedida' },
+  { id:'mor', cat:'Fatias', nome:'Fatia Suspiro Branco com Morango', desc:'Massa leve, creme branco, morangos frescos e suspiro.', preco:17.9, foto:'p-morango.jpg', tag:'Festival' },
+  { id:'suf', cat:'Fatias', nome:'Fatia Chocolate ao Leite (Suflair)', desc:'Chocolate ao leite em camadas com pedaços de Suflair.', preco:17.9, foto:'p-chocolate.jpg', tag:'Festival' },
+  { id:'sed', cat:'Fatias', nome:'Fatia Sedução 3 Recheios', desc:'Chocolate, morango e creme na mesma fatia.', preco:18.9, foto:'p-seducao.jpg', tag:'Festival' },
+  { id:'cdl', cat:'Fatias', nome:'Fatia Chocolate com Doce de Leite', desc:'Massa amanteigada, brigadeiro e doce de leite.', preco:16.9, foto:'p-fatiachoc.jpg' },
+  { id:'pot', cat:'Sobremesas', nome:'Bolo no pote trufado', desc:'Camadas de massa de chocolate, creme e raspas. 250 ml.', preco:14.9, foto:'p-pote.jpg' },
+  { id:'sal', cat:'Salgados', nome:'Salgados artesanais (cento)', desc:'Coxinha, risoles, bolinha de queijo e mais. Pra festa ou café.', preco:89.9, foto:'p-salgados.jpg', parcelas:3 },
+  { id:'bol', cat:'Bolos inteiros', nome:'Bolo trufado com bombons (1,5 kg)', desc:'Cobertura de ganache e bombons crocantes. Encomenda com 2 dias de antecedência.', preco:169.9, foto:'p-bolochoc.jpg', tag:'Sob encomenda', parcelas:3 },
+];
+const CATS = ['Tudo', ...new Set(PRODUTOS.map(p => p.cat))];
+let sacola = {}; try { sacola = JSON.parse(localStorage.getItem('ganacheSacola') || '{}'); } catch {}
+const $ = (s) => document.querySelector(s);
+const brl = (v) => v.toLocaleString('pt-BR', { style:'currency', currency:'BRL' });
+const prod = (id) => PRODUTOS.find(p => p.id === id);
+let catAtual = 'Tudo';
+
+$('#faixa').innerHTML = Array(2).fill(['Bolos artesanais','fatias exclusivas','Itu e Salto','feito com carinho','sobremesas','salgados']
+  .map(t => `<span>${t}</span>`).join('')).join('');
+
+function abas() {
+  $('#abas').innerHTML = CATS.map(c => `<button type="button" class="${c===catAtual?'on':''}" data-c="${c}">${c}</button>`).join('');
+}
+$('#abas').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; catAtual = b.dataset.c; abas(); grade(); });
+
+function precoHTML(p) {
+  if (p.parcelas) return `<div><div class="parc">${p.parcelas}x de ${brl(p.preco/p.parcelas)}</div><div class="vista">ou ${brl(p.preco)} à vista</div></div>`;
+  return `<div class="preco">${brl(p.preco)}</div>`;
+}
+function controle(p) {
+  const q = sacola[p.id] || 0;
+  if (!q) return `<button class="add" data-mais="${p.id}" aria-label="Adicionar ${p.nome}">+</button>`;
+  return `<div class="qtd"><button data-menos="${p.id}" aria-label="Tirar um">−</button><span>${q}</span><button data-mais="${p.id}" aria-label="Pôr mais um">+</button></div>`;
+}
+function fotoHTML(p) {
+  const tag = p.tag ? `<span class="tag">${p.tag}</span>` : '';
+  if (p.foto) return `<div class="foto">${tag}<img src="${p.foto}" alt="${p.nome}" loading="lazy"></div>`;
+  return `<div class="foto desenho">${tag}${ICONES[p.icone] || ICONES.pao}</div>`;
+}
+function grade() {
+  const lista = PRODUTOS.filter(p => catAtual === 'Tudo' || p.cat === catAtual);
+  $('#grade').innerHTML = lista.map(p => `
+    <article class="card">
+      ${fotoHTML(p)}
+      <div class="card-c">
+        <h3>${p.nome}</h3>
+        <p class="desc">${p.desc}</p>
+        <div class="preco-l">${precoHTML(p)}<div id="ctl-${p.id}">${controle(p)}</div></div>
+      </div>
+    </article>`).join('');
+}
+function mudar(id, d) {
+  sacola[id] = Math.max(0, (sacola[id] || 0) + d);
+  if (!sacola[id]) delete sacola[id];
+  try { localStorage.setItem('ganacheSacola', JSON.stringify(sacola)); } catch {}
+  const el = document.getElementById('ctl-' + id); if (el) el.innerHTML = controle(prod(id));
+  resumo();
+  if (d > 0) { aviso(prod(id).nome + ' na sacola'); const b = $('#abrirSacola'); b.classList.remove('pulo'); void b.offsetWidth; b.classList.add('pulo'); }
+}
+document.addEventListener('click', e => {
+  const m = e.target.closest('[data-mais]'), n = e.target.closest('[data-menos]');
+  if (m) mudar(m.dataset.mais, 1); if (n) mudar(n.dataset.menos, -1);
+});
+
+function totais() {
+  let qtd = 0, sub = 0;
+  for (const [id, q] of Object.entries(sacola)) { const p = prod(id); if (p) { qtd += q; sub += q * p.preco; } }
+  return { qtd, sub };
+}
+function resumo() {
+  const { qtd, sub } = totais();
+  $('#contador').textContent = qtd;
+  $('#barraQtd').textContent = qtd + (qtd === 1 ? ' item' : ' itens');
+  $('#barraTotal').textContent = 'Ver sacola · ' + brl(sub);
+  $('#barraSacola').classList.toggle('tem', qtd > 0);
+  $('#subtotal').textContent = brl(sub); $('#total').textContent = brl(sub);
+  $('#enviar').disabled = !qtd;
+  $('#form').hidden = !qtd;
+  $('#itens').innerHTML = qtd ? Object.entries(sacola).filter(([id]) => prod(id)).map(([id, q]) => {
+    const p = prod(id);
+    return `<div class="item"><div class="mini">${p.foto ? `<img src="${p.foto}" alt="">` : ''}</div>
+      <div><h4>${p.nome}</h4><small>${brl(p.preco)} cada</small></div>
+      <div class="qtd"><button data-menos="${id}">−</button><span>${q}</span><button data-mais="${id}">+</button></div></div>`;
+  }).join('') : '<div class="vazio">Sua sacola está vazia.<br>Que tal uma fatia de Delícia da Casa?</div>';
+}
+const abrir = () => { $('#gaveta').classList.add('on'); $('#veu').classList.add('on'); };
+const fechar = () => { $('#gaveta').classList.remove('on'); $('#veu').classList.remove('on'); };
+$('#abrirSacola').onclick = abrir; $('#barraSacola').onclick = abrir; $('#fecharSacola').onclick = fechar; $('#veu').onclick = fechar;
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
+document.querySelectorAll('input[name=modo]').forEach(r => r.onchange = () => {
+  const ent = document.querySelector('input[name=modo]:checked').value === 'entrega';
+  $('#campoEnd').hidden = !ent; $('#linhaFrete').hidden = !ent;
+});
+
+$('#enviar').onclick = () => {
+  const { sub } = totais();
+  const modo = document.querySelector('input[name=modo]:checked').value;
+  const pag = document.querySelector('input[name=pag]:checked').value;
+  const nome = $('#nome').value.trim(), end = $('#end').value.trim(), obs = $('#obs').value.trim();
+  if (modo === 'entrega' && !end) { aviso('Coloque o endereço de entrega'); $('#end').focus(); return; }
+  const linhas = Object.entries(sacola).filter(([id]) => prod(id)).map(([id, q]) => `• ${q}x ${prod(id).nome} (${brl(q * prod(id).preco)})`);
+  const partes = ['Olá, Ganache! Quero fazer um pedido 🍰'];
+  if (nome) partes.push('Nome: ' + nome);
+  partes.push('', ...linhas, '', 'Total: ' + brl(sub) + (modo === 'entrega' ? ' + entrega' : ''));
+  partes.push(modo === 'entrega' ? 'Entrega em: ' + end : 'Vou retirar na loja');
+  partes.push('Pagamento: ' + pag);
+  if (obs) partes.push('Obs.: ' + obs);
+  window.open(`https://wa.me/${ZAP}?text=${encodeURIComponent(partes.join('\n'))}`, '_blank');
+};
+$('#zapEncomenda').href = `https://wa.me/${ZAP}?text=${encodeURIComponent('Olá, Ganache! Quero encomendar um bolo.')}`;
+
+$('#status').classList.add('fechado'); $('#status').querySelector('i').style.background='var(--vinho)'; $('#statusTxt').textContent='Loja física e delivery';
+
+let tTimer; function aviso(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(tTimer); tTimer = setTimeout(() => el.classList.remove('on'), 1600); }
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold:.15 });
+document.querySelectorAll('.revela').forEach(el => io.observe(el));
+
+abas(); grade(); resumo();
+</script>
+</body>
+</html>
