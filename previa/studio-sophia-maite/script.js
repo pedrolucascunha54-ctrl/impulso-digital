@@ -397,3 +397,23 @@
   const sweep = () => document.querySelectorAll(sel).forEach(img => { if (img.complete && img.naturalWidth) done(img); });
   sweep(); setTimeout(sweep, 1500); window.addEventListener('load', sweep);
 })();
+
+/* v3: profundidade nas fotos de fundo das faixas */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const bgs = [...document.querySelectorAll('.bridge-bg')];
+  if (!bgs.length) return;
+  let ticking = false;
+  const run = () => {
+    const vh = innerHeight;
+    bgs.forEach(bg => {
+      const r = bg.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      const p = (r.top + r.height / 2 - vh / 2) / vh;
+      bg.style.transform = `translate3d(0,${(p * -90).toFixed(1)}px,0) scale(1.05)`;
+    });
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(run); } }, { passive: true });
+  run();
+})();
